@@ -329,6 +329,7 @@ Memahami kode yang ada sangat penting, terutama dalam proyek besar. Anda dapat m
 Fitur ini berguna untuk tujuan pembelajaran dan saat Anda meninjau kode yang ditulis orang lain.
 
 ## Pembuatan pengujian otomatis
+
 Pengujian unit sangat penting untuk memastikan kualitas dan keandalan kode. Copilot dapat menghemat waktu dan tenaga Anda dengan membuat pengujian unit untuk fungsi atau kelas Anda.
 
 1. Pilih fungsi atau kelas.
@@ -336,6 +337,7 @@ Pengujian unit sangat penting untuk memastikan kualitas dan keandalan kode. Copi
 3. Tinjau kasus pengujian yang disarankan Copilot untuk kode Anda.
 
 Berikut contohnya:
+
 > def add(a, b):
 >     return a + b
 
