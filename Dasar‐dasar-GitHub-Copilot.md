@@ -122,6 +122,31 @@ Prinsip Akuntabilitas menyatakan bahwa pembuat AI harus bertanggung jawab atas b
 
 Microsoft menekankan akuntabilitas dalam pengembangan dan penyebaran AI melalui Standar AI yang Bertanggung Jawab, yang menganggap akuntabilitas sebagai prinsip dasar. Menurut Microsoft, sistem AI harus bertanggung jawab kepada orang-orang, dan perusahaan yang menerapkan sistem AI harus bertanggung jawab atas operasi mereka.
 
+![image](https://github.com/user-attachments/assets/253b12d8-7881-4b2a-9f5d-71787416b523)
+
+## Ringkasan
+
+Sebagai pemimpin dan inovator di ruang AI, Microsoft dan GitHub berkomitmen untuk memastikan bahwa sistem AI dikembangkan dan digunakan dengan cara yang aman, dapat dipercaya, dan sehat secara etis.
+
+Pendekatan kami dipandu oleh enam prinsip inti: keadilan, keandalan dan keselamatan, privasi dan keamanan, inklusivitas, transparansi, dan akuntabilitas.
+
+Tujuan kami adalah untuk memastikan bahwa sistem AI memprioritaskan orang dan menjunjung tinggi nilai-nilai dasar seperti keadilan, keandalan, dan transparansi.
+
+Kami juga mendorong organisasi lain untuk mengadopsi standar ini, dan kami berharap dengan menyediakan sumber daya seperti modul ini, kami dapat membantu pengembang menciptakan solusi AI yang efektif, aman, dan transparan.
+
+Kami sangat senang Anda memulai perjalanan AI Anda sendiri dan mendesak Anda untuk mendekatinya dengan tanggung jawab.
+
+Untuk merangkum, dalam modul ini, kami membahas:
+* Memahami dan menerapkan prinsip-prinsip penggunaan AI yang bertanggung jawab.
+* Identifikasi keterbatasan dan mitigasi risiko yang terkait dengan AI.
+* Pelajari praktik terbaik untuk memastikan kode yang dihasilkan AI selaras dengan standar etika dan persyaratan khusus proyek.
+* Kenali pentingnya transparansi dan akuntabilitas dalam sistem AI untuk membangun kepercayaan dan menjaga kepercayaan pengguna.
+
+Untuk informasi lebih lanjut tentang AI yang Bertanggung Jawab, lihat sumber daya berikut:
+
+* [Laporan Transparansi AI yang Bertanggung Jawab Microsoft](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE2PjDI)
+* [Jelajahi pendekatan Microsoft terhadap AI](https://learn.microsoft.com/en-us/training/paths/explore-microsoft-approach-ai/)
+
 
 
 
