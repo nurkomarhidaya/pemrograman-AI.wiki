@@ -362,6 +362,20 @@ Sebelum dapat mulai menggunakan GitHub Copilot, Anda perlu menyiapkan uji coba a
 
 Untuk memulai, pilih foto profil GitHub Anda, lalu pilih Pengaturan. Copilot ada di menu sebelah kiri di bawah Kode, perencanaan, dan otomatisasi.
 
+Setelah mendaftar, Anda perlu menginstal ekstensi untuk lingkungan pilihan Anda. GitHub Copilot mendukung GitHub.com (yang tidak memerlukan ekstensi), VS Code, Visual Studio, JetBrains IDE, dan Neovim sebagai ekstensi yang tidak mengganggu.
+
+Untuk modul ini, Anda hanya akan meninjau ekstensi dan konfigurasi untuk VS Code. Latihan yang akan Anda selesaikan di unit berikutnya menggunakan VS Code.
+
+Jika Anda menggunakan lingkungan yang berbeda, Anda dapat menemukan tautan khusus untuk menyiapkan lingkungan lain di bagian "Referensi" di akhir modul ini.
+
+## Mengonfigurasi GitHub Copilot di VS Code
+### Menambahkan ekstensi VS Code untuk GitHub Copilot
+
+1. Di Visual Studio Marketplace, buka [halaman ekstensi GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot) dan pilih Instal.
+2. Dialog popup meminta Anda untuk membuka VS Code. Pilih Buka.
+3. Di VS Code, pada tab Ekstensi: GitHub Copilot, pilih Instal.
+4. Jika sebelumnya Anda tidak mengotorisasi VS Code di akun GitHub Anda, Anda akan diminta untuk masuk ke GitHub di VS Code. Pilih Masuk ke GitHub.
+
 
 
 
