@@ -298,9 +298,9 @@ Obrolan inline membantu Anda fokus pada bagian tertentu dari kode Anda dan menda
 Copilot menggunakan pemrosesan bahasa alami untuk mengubah komentar menjadi kode. Anda dapat menjelaskan fungsionalitas yang Anda inginkan dalam komentar. Saat Anda memilih kunci, Copilot akan menghasilkan kode berdasarkan deskripsi Anda.Enter
 
 Berikut contohnya:
-> # Function to reverse a string
+> #Function to reverse a string
 > def reverse_string(s):
->     # Copilot suggests the function body here
+>     #Copilot suggests the function body here
 
 > // Function to reverse a string
 > def reverse_string(s):
@@ -341,7 +341,7 @@ Berikut contohnya:
 > def add(a, b):
 >     return a + b
 
- # Copilot might generate a test like this:
+> #Copilot might generate a test like this:
 > def test_add():
 >     assert add(2, 3) == 5
 >     assert add(-1, 1) == 0
