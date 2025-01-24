@@ -191,16 +191,165 @@ Berikut adalah beberapa fitur GitHub Copilot yang benar-benar menjadikannya alat
 
 ## Copilot untuk obrolan
 
+GitHub Copilot menghadirkan antarmuka obrolan seperti ChatGPT ke editor. Antarmuka obrolan berfokus pada skenario pengembang dan terintegrasi secara native dengan VS Code dan Visual Studio. Ini tertanam dalam IDE, dan mengenali kode apa yang telah diketik pengembang dan pesan kesalahan apa yang muncul. Seorang pengembang bisa mendapatkan analisis dan penjelasan mendalam tentang apa yang dimaksudkan untuk dilakukan blok kode, menghasilkan pengujian unit, dan bahkan mendapatkan perbaikan yang diusulkan untuk bug.
+
+## Copilot untuk permintaan pull
+
+Model GPT-4 OpenAI menambahkan dukungan di GitHub Copilot untuk tag bertenaga AI dalam deskripsi permintaan tarik melalui aplikasi GitHub yang dapat diinstal oleh admin organisasi dan pemilik repositori individu. GitHub Copilot secara otomatis mengisi tag ini berdasarkan kode yang diubah. Pengembang kemudian dapat meninjau atau memodifikasi deskripsi yang disarankan.
+
+## Copilot untuk CLI
+
+Di sebelah editor dan pull request, terminal adalah tempat di mana pengembang menghabiskan waktu paling banyak. Namun, bahkan pengembang yang paling mahir pun perlu menggulir banyak halaman untuk mengingat sintaks yang tepat dari banyak perintah. Antarmuka baris perintah (CLI) GitHub Copilot dapat menyusun perintah dan loop, dan dapat dan melemparkan bendera yang tidak jelas untuk memenuhi kueri Anda.find
+
+## Paket berlangganan
+
+Layanan ini tersedia melalui akun pribadi GitHub dengan GitHub Copilot Free dan GitHub Copilot Pro, melalui akun organisasi dengan GitHub Copilot Business, atau melalui akun perusahaan dengan GitHub Copilot Enterprise.
+
+## Bisnis GitHub Copilot
+
+GitHub Copilot Business memungkinkan Anda mengontrol siapa yang dapat menggunakan GitHub Copilot di perusahaan Anda. Setelah Anda memberikan akses ke organisasi, adminnya dapat memberikan akses kepada individu dan tim.
+
+Dengan GitHub Copilot Business, GitHub Copilot terbuka untuk setiap pengembang, tim, organisasi, dan perusahaan.
+
+Dengan fitur-fitur berikut, GitHub Copilot Business difokuskan untuk membuat organisasi lebih produktif, aman, dan terpenuhi:
+* Penyelesaian kode
+* Chat di IDE dan seluler
+* Filter kerentanan keamanan
+* Referensi kode
+* Filter untuk kode publik
+* Ganti rugi IP
+* Keamanan, keselamatan, dan privasi tingkat perusahaan
+
+## Perusahaan Copilot GitHub
+GitHub Copilot Enterprise tersedia untuk organisasi melalui GitHub Enterprise Cloud. Paket langganan ini memungkinkan tim pengembang Anda untuk:
+* Cepat pelajari basis kode Anda.
+* Cari dan buat dokumentasi.
+* Dapatkan saran berdasarkan kode internal dan privat.
+* Tinjau permintaan pull dengan cepat.
+
+GitHub Copilot Enterprise menyertakan semua yang ada di GitHub Copilot Business, ditambah lapisan personalisasi untuk organisasi. Ini menyediakan integrasi ke dalam GitHub sebagai antarmuka obrolan, sehingga pengembang dapat berbicara tentang basis kode mereka. Ini juga menyediakan tombol tindakan di seluruh platform.
+
+GitHub Copilot Enterprise dapat mengindeks basis kode organisasi untuk pemahaman yang lebih dalam dan untuk saran yang lebih disesuaikan. Ini menawarkan akses ke kustomisasi GitHub Copilot untuk menyempurnakan model pribadi untuk penyelesaian kode.
+
+Di unit berikutnya, Anda akan belajar tentang cara memulai GitHub Copilot dan beberapa konfigurasi umum.
+
+## Berinteraksi dengan Copilot
+
+Unit ini mengeksplorasi cara Anda dapat memaksimalkan interaksi Anda dengan GitHub Copilot di lingkungan pengembangan Anda. Dengan memahami fitur dan kemampuan layanan, Anda akan belajar cara menggunakannya secara efektif.
+
+Bagian berikut menjelaskan berbagai cara untuk memicu dan menggunakan GitHub Copilot, bersama dengan contoh dan pintasan untuk membantu Anda mendapatkan hasil maksimal darinya.
+
+## Saran sebaris
+
+Saran inline adalah bentuk bantuan paling langsung di Copilot. Saat Anda mengetik, Copilot menganalisis kode dan konteks Anda untuk menawarkan penyelesaian kode secara real-time. Fitur ini memprediksi apa yang mungkin ingin Anda tulis selanjutnya dan menampilkan saran dengan cara yang halus dan tidak mencolok.
+
+Saran yang ditawarkan Copilot muncul sebagai teks berwarna abu-abu di depan kursor Anda.
+* Untuk menerima saran, pilih tombol atau tombol (panah kanan).Tab>
+* Untuk menolak saran, terus ketik atau pilih tombol.Esc
+
+Saran sebaris sangat berguna saat Anda mengerjakan tugas berulang atau Anda memerlukan kode boilerplate cepat.
+
+Berikut contohnya:
+> def calculate_average(numbers):
+>     # Start typing here and watch Copilot suggest the function body
+
+## Palet perintah
+Palet perintah menyediakan akses cepat ke berbagai fungsi di Copilot, sehingga Anda dapat melakukan tugas kompleks hanya dengan beberapa penekanan tombol.
+
+1. Buka palet perintah dengan memilih (Windows atau Linux) atau (Mac).Ctrl+Shift+PCmd+Shift+P
+2. Masukkan Copilot untuk melihat perintah yang tersedia.
+3. Pilih tindakan seperti Jelaskan Ini atau Buat Pengujian Unit untuk mendapatkan bantuan.
+
+## Obrolan kopilot
+
+Obrolan Copilot adalah fitur interaktif yang memungkinkan Anda berkomunikasi dengan Copilot dengan menggunakan bahasa alami. Anda dapat mengajukan pertanyaan atau meminta cuplikan kode, dan Copilot memberikan respons berdasarkan masukan Anda.
+
+1. Buka panel obrolan Copilot di IDE Anda.
+2. Masukkan pertanyaan atau permintaan dalam bahasa alami, lalu evaluasi respons Copilot.
+
+Misalnya, Anda dapat memasukkan: "Bagaimana cara mengimplementasikan pencarian biner di Python?" Obrolan Copilot sangat ideal untuk menjelajahi konsep pengkodean baru atau mendapatkan bantuan dengan sintaks yang tidak dikenal.
+
+Copilot mungkin merespons dengan:
+> def binary_search(arr, target):
+>     left, right = 0, len(arr) - 1
+>     while left <= right:
+>         mid = (left + right) // 2
+>         if arr[mid] == target:
+>             return mid
+>         elif arr[mid] < target:
+>             left = mid + 1
+>         else:
+>             right = mid - 1
+>     return -1
+
+![image](https://github.com/user-attachments/assets/a45d59e3-67d3-40da-a9ee-5b39d438107d)
 
 
+## Obrolan sebaris
+Obrolan inline memungkinkan percakapan khusus konteks dengan Copilot langsung dalam editor kode Anda. Anda dapat menggunakan fitur ini untuk meminta modifikasi atau penjelasan kode tanpa beralih konteks.
 
+1. Tempatkan kursor Anda di tempat yang Anda inginkan bantuan.
+2. Gunakan pintasan keyboard (Windows atau Linux) atau (Mac) untuk membuka obrolan sebaris.Ctrl+ICmd+I
+3. Ajukan pertanyaan atau minta perubahan khusus untuk lokasi kode tersebut.
 
+Obrolan inline membantu Anda fokus pada bagian tertentu dari kode Anda dan mendapatkan saran yang ditargetkan.
 
+## Komentar ke kode
+Copilot menggunakan pemrosesan bahasa alami untuk mengubah komentar menjadi kode. Anda dapat menjelaskan fungsionalitas yang Anda inginkan dalam komentar. Saat Anda memilih kunci, Copilot akan menghasilkan kode berdasarkan deskripsi Anda.Enter
 
+Berikut contohnya:
+> # Function to reverse a string
+> def reverse_string(s):
+>     # Copilot suggests the function body here
 
+> // Function to reverse a string
+> def reverse_string(s):
+>     return s[::-1]
 
+![image](https://github.com/user-attachments/assets/e0e1709d-cf6e-4b4d-aad4-abc26688f682)
 
+Pendekatan ini bermanfaat untuk menyusun kode dengan cepat, terutama jika tugas Anda mudah.
 
+## Beberapa saran
+
+Untuk cuplikan kode yang kompleks, Copilot dapat menawarkan beberapa alternatif.
+
+1. Saat Copilot menawarkan saran, cari ikon bola lampu.
+2. Pilih ikon atau gunakan (Windows/Linux) atau (Mac) untuk menelusuri alternatif.Alt+]Option+]
+
+Beberapa saran membantu Anda menjelajahi berbagai pendekatan pengkodean dan memilih yang paling tepat.
+
+## Penjelasan
+Memahami kode yang ada sangat penting, terutama dalam proyek besar. Anda dapat menggunakan fitur Jelaskan Ini untuk mendapatkan penjelasan cuplikan kode.
+
+1. Pilih blok kode.
+2. Klik kanan blok kode, lalu pilih Copilot: Jelaskan Ini pada menu pintasan.
+3. Baca penjelasan yang diberikan Copilot untuk kode yang dipilih.
+
+Fitur ini berguna untuk tujuan pembelajaran dan saat Anda meninjau kode yang ditulis orang lain.
+
+## Pembuatan pengujian otomatis
+Pengujian unit sangat penting untuk memastikan kualitas dan keandalan kode. Copilot dapat menghemat waktu dan tenaga Anda dengan membuat pengujian unit untuk fungsi atau kelas Anda.
+
+1. Pilih fungsi atau kelas.
+2. Gunakan palet perintah untuk memilih Copilot: Hasilkan Pengujian Unit.
+3. Tinjau kasus pengujian yang disarankan Copilot untuk kode Anda.
+
+Berikut contohnya:
+> def add(a, b):
+>     return a + b
+
+> # Copilot might generate a test like this:
+> def test_add():
+>     assert add(2, 3) == 5
+>     assert add(-1, 1) == 0
+>     assert add(0, 0) == 0
+
+![image](https://github.com/user-attachments/assets/c85760a0-4147-4596-819d-4131198f05ab)
+
+Pembuatan pengujian otomatis membantu Anda menjaga integritas kode dan menangkap bug di awal proses pengembangan.
+
+Perlu diingat bahwa Copilot belajar dari konteks. Menjaga kode Anda terstruktur dan dikomentari dengan baik membantu Copilot memberikan bantuan yang lebih akurat dan relevan. Semakin banyak Anda berinteraksi dengan Copilot, semakin baik Anda memahami gaya dan preferensi pengkodean Anda.
 
 
 
