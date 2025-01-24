@@ -147,6 +147,53 @@ Untuk informasi lebih lanjut tentang AI yang Bertanggung Jawab, lihat sumber day
 * [Laporan Transparansi AI yang Bertanggung Jawab Microsoft](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE2PjDI)
 * [Jelajahi pendekatan Microsoft terhadap AI](https://learn.microsoft.com/en-us/training/paths/explore-microsoft-approach-ai/)
 
+# GitHub Copilot, pemrogram pasangan AI Anda
+
+## Perkenalan
+GitHub Copilot adalah alat pengembang AI skala besar pertama di dunia yang dapat membantu Anda menulis kode lebih cepat dengan lebih sedikit pekerjaan. GitHub Copilot menarik konteks dari komentar dan kode untuk menyarankan baris individual dan seluruh fungsi secara instan.
+
+Penelitian menemukan bahwa ketika GitHub Copilot membantu pengembang membuat kode lebih cepat, mereka dapat fokus pada pemecahan masalah yang lebih besar, tetap berada dalam alur lebih lama, dan merasa lebih puas dengan pekerjaan mereka.
+
+OpenAI membuat model bahasa pralatih generatif di GitHub Copilot, yang didukung oleh OpenAI Codex. Ekstensi tersedia untuk Visual Studio Code (VS Code), Visual Studio, Neovim, dan rangkaian lingkungan pengembangan terintegrasi (IDE) JetBrains.
+
+## Tujuan pembelajaran
+Di akhir modul ini, Anda akan:
+
+* Pahami bagaimana GitHub Copilot dapat membantu Anda membuat kode dengan menawarkan saran bergaya pelengkapan otomatis.
+* Pahami berbagai cara untuk memicu GitHub Copilot.
+* Pahami perbedaan antara GitHub Copilot Free, Pro, Business, dan Enterprise.
+* Ketahui cara mengonfigurasi GitHub Copilot.
+* Ketahui cara memecahkan masalah GitHub Copilot.
+
+## Prasyarat
+* Akun GitHub
+* Pemahaman dasar tentang dasar-dasar GitHub
+
+## GitHub Copilot, pemrogram pasangan AI Anda
+
+Bukan rahasia lagi bahwa AI mengganggu lanskap teknologi. AI sangat mengubah cara dunia bekerja dan cara setiap organisasi dan tim beroperasi. Kemajuan dalam AI ini berfungsi sebagai katalis dan dapat secara dramatis meningkatkan produktivitas pengembang di seluruh dunia karena mereka menggunakan dan menerapkannya dengan baik.
+
+Penambahan fitur AI ke alat pengembang yang Anda gunakan dan sukai membantu Anda berkolaborasi, mengembangkan, menguji, dan mengirimkan produk Anda lebih cepat dan lebih efisien daripada sebelumnya. GitHub Copilot adalah layanan yang memberi Anda pemrogram pasangan AI yang bekerja dengan semua bahasa pemrograman populer.
+
+Dalam penelitian terbaru, GitHub dan Microsoft menemukan bahwa pengembang mengalami peningkatan produktivitas yang signifikan ketika mereka menggunakan GitHub Copilot untuk mengerjakan proyek dan tugas dunia nyata. Faktanya, dalam tiga tahun sejak diluncurkan, pengembang telah merasakan manfaat berikut saat menggunakan GitHub Copilot:
+* 46% kode baru sekarang ditulis oleh AI
+* Produktivitas pengembang secara keseluruhan 55% lebih cepat
+* 74% developer merasa lebih fokus pada pekerjaan yang memuaskan
+
+Microsoft mengembangkan GitHub Copilot bekerja sama dengan OpenAI. GitHub Copilot didukung oleh sistem OpenAI Codex. OpenAI Codex memiliki pengetahuan luas tentang bagaimana orang menggunakan kode dan lebih mampu daripada GPT-3 dalam pembuatan kode. OpenAI Codex lebih mampu, sebagian, karena dilatih pada kumpulan data yang mencakup konsentrasi kode sumber publik yang lebih besar.
+
+GitHub Copilot tersedia sebagai ekstensi untuk VS Code, Visual Studio, Vim/Neovim, dan rangkaian IDE JetBrains.
+
+## Fitur GitHub Copilot
+GitHub Copilot memulai era baru pengembangan perangkat lunak sebagai pemrogram pasangan AI yang membuat pengembang tetap dalam arus dengan melengkapi komentar dan kode secara otomatis. Tetapi pelengkapan otomatis bertenaga AI hanyalah titik awal.
+
+Berikut adalah beberapa fitur GitHub Copilot yang benar-benar menjadikannya alat pengembang masa depan. Dengan fitur-fitur ini, GitHub Copilot lebih dari sekadar editor. Ini menjadi asisten AI yang mudah diakses di seluruh siklus hidup pengembangan.
+
+## Copilot untuk obrolan
+
+
+
+
 
 
 
