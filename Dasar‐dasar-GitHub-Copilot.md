@@ -353,6 +353,17 @@ Pembuatan pengujian otomatis membantu Anda menjaga integritas kode dan menangkap
 
 Perlu diingat bahwa Copilot belajar dari konteks. Menjaga kode Anda terstruktur dan dikomentari dengan baik membantu Copilot memberikan bantuan yang lebih akurat dan relevan. Semakin banyak Anda berinteraksi dengan Copilot, semakin baik Anda memahami gaya dan preferensi pengkodean Anda.
 
+# Menyiapkan, mengonfigurasi, dan memecahkan masalah GitHub Copilot
+
+Unit ini menjelaskan cara mendaftar ke GitHub Copilot, cara mengonfigurasi GitHub Copilot dengan menggunakan VS Code, dan cara memecahkan masalah GitHub Copilot dengan menggunakan VS Code.
+
+## Daftar ke GitHub Copilot
+Sebelum dapat mulai menggunakan GitHub Copilot, Anda perlu menyiapkan uji coba atau langganan gratis untuk akun Anda.
+
+Untuk memulai, pilih foto profil GitHub Anda, lalu pilih Pengaturan. Copilot ada di menu sebelah kiri di bawah Kode, perencanaan, dan otomatisasi.
+
+
+
 
 
 
