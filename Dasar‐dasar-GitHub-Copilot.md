@@ -1,0 +1,1 @@
+# Memahami pemrogram pasangan AI
