@@ -568,4 +568,40 @@ Hanya respons yang melewati semua filter yang dikirimkan ke pengguna. Copilot ke
 ## 7. Ulangi untuk petunjuk berikutnya
 Proses ini diulang saat Anda memberikan lebih banyak perintah, dengan Copilot terus menangani permintaan pengguna, memahami maksudnya, dan membuat kode sebagai tanggapan. Seiring waktu, Copilot menerapkan umpan balik kumulatif dan data interaksi, termasuk detail konteks, untuk meningkatkan pemahamannya tentang maksud pengguna dan menyempurnakan kemampuan pembuatan kodenya.
 
+# Data GitHub Copilot
+Dalam unit ini, kita akan membahas bagaimana GitHub Copilot menangani data untuk berbagai lingkungan, fitur, dan konfigurasi.
+
+## Penanganan data untuk saran kode GitHub Copilot
+GitHub Copilot di editor kode tidak menyimpan perintah apa pun seperti kode atau konteks lain yang digunakan untuk tujuan memberikan saran untuk melatih model dasar. Ini membuang petunjuk setelah saran dikembalikan.
+
+Pelanggan GitHub Copilot Individual dapat memilih untuk tidak membagikan perintah mereka dengan GitHub yang sebaliknya akan digunakan untuk menyempurnakan model dasar GitHub.
+
+## Penanganan data untuk obrolan GitHub Copilot
+GitHub Copilot Chat beroperasi sebagai platform interaktif, memungkinkan pengembang untuk terlibat dalam interaksi percakapan dengan asisten AI untuk menerima bantuan pengkodean. Berikut adalah langkah-langkah yang dilakukannya yang mungkin berbeda dari fitur lain seperti penyelesaian kode:
+
+* Pemformatan: Copilot dengan cermat memformat respons yang dihasilkan untuk presentasi yang optimal dalam antarmuka obrolan. Ini menyoroti cuplikan kode untuk meningkatkan keterbacaan dan dapat menyertakan opsi untuk integrasi langsung ke dalam kode Anda. Copilot menampilkan respons yang diformat di jendela Obrolan Copilot dalam IDE, memungkinkan Anda meninjau dan berinteraksi dengan informasi yang diberikan dengan mudah.
+* Keterlibatan pengguna: Anda dapat secara aktif terlibat dengan tanggapan dengan mengajukan pertanyaan lanjutan, meminta klarifikasi, atau memberikan masukan tambahan. Antarmuka obrolan memelihara riwayat percakapan untuk memfasilitasi pemahaman kontekstual dalam interaksi berikutnya.
+* Retensi data: Untuk Obrolan Copilot yang digunakan di luar editor kode, GitHub biasanya mempertahankan petunjuk, saran, dan konteks pendukung selama 28 hari. Kebijakan retensi khusus untuk Obrolan Copilot dalam editor kode dapat bervariasi.
+
+Hal yang sama berlaku untuk CLI, Mobile, dan GitHub Copilot Chat di GitHub.com.
+
+## Jenis perintah yang didukung oleh GitHub Copilot Chat
+GitHub Copilot Chat memproses berbagai petunjuk terkait pengkodean, menunjukkan keserbagunaannya sebagai asisten pengkodean percakapan. Berikut adalah beberapa jenis input umum:
+
+* Pertanyaan Langsung: Anda dapat mengajukan pertanyaan spesifik tentang konsep pengkodean, pustaka, atau pemecahan masalah masalah. Misalnya, "Bagaimana cara mengimplementasikan algoritma pengurutan cepat di Python?" atau "Mengapa komponen React saya tidak dirender?"
+* Permintaan Terkait Kode: Anda dapat meminta pembuatan, modifikasi, atau penjelasan kode. Contohnya termasuk "Tulis fungsi untuk menghitung faktorial", "Perbaiki error ini dalam kode saya", atau "Jelaskan cuplikan kode ini".
+* Kueri Terbuka: Anda dapat menjelajahi konsep pengkodean atau mencari panduan umum dengan mengajukan pertanyaan terbuka seperti "Apa praktik terbaik untuk menulis kode yang bersih?" atau "Bagaimana cara meningkatkan performa aplikasi Python saya?"
+* Perintah Kontekstual: Anda dapat memberikan cuplikan kode atau menjelaskan skenario pengkodean tertentu untuk mencari bantuan yang disesuaikan. Misalnya, "Ini bagian dari kode saya, dapatkah Anda menyarankan perbaikan?" atau "Saya sedang membangun aplikasi web, dapatkah Anda membantu saya dengan alur otentikasi?"
+
+Kemampuan Copilot Chat untuk memproses beragam jenis input meningkatkan kegunaannya sebagai pendamping pengkodean yang komprehensif.
+
+![image](https://github.com/user-attachments/assets/eaaa6c93-3bec-42e6-bd5c-b17963120f00)
+
+Meskipun GitHub Copilot Chat unggul dalam memahami dan menanggapi petunjuk, penting untuk mengakui keterbatasan jendela konteks. Ini mengacu pada jumlah kode dan teks di sekitarnya yang dapat diproses model secara bersamaan untuk menghasilkan saran. Jendela konteks GitHub Copilot biasanya berkisar dari sekitar 200-500 baris kode atau hingga beberapa ribu token. Batasan ini dapat bervariasi tergantung pada implementasi spesifik dan versi Copilot yang digunakan.
+
+Copilot Chat saat ini beroperasi dengan jendela konteks token 4k, memberikan cakupan yang lebih luas untuk memahami dan menanggapi pertanyaan pengguna dibandingkan dengan Copilot standar.
+
+Terlepas dari kemajuan ini, Anda harus memperhatikan keterbatasan jendela konteks saat membuat perintah. Memecah masalah kompleks menjadi kueri yang lebih kecil dan lebih terfokus atau memberikan cuplikan kode yang relevan dapat secara signifikan meningkatkan kemampuan model untuk memberikan respons yang akurat dan bermanfaat.
+
+
 
