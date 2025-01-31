@@ -376,8 +376,25 @@ Jika Anda menggunakan lingkungan yang berbeda, Anda dapat menemukan tautan khusu
 3. Di VS Code, pada tab Ekstensi: GitHub Copilot, pilih Instal.
 4. Jika sebelumnya Anda tidak mengotorisasi VS Code di akun GitHub Anda, Anda akan diminta untuk masuk ke GitHub di VS Code. Pilih Masuk ke GitHub.
 
+# Latihan - Kembangkan dengan saran kode yang didukung AI dengan menggunakan GitHub Copilot dan VS Code
 
+## Latihan ini memandu Anda melalui langkah-langkah berikut:
 
+* Instal GitHub Copilot dengan menggunakan GitHub Codespaces
+* Minta GitHub Copilot untuk saran kode
+* Terima saran kode dari GitHub Copilot
 
+## Peraturan
+1. Pilih tombol Mulai latihan di GitHub di bagian bawah halaman ini. Ini membawa Anda ke repositori templat GitHub publik yang meminta Anda untuk menyelesaikan serangkaian tantangan kecil.
+
+2. Pilih tombol Mulai kursus atau fitur Gunakan templat ini di repositori templat. Tindakan ini meminta Anda untuk membuat repositori baru. Kami menyarankan Anda membuat repositori publik, karena repositori privat menggunakan menit GitHub Actions.
+
+Setelah Anda membuat repositori Anda sendiri dari template, tunggu sekitar 20 detik dan segarkan.
+
+3. Ikuti petunjuk pada tab README repositori untuk memahami cara kerja latihan, tujuan pembelajarannya, dan cara menyelesaikan latihan dengan sukses.
+4. Saat Anda menyelesaikan latihan di GitHub, kembali ke modul ini untuk:
+* Pemeriksaan pengetahuan cepat.
+* Ringkasan dari apa yang Anda pelajari.
+* Lencana untuk menyelesaikan modul ini.
 
 
