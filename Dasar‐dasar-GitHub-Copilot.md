@@ -515,7 +515,57 @@ Dalam metode ini, Copilot disajikan dengan beberapa contoh, yang mencapai keseim
 
 Sekarang setelah Anda mengetahui bagaimana Copilot menggunakan perintah Anda untuk belajar, mari kita lihat secara mendalam bagaimana Copilot benar-benar menggunakan perintah Anda untuk menyarankan kode untuk Anda.
 
+# Alur proses perintah pengguna GitHub Copilot
+Dalam unit ini, kami akan menguraikan bagaimana GitHub Copilot mengubah perintah Anda menjadi kode yang cerdas dan dapat digunakan. Umumnya, GitHub Copilot menerima perintah dan mengembalikan saran kode atau respons dalam aliran datanya. Proses ini menyarankan alur masuk dan keluar.
+
+![image](https://github.com/user-attachments/assets/3763b822-78f3-45de-91f2-efbdebafb278)
+
+Mari kita telusuri semua langkah yang diambil Copilot untuk memproses perintah pengguna menjadi saran kode.
+
+## 1. Transmisi cepat dan pengumpulan konteks yang aman
+Prosesnya dimulai dengan transmisi aman dari prompt pengguna melalui HTTPS. Ini memastikan bahwa komentar bahasa alami Anda dikirim ke server GitHub Copilot dengan aman dan rahasia, melindungi informasi sensitif.
+
+GitHub Copilot dengan aman menerima perintah pengguna, yang dapat berupa obrolan Copilot atau komentar bahasa alami yang Anda berikan dalam kode Anda.
+
+Secara bersamaan, Copilot mengumpulkan detail konteks:
+
+* Kode sebelum dan sesudah posisi kursor, yang membantunya memahami konteks langsung dari prompt.
+* Nama file dan jenis file yang sedang diedit, memungkinkannya menyesuaikan saran kode dengan jenis file tertentu.
+* Informasi tentang tab terbuka yang berdekatan, memastikan bahwa kode yang dihasilkan selaras dengan segmen kode lain dalam proyek yang sama.
+* Informasi tentang struktur proyek dan jalur file
+* Informasi tentang bahasa pemrograman dan kerangka kerja
+* Pra-pemrosesan menggunakan teknik Fill-in-the-Middle (FIM) untuk mempertimbangkan konteks kode sebelumnya dan berikutnya, secara efektif memperluas pemahaman model yang memungkinkan Copilot menghasilkan saran kode yang lebih akurat dan relevan dengan memanfaatkan konteks yang lebih luas.
+
+Langkah-langkah ini menerjemahkan permintaan tingkat tinggi pengguna menjadi tugas pengkodean yang konkret.
+
+## 2. Filter proxy
+Setelah konteks dikumpulkan dan perintah dibuat, konteks akan diteruskan dengan aman ke server proksi yang dihosting di penyewa Microsoft Azure milik GitHub. Proxy memfilter lalu lintas, memblokir upaya untuk meretas prompt atau memanipulasi sistem untuk mengungkapkan detail tentang bagaimana model menghasilkan saran kode.
+
+## 3. Penyaringan toksisitas
+Copilot menggabungkan mekanisme pemfilteran konten sebelum melanjutkan ekstraksi intent dan pembuatan kode, untuk memastikan bahwa kode dan respons yang dihasilkan tidak menyertakan atau mempromosikan:
+
+* Ujaran kebencian dan konten yang tidak pantas: Copilot menggunakan algoritme untuk mendeteksi dan mencegah masuknya ujaran kebencian, bahasa yang menyinggung, atau konten yang tidak pantas yang dapat berbahaya atau menyinggung.
+* Data pribadi: Copilot secara aktif menyaring data pribadi apa pun, seperti nama, alamat, atau nomor identifikasi, untuk melindungi privasi pengguna dan keamanan data.
+
+## 4. Pembuatan kode dengan LLM
+Terakhir, prompt yang difilter dan dianalisis diteruskan ke Model LLM, yang menghasilkan saran kode yang sesuai. Saran ini didasarkan pada pemahaman Copilot tentang prompt dan konteks sekitarnya, memastikan bahwa kode yang dihasilkan relevan, fungsional, dan selaras dengan persyaratan khusus proyek.
+
+![image](https://github.com/user-attachments/assets/e313ee3b-9a17-4706-80f3-e57e9060e3d5)
+
+## 5. Pasca-pemrosesan dan validasi respons
+Setelah model menghasilkan responsnya, filter toksisitas akan menghapus konten yang dihasilkan berbahaya atau menyinggung. Server proxy kemudian menerapkan lapisan terakhir pemeriksaan untuk memastikan kualitas kode, keamanan, dan standar etika. Pemeriksaan ini meliputi:
+
+* Kualitas kode: Respons diperiksa untuk bug atau kerentanan umum, seperti skrip lintas situs (XSS) atau injeksi SQL, memastikan bahwa kode yang dihasilkan kuat dan aman.
+* Kode publik yang cocok (opsional): Secara opsional, administrator dapat mengaktifkan filter yang mencegah Copilot mengembalikan saran lebih dari ~150 karakter jika sangat mirip dengan kode publik yang ada di GitHub. Ini mencegah kecocokan kebetulan disarankan sebagai konten asli. Jika ada bagian dari respons yang gagal dalam pemeriksaan ini, itu akan terpotong atau dibuang.
 
 
+## 6. Penyampaian saran dan inisiasi loop umpan balik
+Hanya respons yang melewati semua filter yang dikirimkan ke pengguna. Copilot kemudian memulai loop umpan balik berdasarkan tindakan Anda untuk mencapai hal berikut:
+
+* Kembangkan pengetahuannya dari saran yang diterima.
+* Belajar dan tingkatkan melalui modifikasi dan penolakan sarannya.
+
+## 7. Ulangi untuk petunjuk berikutnya
+Proses ini diulang saat Anda memberikan lebih banyak perintah, dengan Copilot terus menangani permintaan pengguna, memahami maksudnya, dan membuat kode sebagai tanggapan. Seiring waktu, Copilot menerapkan umpan balik kumulatif dan data interaksi, termasuk detail konteks, untuk meningkatkan pemahamannya tentang maksud pengguna dan menyempurnakan kemampuan pembuatan kodenya.
 
 
