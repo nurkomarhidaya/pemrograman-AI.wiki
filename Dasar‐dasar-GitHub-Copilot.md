@@ -485,6 +485,37 @@ Pada contoh di atas, kami menggunakan langkah-langkah untuk memberikan lebih ban
 > Nota
 > Copilot juga menggunakan tab terbuka paralel di editor kode Anda untuk mendapatkan lebih banyak konteks tentang persyaratan kode Anda.
 
+### Berikan contoh untuk belajar
+Menggunakan contoh dapat memperjelas persyaratan dan harapan Anda, mengilustrasikan konsep abstrak, dan membuat petunjuk lebih nyata untuk Copilot.
+
+![image](https://github.com/user-attachments/assets/2fa219a6-6142-4590-be24-4ab9f423a4c0)
+
+### Tegaskan dan ulangi
+Salah satu kunci untuk membuka potensi penuh GitHub Copilot adalah praktik iterasi. Prompt pertama Anda mungkin tidak selalu menghasilkan kode yang sempurna, dan itu tidak apa-apa. Jika output pertama tidak sesuai dengan yang Anda cari, anggap sebagai langkah dalam dialog. Hapus kode yang disarankan, perkaya komentar awal Anda dengan detail dan contoh tambahan, dan minta Copilot lagi.
+
+Sekarang setelah Anda mempelajari praktik terbaik untuk meningkatkan keterampilan prompting Anda, mari kita lihat lebih dekat bagaimana Anda dapat memberikan contoh yang dapat dipelajari Copilot.
+
+### Cara Copilot belajar dari perintah Anda
+GitHub Copilot beroperasi berdasarkan model AI yang dilatih pada data dalam jumlah besar. Untuk meningkatkan pemahamannya tentang konteks kode tertentu, para insinyur sering memberikannya contoh. Praktik ini, yang umumnya ditemukan dalam pembelajaran mesin, mengarah pada pendekatan pelatihan yang berbeda seperti:
+
+### Pembelajaran tanpa tembakan
+Di sini, GitHub Copilot menghasilkan kode tanpa contoh spesifik, hanya mengandalkan pelatihan dasarnya. Misalnya, Anda ingin membuat fungsi untuk mengonversi suhu antara Celcius dan Fahrenheit. Anda dapat memulai dengan hanya menulis komentar yang menjelaskan apa yang Anda inginkan, dan Copilot mungkin dapat membuat kode untuk Anda, berdasarkan pelatihan sebelumnya, tanpa contoh lain.
+
+![image](https://github.com/user-attachments/assets/79517fdb-290e-4e2f-8e4a-bbfac0b779ef)
+
+### Pembelajaran satu kali
+Dengan pendekatan ini, satu contoh diberikan, membantu model dalam menghasilkan respons yang lebih sadar konteks. Berdasarkan contoh zero-shot sebelumnya, Anda dapat memberikan contoh fungsi konversi suhu dan kemudian meminta Copilot untuk membuat fungsi serupa lainnya. Begini tampilannya:
+
+![image](https://github.com/user-attachments/assets/860ee663-219a-4d11-89cc-07bdf895087f)
+
+### Pembelajaran beberapa tembakan
+Dalam metode ini, Copilot disajikan dengan beberapa contoh, yang mencapai keseimbangan antara ketidakpastian zero-shot dan presisi fine-tuning. Katakanlah Anda ingin membuat kode yang mengirimi Anda salam tergantung pada waktu dalam sehari. Berikut adalah versi beberapa tembakan dari prompt itu:
+
+![image](https://github.com/user-attachments/assets/8d6c35f6-dacc-45b7-b00f-4491e3ba8cb9)
+
+Sekarang setelah Anda mengetahui bagaimana Copilot menggunakan perintah Anda untuk belajar, mari kita lihat secara mendalam bagaimana Copilot benar-benar menggunakan perintah Anda untuk menyarankan kode untuk Anda.
+
+
 
 
 
