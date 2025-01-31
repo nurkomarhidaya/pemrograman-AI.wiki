@@ -423,8 +423,67 @@ Referensi
 * [Berlangganan Copilot sebagai pengguna individu](https://docs.github.com/en/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/managing-your-copilot-subscription/subscribing-to-copilot-as-an-individual-user)
 
 
+# Dasar-dasar GitHub Copilot - Memahami pemrogram pasangan AI
+Jelajahi dasar-dasar GitHub Copilot dan potensinya untuk meningkatkan produktivitas dan mendorong inovasi bagi pengembang individu dan bisnis. Temukan cara menerapkannya dalam organisasi Anda dan lepaskan kekuatannya untuk proyek Anda sendiri.
 
+Dalam jalur pembelajaran ini, Anda akan:
 
+* Dapatkan pemahaman yang komprehensif tentang perbedaan antara GitHub Copilot Individuals, GitHub Copilot Business, dan GitHub Copilot Enterprise.
+* Pahami cara memanfaatkan GitHub Copilot di berbagai lingkungan secara bertanggung jawab dan aman.
+* Pelajari fungsionalitas lanjutan GitHub Copilot dan cara menggunakannya dengan sebaik-baiknya.
+
+Prasyarat
+* Pemahaman dasar tentang dasar-dasar GitHub
+
+## Perkenalan
+GitHub Copilot, didukung oleh OpenAI, mengubah permainan dalam pengembangan perangkat lunak. GitHub Copilot dapat memahami detail rumit proyek Anda melalui pelatihan data yang berisi bahasa alami dan miliaran baris kode sumber dari sumber yang tersedia untuk umum, termasuk kode di repositori GitHub publik. Hal ini memungkinkan GitHub Copilot memberi Anda saran yang lebih sadar konteks.
+
+Tetapi untuk mendapatkan hasil maksimal dari GitHub Copilot, Anda perlu tahu tentang rekayasa cepat. Rekayasa cepat adalah cara Anda memberi tahu GitHub Copilot apa yang Anda butuhkan. Kualitas kode yang diberikannya kembali tergantung pada seberapa jelas dan akurat perintah Anda.
+
+Dalam modul ini, Anda akan mempelajari tentang: Prinsip rekayasa cepat, praktik terbaik, dan cara GitHub Copilot belajar dari perintah Anda untuk memberikan respons sadar konteks. Alur yang mendasari bagaimana GitHub Copilot memproses perintah pengguna untuk menghasilkan respons atau saran kode. Aliran data untuk saran kode dan obrolan di GitHub Copilot. LLM (Model Bahasa Besar) dan perannya dalam GitHub Copilot dan prompting. Cara membuat perintah efektif yang mengoptimalkan kinerja GitHub Copilot, memastikan presisi dan relevansi dalam setiap saran kode. Hubungan rumit antara petunjuk dan tanggapan Copilot. Cara Copilot menangani data dari perintah dalam situasi yang berbeda, termasuk transmisi aman dan pemfilteran konten.
+
+## Fondasi rekayasa yang cepat dan praktik terbaik
+
+Dalam unit ini, kita akan membahas:
+
+* Apa itu rekayasa cepat?
+* Fondasi rekayasa cepat
+* Praktik terbaik dalam rekayasa cepat
+* Cara Copilot belajar dari perintah Anda
+
+## Apa itu rekayasa cepat?
+Rekayasa cepat adalah proses menyusun instruksi yang jelas untuk memandu sistem AI, seperti GitHub Copilot, untuk menghasilkan kode yang sesuai dengan konteks yang disesuaikan dengan kebutuhan spesifik proyek Anda. Ini memastikan kode benar secara sintaksis, fungsional, dan kontekstual.
+
+Sekarang setelah Anda tahu apa itu rekayasa cepat, mari kita pelajari beberapa prinsipnya.
+
+## Prinsip rekayasa cepat
+Sebelum kita mengeksplorasi strategi tertentu, pertama-tama mari kita pahami prinsip-prinsip dasar rekayasa cepat, yang dirangkum dalam 4 Ss di bawah ini. Aturan inti ini adalah dasar untuk membuat perintah yang efektif.
+
+* Single: Selalu fokuskan prompt Anda pada satu tugas atau pertanyaan yang terdefinisi dengan baik. Kejelasan ini sangat penting untuk mendapatkan tanggapan yang akurat dan bermanfaat dari Copilot.
+* Spesifik: Pastikan instruksi Anda eksplisit dan terperinci. Kekhususan mengarah pada saran kode yang lebih dapat diterapkan dan tepat.
+* Singkat: Meskipun spesifik, jaga agar petunjuk tetap ringkas dan to the point. Keseimbangan ini memastikan kejelasan tanpa membebani Copilot atau mempersulit interaksi.
+* Surround: Gunakan nama file deskriptif dan biarkan file terkait tetap terbuka. Ini memberi Copilot konteks yang kaya, yang mengarah ke saran kode yang lebih disesuaikan.
+
+Prinsip-prinsip inti ini meletakkan dasar untuk membuat petunjuk yang efisien dan efektif. Dengan mengingat 4 Ss, mari selami lebih dalam praktik terbaik tingkat lanjut yang memastikan setiap interaksi dengan GitHub Copilot dioptimalkan.
+
+## Praktik terbaik dalam rekayasa cepat
+
+Praktik lanjutan berikut, berdasarkan 4 Ss, menyempurnakan dan meningkatkan keterlibatan Anda dengan Copilot, memastikan bahwa kode yang dihasilkan tidak hanya akurat tetapi juga selaras dengan kebutuhan dan konteks spesifik proyek Anda.
+
+### Memberikan kejelasan yang cukup
+Membangun prinsip 'Tunggal' dan 'Spesifik', selalu bertujuan untuk eksplisit dalam petunjuk Anda. Misalnya, prompt seperti "Tulis fungsi Python untuk memfilter dan mengembalikan angka genap dari daftar yang diberikan" bersifat tunggal dan spesifik.
+
+![image](https://github.com/user-attachments/assets/f6159618-25cb-4ea5-81a2-f2c8a90fb59a)
+
+### Berikan konteks yang cukup dengan detail
+Perkaya pemahaman Copilot dengan konteks, mengikuti prinsip 'Surround'. Semakin banyak informasi kontekstual yang diberikan, semakin cocok dengan saran kode yang dihasilkan. Misalnya, dengan menambahkan beberapa komentar di bagian atas kode untuk memberikan detail lebih lanjut tentang apa yang Anda inginkan, Anda dapat memberikan lebih banyak konteks kepada Copilot untuk memahami perintah Anda, dan memberikan saran kode yang lebih baik.
+
+![image](https://github.com/user-attachments/assets/cc0c4796-a2b6-4845-83bc-4e4d53e595af)
+
+Pada contoh di atas, kami menggunakan langkah-langkah untuk memberikan lebih banyak detail sambil membuatnya singkat. Praktik ini mengikuti prinsip 'Pendek', menyeimbangkan detail dengan keringkasan untuk memastikan kejelasan dan ketepatan dalam komunikasi.
+
+> Nota
+> Copilot juga menggunakan tab terbuka paralel di editor kode Anda untuk mendapatkan lebih banyak konteks tentang persyaratan kode Anda.
 
 
 
