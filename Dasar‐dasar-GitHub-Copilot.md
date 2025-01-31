@@ -603,5 +603,52 @@ Copilot Chat saat ini beroperasi dengan jendela konteks token 4k, memberikan cak
 
 Terlepas dari kemajuan ini, Anda harus memperhatikan keterbatasan jendela konteks saat membuat perintah. Memecah masalah kompleks menjadi kueri yang lebih kecil dan lebih terfokus atau memberikan cuplikan kode yang relevan dapat secara signifikan meningkatkan kemampuan model untuk memberikan respons yang akurat dan bermanfaat.
 
+# Model Bahasa Besar (LLM) GitHub Copilot
+GitHub Copilot didukung oleh Model Bahasa Besar (LLM) untuk membantu Anda menulis kode dengan mulus. Dalam unit ini, kami fokus untuk memahami integrasi dan dampak LLM di GitHub Copilot. Mari kita tinjau topik-topik berikut:
+
+* Apa itu LLM?
+* Peran LLM di GitHub Copilot dan dorongan
+* Menyempurnakan LLM
+* Penyetelan halus LoRA
+
+## Apa itu LLM?
+Model Bahasa Besar (LLM) adalah model kecerdasan buatan yang dirancang dan dilatih untuk memahami, menghasilkan, dan memanipulasi bahasa manusia. Model-model ini tertanam dengan kemampuan untuk menangani berbagai tugas yang melibatkan teks, berkat banyaknya data teks yang mereka latih. Berikut adalah beberapa aspek inti yang perlu dipahami tentang LLM:
+
+## Volume data pelatihan
+LLM terpapar pada sejumlah besar teks dari berbagai sumber. Paparan ini membekali mereka dengan pemahaman yang luas tentang bahasa, konteks, dan seluk-beluk yang terlibat dalam berbagai bentuk komunikasi.
+
+## Pemahaman kontekstual
+Mereka unggul dalam menghasilkan teks yang relevan dan koheren secara kontekstual. Kemampuan mereka untuk memahami konteks memungkinkan mereka untuk memberikan kontribusi yang bermakna, baik itu menyelesaikan kalimat, paragraf, atau bahkan menghasilkan seluruh dokumen yang sesuai secara kontekstual.
+
+## Pembelajaran mesin dan integrasi AI
+LLM didasarkan pada pembelajaran mesin dan prinsip kecerdasan buatan. Mereka adalah jaringan saraf dengan jutaan, atau bahkan miliaran, parameter yang disesuaikan selama proses pelatihan untuk memahami dan memprediksi teks secara efektif.
+
+## Fleksibilitas
+Model ini tidak terbatas pada jenis teks atau bahasa tertentu. Mereka dapat disesuaikan dan disesuaikan untuk melakukan tugas-tugas khusus, menjadikannya sangat serbaguna dan dapat diterapkan di berbagai domain dan bahasa.
+
+## Peran LLM di GitHub Copilot dan dorongan
+GitHub Copilot menggunakan LLM untuk memberikan saran kode yang sadar konteks. LLM tidak hanya mempertimbangkan file saat ini tetapi juga file dan tab terbuka lainnya di IDE untuk menghasilkan penyelesaian kode yang akurat dan relevan. Pendekatan dinamis ini memastikan saran yang disesuaikan, meningkatkan produktivitas Anda.
+
+## Menyempurnakan LLM
+Fine-tuning adalah proses penting yang memungkinkan kita menyesuaikan model bahasa besar (LLM) yang telah dilatih sebelumnya untuk tugas atau domain tertentu. Ini melibatkan pelatihan model pada kumpulan data khusus tugas yang lebih kecil, yang dikenal sebagai kumpulan data target, sambil menggunakan pengetahuan dan parameter yang diperoleh dari kumpulan data besar yang telah dilatih sebelumnya, yang disebut sebagai model sumber.
+
+![image](https://github.com/user-attachments/assets/eaf32a5b-aa9b-43aa-8ad7-6914c548d9b4)
+
+Penyetelan sangat penting untuk mengadaptasi LLM untuk tugas-tugas tertentu, meningkatkan kinerjanya. Namun, GitHub melangkah lebih jauh dengan menggunakan metode fine tuning LoRA, yang akan kita bahas selanjutnya.
+
+## Penyetelan halus LoRA
+Penyetelan penuh tradisional berarti melatih semua bagian jaringan saraf, yang bisa lambat dan sangat bergantung pada sumber daya. Tapi penyesuaian LoRA (Low-Rank Adaptation) adalah alternatif yang cerdas. Ini digunakan untuk membuat model bahasa (LLM) yang telah dilatih sebelumnya bekerja lebih baik untuk tugas-tugas tertentu tanpa mengulang semua pelatihan.
+
+Begini cara kerja LoRA:
+
+* LoRA menambahkan bagian yang lebih kecil yang dapat dilatih ke setiap lapisan model yang telah dilatih sebelumnya, alih-alih mengubah semuanya.
+* Model aslinya tetap sama, yang menghemat waktu dan sumber daya.
+
+Apa yang hebat tentang LoRA:
+
+* Ini mengalahkan metode adaptasi lain seperti adaptor dan penyetelan awalan.
+* Ini seperti mendapatkan hasil yang bagus dengan lebih sedikit bagian yang bergerak.
+
+Secara sederhana, penyesuaian LoRA adalah tentang bekerja lebih cerdas, bukan lebih keras, untuk membuat LLM lebih baik untuk persyaratan pengkodean spesifik Anda saat menggunakan Copilot.
 
 
