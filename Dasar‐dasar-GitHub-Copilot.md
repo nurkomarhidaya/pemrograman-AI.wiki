@@ -651,4 +651,19 @@ Apa yang hebat tentang LoRA:
 
 Secara sederhana, penyesuaian LoRA adalah tentang bekerja lebih cerdas, bukan lebih keras, untuk membuat LLM lebih baik untuk persyaratan pengkodean spesifik Anda saat menggunakan Copilot.
 
+![image](https://github.com/user-attachments/assets/2215f3c8-735b-48d3-8f27-a05faad5a67e)
 
+![image](https://github.com/user-attachments/assets/0e4fbd26-da4c-4d16-9324-0b34acdcd8c7)
+
+## Ringkasan
+Dalam modul ini, kami mengungkapkan seluk-beluk pengoptimalan GitHub Copilot melalui prompting yang efektif. Memanfaatkan potensi maksimum alat terletak pada seni dan ilmu rekayasa cepat. Sekarang, Anda dilengkapi dengan keterampilan dan wawasan yang disempurnakan untuk meningkatkan pengalaman dan output pengkodean Anda. Dengan selesainya modul ini, Anda telah mempelajari:
+
+Prinsip rekayasa cepat, praktik terbaik, dan cara GitHub Copilot belajar dari perintah Anda untuk memberikan respons sadar konteks. Alur yang mendasari bagaimana GitHub Copilot memproses perintah pengguna untuk menghasilkan respons atau saran kode. Aliran data untuk saran kode dan obrolan di GitHub Copilot. LLM (Model Bahasa Besar) dan perannya dalam GitHub Copilot dan prompting. Cara membuat perintah efektif yang mengoptimalkan kinerja GitHub Copilot, memastikan presisi dan relevansi dalam setiap saran kode. Hubungan rumit antara petunjuk dan tanggapan Copilot. Cara Copilot menangani data dari perintah dalam situasi yang berbeda, termasuk transmisi aman dan pemfilteran konten.
+
+## Referensi
+* [Di dalam GitHub: Bekerja dengan Model Bahasa Besar (LLM) di belakang GitHub Copilot - Blog GitHub](https://github.blog/2023-05-17-inside-github-working-with-the-llms-behind-github-copilot/)
+* [Cara menggunakan GitHub Copilot: Petunjuk, tips, dan kasus penggunaan - Blog GitHub](https://github.blog/2023-06-20-how-to-write-better-prompts-for-github-copilot/)
+* [Cara copilot GitHub menangani data](https://resources.github.com/learn/pathways/copilot/essentials/how-github-copilot-handles-data/)
+
+Memberikan umpan balik
+[Kirim umpan balik konten atau perubahan yang disarankan](https://github.com/githubpartners/microsoft-learn/issues/new/choose) untuk modul Microsoft Learn ini. GitHub memelihara konten dan anggota tim akan melakukan triase permintaan. Terima kasih telah meluangkan waktu untuk meningkatkan konten kami!
