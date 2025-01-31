@@ -397,4 +397,35 @@ Setelah Anda membuat repositori Anda sendiri dari template, tunggu sekitar 20 de
 * Ringkasan dari apa yang Anda pelajari.
 * Lencana untuk menyelesaikan modul ini.
 
+![image](https://github.com/user-attachments/assets/4b527ee5-62e2-4f82-a7b7-9247a88149e2)
+
+## Ringkasan
+
+GitHub sedang bekerja untuk mempersonalisasi GitHub Copilot untuk setiap tim, proyek, dan repositori yang menggunakannya. Tujuannya adalah untuk meningkatkan siklus hidup pengembangan perangkat lunak, mulai dari menulis kode hingga mengirimkan permintaan tarik dan seterusnya.
+
+Bersama dengan [model pengetahuan Microsoft](https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/), GitHub memanfaatkan reservoir data dan wawasan yang ada di setiap organisasi untuk memperkuat hubungan antara semua pekerja dan pengembang. Wawasan ini membantu setiap ide untuk beralih dari kode menjadi kenyataan tanpa gesekan. Pada saat yang sama, GitHub terus berinovasi dan memperbarui jantung GitHub Copilot, pemrogram pasangan AI yang memulai semuanya.
+
+GitHub Copilot menggembar-gemborkan generasi baru pengembang yang lebih produktif, terpenuhi, dan bahagia yang mengirimkan perangkat lunak yang lebih baik untuk semua orang.
+
+Sekarang setelah Anda menyelesaikan modul ini, Anda harus dapat:
+* Jelaskan fitur GitHub Copilot dan paket berlangganan (Gratis, Pro, Bisnis, dan Perusahaan).
+* Mulai dan konfigurasikan GitHub Copilot.
+* Kembangkan dengan menggunakan GitHub Copilot dan VS Code.
+
+Referensi
+* [Fitur GitHub Copilot](https://github.com/features/copilot)
+* [Penelitian: mengukur dampak GitHub Copilot terhadap produktivitas dan kebahagiaan pengembang](https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/)
+* [Apa itu GitHub Copilot?](https://docs.github.com/en/copilot/about-github-copilot/what-is-github-copilot)
+* [Tentang IDE GitHub Copilot dan JetBrains](https://docs.github.com/copilot/using-github-copilot/getting-code-suggestions-in-your-ide-with-github-copilot?tool=jetbrains#about-github-copilot-and-jetbrains-ides)
+* [Tentang GitHub Copilot dan Vim/Neovim](https://docs.github.com/copilot/using-github-copilot/getting-code-suggestions-in-your-ide-with-github-copilot?tool=vimneovim#about-github-copilot-and-vimneovim)
+* [Tentang GitHub Copilot dan Visual Studio](https://docs.github.com/copilot/using-github-copilot/getting-code-suggestions-in-your-ide-with-github-copilot?tool=visualstudio#about-github-copilot-and-visual-studio)
+* [Melihat log untuk GitHub Copilot di lingkungan Anda](https://docs.github.com/copilot/troubleshooting-github-copilot/viewing-logs-for-github-copilot-in-your-environment)
+* [Berlangganan Copilot sebagai pengguna individu](https://docs.github.com/en/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/managing-your-copilot-subscription/subscribing-to-copilot-as-an-individual-user)
+
+
+
+
+
+
+
 
