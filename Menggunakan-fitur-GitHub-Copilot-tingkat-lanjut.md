@@ -62,5 +62,18 @@ Visual Studio Code memiliki fitur yang disebut agen yang memungkinkan Anda berin
 Agen lain adalah , yang mengetahui seluruh ruang kerja Anda. Ini memungkinkan Anda untuk mengajukan pertanyaan tentang seluruh proyek. Untuk menggunakan agen, awali pertanyaan Anda dengan agen, misalnya: .@workspace@workspace how can I package this project?
 
 
+# Latihan - Menyiapkan GitHub Copilot untuk bekerja dengan Visual Studio Code
+Dalam latihan ini, kami membuat repositori baru menggunakan templat GitHub untuk API web yang menggunakan bahasa pemrograman Python.
 
+## Penyiapan lingkungan
+Pertama, Anda perlu meluncurkan lingkungan Codespaces, yang telah dikonfigurasi sebelumnya dengan ekstensi GitHub Copilot.
+
+1. Buka [Codespace dengan lingkungan yang telah dikonfigurasi sebelumnya](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot) di browser Anda.
+2. Pada halaman Buat codespace, tinjau pengaturan konfigurasi Codespace, lalu pilih Buat codespace baru.
+3. Tunggu hingga Codespace dimulai. Proses startup ini bisa memakan waktu beberapa menit.
+4. Latihan yang tersisa dalam proyek ini berlangsung dalam konteks wadah pengembangan ini.
+
+### Penting
+
+Semua akun GitHub dapat menggunakan Codespaces hingga 60 jam gratis setiap bulan dengan 2 instans inti. Untuk informasi selengkapnya, lihat [GitHub Codespaces bulanan termasuk penyimpanan dan jam inti](https://docs.github.com/billing/managing-billing-for-github-codespaces/about-billing-for-github-codespaces#monthly-included-storage-and-core-hours-for-personal-accounts).
 
