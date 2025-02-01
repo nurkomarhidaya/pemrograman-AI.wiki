@@ -32,43 +32,34 @@ Keterampilan
 * [Akun GitHub](https://github.com/login)
 * [Akses ke GitHub Copilot](https://github.com/github-copilot/signup)
 
+# Fitur GitHub Copilot tingkat lanjut
+Seringkali, ketika Anda bekerja dengan kode, Anda perlu meninjau dokumentasi proyek selain pustaka dan dokumentasi kerangka kerja. Untuk menulis kode atau dokumentasi, Anda harus memiliki pemahaman yang baik tentang basis kode. Tugas-tugas seperti memperbaiki bug dan menulis tes bisa memakan waktu, tetapi pada saat yang sama diperlukan untuk sebagian besar proyek. Untungnya, GitHub Copilot memiliki beberapa fitur canggih yang dapat membuat tugas-tugas ini lebih mudah dan lebih efisien.
 
+## Dasar-dasar
+Ketika GitHub Copilot diaktifkan, ini memberi Anda saran. Saran ini disebut teks hantu. Anda dapat mengabaikan teks hantu, atau menerimanya dengan menekan tombol Tab. Saran tidak memerlukan prompt karena secara default GitHub Copilot menggunakan file yang telah Anda buka sebagai konteks. Namun, Anda dapat memberikan perintah menggunakan komentar, jendela obrolan, atau obrolan sebaris dalam kode Anda.
 
+## Mengobrol dengan GitHub Copilot
 
-# Gunakan fitur GitHub Copilot tingkat lanjut dengan aplikasi Python.
+GitHub Copilot memungkinkan Anda untuk melakukan diskusi interaktif menggunakan fitur obrolan. Di Visual Studio Code, Anda dapat mengklik ikon obrolan di bilah sisi kiri, yang membuka antarmuka obrolan di panel khusus.
 
-## Tujuan pembelajaran
-Pada akhir modul ini, Anda akan dapat:
+Di panel ini, Anda dapat mengajukan pertanyaan tentang kode yang sedang Anda kerjakan atau pertanyaan terkait perangkat lunak lainnya.
 
-* Terapkan perintah garis miring untuk membuat perubahan kode
-* Berinteraksi dengan GitHub Copilot menggunakan fitur Obrolan.
-* Ajukan pertanyaan tentang proyek Anda menggunakan agen
+## Menggunakan obrolan inline
+Selain panel obrolan khusus, Anda dapat menggunakan obrolan sebaris. Ini memungkinkan Anda untuk berinteraksi dengan GitHub Copilot tanpa meninggalkan kode Anda.
 
-![image](https://github.com/user-attachments/assets/5a87d88d-da9f-4ebc-a9e4-5c7b7ce41c16)
+Akses obrolan inline dengan menggunakan Ctrl+i di Windows atau Command+i di Mac. Salah satu manfaat menggunakan obrolan sebaris adalah Anda tidak perlu beralih konteks dengan membuka panel lain. Saran dan interaksi terjadi lebih dekat dengan kode.
 
-![image](https://github.com/user-attachments/assets/0198163d-0090-4854-9352-8e0e679d8d39)
+## Perintah garis miring
+Di dalam panel obrolan atau saat menggunakan obrolan sebaris, Anda dapat menggunakan perintah garis miring. Perintah ini memungkinkan GitHub Copilot menggunakan maksud tertentu untuk menyelesaikan tugas pengembangan umum dengan cepat.
 
-## Ringkasan
+Jika Anda mengetikkan garis miring di panel obrolan atau obrolan sebaris, Anda akan melihat menu drop-down dengan semua perintah garis miring yang tersedia. Misalnya, perintah garis miring membantu Anda menulis pengujian, sedangkan perintah ditujukan untuk menulis dokumentasi./tests/docs
 
-GitHub Copilot adalah alat yang menawarkan banyak cara untuk berinteraksi dengan proyek Anda, dan membantu Anda menjadi pengembang yang lebih efisien. Menambahkan pengujian, memperbaiki bug, atau menghasilkan otomatisasi memungkinkan Anda meningkatkan siklus hidup pengembangan untuk proyek Anda.
+Menggunakan perintah garis miring tertentu untuk membuat pertanyaan adalah cara yang baik untuk mendapatkan tanggapan yang lebih baik tanpa harus menulis perintah yang lebih panjang.
 
-Sekarang setelah Anda menyelesaikan modul ini, Anda harus dapat:
-* Gunakan fitur GitHub Copilot seperti obrolan, agen, obrolan sebaris, dan perintah garis miring, yang menawarkan lebih banyak fleksibilitas untuk menyelesaikan tugas pengkodean.
-* Terapkan agen menggunakan GitHub Copilot Chat untuk menyediakan lebih banyak konten saat mencoba mendapatkan output yang relevan dengan proyek Anda.@workspace
+## Agen
+Visual Studio Code memiliki fitur yang disebut agen yang memungkinkan Anda berinteraksi dengan GitHub Copilot. Agen ini memungkinkan Anda mengajukan pertanyaan menggunakan konteks tertentu. Misalnya, agen membantu Anda mengobrol dengan GitHub Copilot untuk berinteraksi dengan terminal.@terminal
 
-## Menghapus sumber daya Codespaces Anda
-Untuk menghindari menghabiskan semua waktu GitHub Codespaces bulanan Anda, penting untuk menghapus semua sumber daya Anda setelah Anda mengunggah perubahan ke repositori Anda. Ikuti langkah-langkah berikut untuk menghapus sumber daya Anda:
-
-1. Buka [Codespaces di GitHub di sini](https://github.com/codespaces).
-2. Temukan instans Codespace Anda dari daftar, dan pilih menu tiga titik untuk menampilkan opsi Anda.
-3. Pilih Hapus untuk menghapus instans Codespace Anda.
-
-## Referensi
-* [Apa itu GitHub Copilot?](https://learn.microsoft.com/en-us/shows/introduction-to-github-copilot/what-is-github-copilot-1-of-6?WT.mc_id=academic-105743-bethanycheum)
-* [Pengantar GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/?WT.mc_id=academic-105778-alfredodeza)
-* [Kode dengan GitHub Codespaces](https://learn.microsoft.com/en-us/training/modules/code-with-github-codespaces/?WT.mc_id=academic-105779-alfredodeza)
-
-
+Agen lain adalah , yang mengetahui seluruh ruang kerja Anda. Ini memungkinkan Anda untuk mengajukan pertanyaan tentang seluruh proyek. Untuk menggunakan agen, awali pertanyaan Anda dengan agen, misalnya: .@workspace@workspace how can I package this project?
 
 
 
