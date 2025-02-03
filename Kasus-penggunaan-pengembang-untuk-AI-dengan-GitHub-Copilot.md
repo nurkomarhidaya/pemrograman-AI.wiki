@@ -316,6 +316,8 @@ Survei Pengembang GitHub Copilot adalah komponen penting dalam memahami dan meni
 
 Dengan memanfaatkan REST API dan survei untuk metrik penggunaan GitHub Copilot, Anda dapat melampaui bukti anekdot dan mendapatkan wawasan konkret tentang bagaimana GitHub Copilot memengaruhi proses pengkodean Anda. Pendekatan berbasis data ini memungkinkan pengambilan keputusan yang tepat dan peningkatan berkelanjutan pada peran GitHub Copilot dalam alur kerja pengembangan dan membantu mengidentifikasi area di mana penggunaannya dapat dioptimalkan untuk manfaat maksimal.
 
+# Pemeriksaan pengetahuan
+
 
 
 
