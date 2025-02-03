@@ -118,3 +118,28 @@ Memahami batasan ini sangat penting untuk mengelola pengecualian konten secara e
 
 ## Memecahkan masalah umum dengan GitHub Copilot
 
+Mari jelajahi masalah umum dengan GitHub Copilot dan cara memecahkan masalahnya.
+
+### Saran kode tidak ada
+Salah satu masalah paling umum yang dihadapi pengguna dengan GitHub Copilot adalah tidak adanya saran kode. Jika Copilot tidak memberikan saran kode di editor Anda, coba tindakan pemecahan masalah berikut:
+
+* Periksa koneksi internet Anda: Pastikan Anda memiliki koneksi internet yang stabil, karena GitHub Copilot memerlukan koneksi aktif agar berfungsi dengan baik.
+* Perbarui ekstensi Copilot: Pastikan Anda menggunakan versi terbaru ekstensi GitHub Copilot. Versi yang lebih lama mungkin tidak berkomunikasi secara efektif dengan server Copilot.
+* Verifikasi kompatibilitas IDE: Konfirmasikan bahwa IDE Anda kompatibel dengan GitHub Copilot. Beberapa IDE mungkin memerlukan konfigurasi atau pembaruan tertentu untuk bekerja dengan Copilot.
+* Meninjau pengecualian konten: Jika file tertentu dikecualikan dari analisis Copilot, saran mungkin tidak muncul untuk file tersebut. Periksa pengaturan pengecualian konten untuk memastikannya dikonfigurasi dengan benar.
+
+Dengan mengambil tindakan ini, Anda sering dapat menyelesaikan masalah yang terkait dengan saran kode yang hilang dan memastikan bahwa Copilot berfungsi seperti yang diharapkan.
+
+### Pengecualian konten tidak berfungsi seperti yang diharapkan
+Pengecualian konten dirancang untuk mencegah GitHub Copilot menggunakan file atau direktori tertentu. Namun, pengecualian konten mungkin tidak berfungsi seperti yang diharapkan dalam beberapa skenario. Berikut adalah beberapa masalah umum dan penyelesaiannya:
+
+* Penerapan pengecualian yang tertunda: Setelah Anda menambahkan atau mengubah pengecualian konten, perubahan dapat memakan waktu hingga 30 menit untuk diterapkan di IDE tempat setelan sudah dimuat. Untuk segera menerapkan perubahan, muat ulang setelan pengecualian konten di IDE Anda.
+
+* Ruang lingkup pengecualian yang tidak memadai:
+ 1. Pengaturan pengecualian konten hanya berlaku untuk anggota organisasi tempat Anda mengonfigurasi pengecualian. Pastikan bahwa semua anggota tim yang relevan memiliki pengaturan yang sesuai yang diterapkan.
+
+ 1. Periksa ikon GitHub Copilot di bilah status. Jika pengecualian konten GitHub Copilot berlaku untuk file, ikon GitHub Copilot memiliki garis diagonal melaluinya. Arahkan kursor ke ikon untuk melihat apakah organisasi atau repositori induk menonaktifkan GitHub Copilot untuk file tersebut.
+
+
+* Batasan khusus IDE: Di beberapa IDE, pengecualian konten mungkin tidak berlaku saat Anda menggunakan fitur tertentu, seperti GitHub Copilot Chat. Waspadai batasan ini dan sesuaikan alur kerja Anda.
+
