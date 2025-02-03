@@ -153,3 +153,56 @@ Dengan beradaptasi dengan preferensi pengembang umum ini, GitHub Copilot menjadi
 
 Di unit berikutnya, kita akan mengeksplorasi bagaimana GitHub Copilot memengaruhi berbagai tahapan Siklus Hidup Pengembangan Perangkat Lunak, yang lebih lanjut menunjukkan nilainya di seluruh proses pengembangan.
 
+# AI dalam Siklus Hidup Pengembangan Perangkat Lunak (SDLC)
+
+Kemampuan GitHub Copilot melampaui tugas pengkodean individu, memengaruhi berbagai tahap Siklus Hidup Pengembangan Perangkat Lunak. Unit ini mengeksplorasi bagaimana GitHub Copilot meningkatkan fase SDLC yang berbeda, mulai dari perencanaan awal hingga penyebaran dan pemeliharaan.
+
+## Meningkatkan SDLC dengan GitHub Copilot
+
+![image](https://github.com/user-attachments/assets/f5ccaaac-6a1f-4d20-baf5-71d4eb1123c7)
+
+Mari kita periksa bagaimana GitHub Copilot dapat berdampak positif pada setiap tahap SDLC:
+
+## Analisis kebutuhan
+Meskipun GitHub Copilot tidak secara langsung mengumpulkan persyaratan, ini dapat membantu menerjemahkan persyaratan ke dalam struktur kode awal:
+
+* Pembuatan prototipe cepat: Buat cuplikan kode dengan cepat berdasarkan deskripsi tingkat tinggi, memungkinkan pengembangan bukti konsep yang lebih cepat.
+* Implementasi cerita pengguna: Ubah cerita pengguna menjadi definisi fungsi atau kelas awal, memberikan titik awal untuk pengembangan.
+* Desain API: Sarankan struktur API berdasarkan fungsionalitas yang dijelaskan, membantu menyempurnakan arsitektur sistem.
+
+## Desain & pengembangan
+Di sinilah GitHub Copilot benar-benar bersinar, menawarkan peningkatan produktivitas yang signifikan:
+
+* Pembuatan kode boilerplate: Buat struktur kode berulang secara otomatis, menghemat waktu untuk tugas penyiapan.
+* Implementasi pola desain: Sarankan pola desain yang tepat berdasarkan konteks masalah, mempromosikan praktik terbaik.
+* Pengoptimalan kode: Tawarkan alternatif kode yang lebih efisien, membantu pengembang menulis kode yang berkinerja baik sejak awal.
+* Terjemahan lintas bahasa: Membantu menerjemahkan konsep atau cuplikan kode antara bahasa pemrograman yang berbeda.
+
+## Pengujian & jaminan kualitas
+GitHub Copilot dapat secara signifikan merampingkan proses pengujian:
+
+* Pembuatan pengujian unit: Hasilkan kasus pengujian berdasarkan tanda tangan dan perilaku fungsi, memastikan cakupan pengujian yang komprehensif.
+* Pengujian pembuatan data: Buat kumpulan data pengujian yang realistis, menghemat waktu pembuatan data manual.
+* Identifikasi kasus tepi: Sarankan skenario pengujian yang mencakup kasus tepi, meningkatkan ketahanan pengujian.
+* Saran pernyataan: Usulkan pernyataan yang sesuai berdasarkan perilaku yang diharapkan dari kode yang sedang diuji.
+
+## Penyebaran
+Meskipun tidak terlibat langsung dalam proses penyebaran, GitHub Copilot dapat membantu dalam tugas-tugas terkait:
+
+* Pembuatan file konfigurasi: Membantu membuat file konfigurasi penyebaran untuk berbagai lingkungan.
+* Bantuan skrip penyebaran: Sarankan perintah atau skrip untuk tugas penyebaran umum.
+* Pembaruan dokumentasi: Membantu memperbarui dokumentasi penerapan untuk mencerminkan perubahan terbaru.
+
+## Pemeliharaan & dukungan
+GitHub Copilot terbukti berharga dalam tugas pemeliharaan yang sedang berlangsung:
+
+* Saran perbaikan bug: Usulkan perbaikan potensial untuk masalah yang dilaporkan berdasarkan pesan kesalahan dan kode di sekitarnya.
+* Pemfaktoran ulang kode: Sarankan perbaikan pada kode yang ada, membantu menjaga basis kode tetap modern dan efisien.
+* Pembaruan dokumentasi: Membantu menjaga komentar kode dan dokumentasi tetap sinkron dengan perubahan.
+* Pemahaman kode warisan: Bantu pengembang memahami dan bekerja dengan kode yang tidak dikenal atau lama dengan memberikan penjelasan dan yang setara modern.
+
+Dengan melibatkan GitHub Copilot di seluruh SDLC, tim pengembangan dapat mengalami peningkatan efisiensi, konsistensi, dan kualitas kode di semua tahap pengembangan perangkat lunak. Pendekatan yang dibantu AI ini memungkinkan pengembang untuk lebih fokus pada pemecahan masalah yang kreatif dan lebih sedikit pada tugas pengkodean yang berulang, yang berpotensi mengarah pada siklus pengembangan yang lebih cepat dan produk perangkat lunak berkualitas lebih tinggi.
+
+Di unit berikutnya, kita akan mengeksplorasi keterbatasan GitHub Copilot dan membahas cara mengukur dampaknya terhadap produktivitas pengembangan.
+
+
