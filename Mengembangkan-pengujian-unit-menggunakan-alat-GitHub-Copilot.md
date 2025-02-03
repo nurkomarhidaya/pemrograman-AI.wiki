@@ -264,9 +264,41 @@ Nama proyek harus mencerminkan nama kelas yang Anda uji dan harus unik dalam sol
 
 Anda juga dapat membuat proyek pengujian xUnit menggunakan terminal Visual Studio Code. Buka terminal, navigasikan ke folder Numbers, lalu jalankan perintah berikut:
 
-'''
+```plaintext
 dotnet new xunit -n PrimeService.UnitTests
-'''
+```
+
+6. Pilih Buat Proyek, lalu perluas folder PrimeService.UnitTests.
+
+7. Hapus file UnitTest1.cs yang dibuat dengan proyek PrimeService.UnitTests.
+
+Sebelum membuat pengujian unit baru, Anda perlu menambahkan referensi ke proyek pengujian unit yang menunjuk ke proyek kelas yang ingin Anda uji.
+
+8. Untuk menambahkan referensi ke proyek kode Anda, klik kanan PrimeService.UnitTests, pilih Tambahkan Referensi Proyek, lalu pilih Angka.
+
+9. Untuk membuat kelas untuk pengujian unit Anda, klik kanan PrimeService.UnitTests, pilih File Baru, pilih Class, ketik PrimeServiceTests, lalu tekan Enter.
+
+Visual Studio Code akan membuka file PrimeServiceTests.cs untuk Anda.
+
+10. Luangkan waktu sebentar untuk memeriksa file PrimeServiceTests.cs.
+
+File Anda harus mirip dengan cuplikan kode berikut:
+
+
+```plaintext
+namespace PrimeService.UnitTests;
+
+public class PrimeServiceTests
+{
+
+}
+
+```
+
+
+
+
+
 
 
 
