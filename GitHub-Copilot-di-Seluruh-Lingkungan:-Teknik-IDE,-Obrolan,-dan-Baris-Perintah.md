@@ -134,26 +134,7 @@ Dalam contoh di atas, kami memberikan komentar yang menguraikan langkah-langkah 
 > #  b. Tukar jika urutannya salah
 > # 3. Elemen terbesar yang tidak diurutkan akan "array" ke posisi yang benar
 
-> def bubble_sort(arr):
->     n = len(arr)
->     # 1. Ulangi daftar sebanyak n-1 kali
->     for i in range(n-1):
->         # 2. untuk setiap iterasi:
->         for j in range(0, n-i-1):
->             # 2a. Bandingkan elemen yang berdekatan
->             if arr[j] > arr[j+1]:
->                 # 2b. Tukar jika urutannya salah
->                 arr[j], arr[j+1] = arr[j+1], arr[j]
->     # 3. Elemen terbesar yang tidak diurutkan akan "array" ke posisi yang benar
->     return arr
-
-> # Contoh penggunaan
-> if __name__ == "__main__":
->     example_array = [64, 34, 25, 12, 22, 11, 90]
->     sorted_array = bubble_sort(example_array)
->     print("Sorted array is:", sorted_array)
-
-
+![image](https://github.com/user-attachments/assets/97549bec-ad37-4ab6-8fe7-df809fe4bb51)
 
 ## Obrolan GitHub Copilot
 GitHub Copilot Chat adalah fitur lanjutan dari ekosistem GitHub Copilot, yang dirancang untuk menyediakan asisten AI percakapan interaktif kepada pengembang langsung di dalam lingkungan pengembangan mereka. Ini memungkinkan pengembang untuk melakukan percakapan bahasa alami tentang kode mereka, mengajukan pertanyaan, dan menerima tanggapan dan saran cerdas secara real-time. Dalam unit ini, kita akan membahas:
@@ -195,7 +176,42 @@ Untuk meningkatkan akurasi dan relevansi respons yang disediakan oleh GitHub Cop
 
 * Referensi file: Anda dapat menentukan file tertentu dalam pertanyaan Anda dengan menambahkan a sebelum nama file.#file:
 
+![image](https://github.com/user-attachments/assets/e7928668-c79c-4f4f-9df8-2a5d0c0e357c)
 
+Misalnya, jika Anda bekerja dengan file bernama , Anda dapat menggunakan perintah #file untuk memilihnya dan mereferensikannya langsung dalam pertanyaan Anda sebagai . Ini memberi tahu Copilot Chat untuk fokus pada konten file tersebut saat membuat respons.controller.js#file:controller.js
+
+![image](https://github.com/user-attachments/assets/c88826e8-0093-476c-bf99-61c1dd3dce8e)
+
+* Referensi Lingkungan: Anda dapat mereferensikan seluruh solusi atau ruang kerja dengan menggunakan . Hal ini memungkinkan Obrolan Copilot untuk mempertimbangkan konteks yang lebih luas dari proyek dan konfigurasi yang saat ini terbuka di IDE Visual Studio Anda. Misalnya, bertanya "@workspace di mana fungsi hitung?" akan mendorong Copilot untuk mempertimbangkan seluruh solusi untuk menemukan informasi yang paling relevan.@workspace
+
+![image](https://github.com/user-attachments/assets/27e71641-51ef-4e8c-bf42-9e1c11e020fb)
+
+## Perintah garis miring
+Perintah garis miring di GitHub Copilot Chat memungkinkan Anda menentukan maksud kueri Anda dengan cepat. Ini dapat secara signifikan meningkatkan kualitas respons yang Anda terima dengan membuat permintaan Anda lebih fokus. Berikut adalah beberapa perintah garis miring yang umum digunakan:
+
+* /Doc: Menambahkan komentar ke kode yang ditentukan atau dipilih. Misalnya, Anda dapat mengetik diikuti dengan kode yang ingin Anda dokumentasikan, dan Copilot akan menghasilkan komentar yang sesuai./doc
+
+![image](https://github.com/user-attachments/assets/197d0be1-ee87-436a-ac78-edcd8dd07425)
+
+* /menjelaskan: Memberikan penjelasan untuk kode yang dipilih. Ini sangat berguna ketika Anda perlu memahami apa yang dilakukan bagian kode tertentu. Misalnya, akan memberi Anda penjelasan rinci tentang file itu./explain the #file:controller.js
+
+![image](https://github.com/user-attachments/assets/0eec14f7-c99d-47ef-8f75-f265de9ef612)
+
+* /perbaiki: Mengusulkan perbaikan untuk masalah dalam kode yang dipilih. Jika Anda menghadapi masalah, Anda dapat menyorot bagian yang bermasalah dan menggunakannya untuk menerima saran untuk menyelesaikan masalah tersebut./fix
+
+![image](https://github.com/user-attachments/assets/0b77846e-c00b-48d4-9691-c72909893741)
+
+* /menghasilkan: Membantu dalam menghasilkan kode baru berdasarkan kebutuhan Anda. Misalnya, akan membuat fungsi untuk melakukan tugas./generate code to find the root of a number in client.js
+
+![image](https://github.com/user-attachments/assets/5d788113-17ad-49d5-84df-8c9592a24433)
+
+* /Mengoptimalkan: Menganalisis dan menyarankan peningkatan pada waktu berjalan atau efisiensi kode yang dipilih. Misalnya, menghitung akan fokus pada peningkatan kinerja metode spesifik tersebut./optimize the method in controller.js
+
+![image](https://github.com/user-attachments/assets/2d4d2034-d9a9-4aa2-8974-f8013d39a90b)
+
+* /Tes: Secara otomatis membuat pengujian unit untuk kode yang dipilih. Anda cukup menyorot kode dan menggunakannya untuk membuat pengujian./tests using Mocha
+
+![image](https://github.com/user-attachments/assets/f1b073d0-5bea-4191-b712-c120bed8eda9)
 
 
 
