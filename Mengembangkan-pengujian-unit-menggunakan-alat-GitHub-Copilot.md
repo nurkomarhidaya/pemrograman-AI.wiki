@@ -192,4 +192,94 @@ Kasus pengujian Jalankan/Debug: C# Dev Kit menghasilkan pintasan (tombol putar h
 ## Ringkasan
 Di bagian ini, Anda mempelajari cara menggunakan GitHub Copilot Chat untuk menghasilkan kasus pengujian unit untuk proyek C# Anda. Anda mempelajari cara membuat proyek pengujian untuk proyek C# Anda, menghasilkan kasus pengujian unit menggunakan Obrolan Copilot, serta menjalankan dan mengelola pengujian unit Anda di Visual Studio Code. Dengan menggabungkan kekuatan Visual Studio Code dan GitHub Copilot Chat, Anda dapat membuat dan menjalankan pengujian unit dengan lebih efisien dan efektif, membantu Anda memastikan kualitas dan keandalan basis kode Anda.
 
+# Latihan - Membuat pengujian unit dengan menggunakan GitHub Copilot Chat
+
+Visual Studio Code dan C# Dev Kit menyediakan serangkaian fitur yang kaya untuk membantu Anda membuat dan mengelola pengujian unit untuk proyek C# Anda. Anda dapat mengaktifkan pengujian untuk proyek Anda, menambahkan paket kerangka kerja pengujian, menjalankan dan mengelola pengujian unit, dan membuat kasus pengujian unit menggunakan C# Dev Kit.
+
+GitHub Copilot dapat membantu Anda membuat pengujian unit untuk kode Anda dengan memberikan saran obrolan sebaris.
+
+Dalam latihan ini, Anda membuat pengujian unit untuk proyek kode dengan menggunakan GitHub Copilot Chat di Visual Studio Code.
+
+## Menyiapkan aplikasi sampel di lingkungan Visual Studio Code Anda
+Modul ini mencakup aktivitas praktik yang menggunakan GitHub Copilot, GitHub Copilot Chat, dan sampel kode yang disiapkan. Kegiatan dirancang untuk lingkungan yang mencakup sumber daya berikut:
+
+* Kode Visual Studio.
+* Ekstensi C# Dev Kit untuk Visual Studio Code
+* Ekstensi GitHub Copilot dan GitHub Copilot Chat untuk Visual Studio Code. Akun GitHub dengan langganan aktif untuk GitHub Copilot diperlukan.
+* Contoh proyek kode yang dibuat menggunakan C#.
+
+Untuk mempersiapkan latihan dalam modul ini, selesaikan langkah-langkah berikut:
+
+1. Untuk mengunduh file zip yang berisi aplikasi sampel, pilih tautan berikut: [SampleApps](https://raw.githubusercontent.com/MicrosoftLearning/APL-2007-Accelerate-app-development-by-using-GitHub-Copilot/master/LearnModuleExercises/Downloads/SampleApps.zip).
+
+2. Buka zip file unduhan.
+
+Buka zip file di lingkungan pengembangan Anda. Pertimbangkan untuk menggunakan PC Anda sebagai lingkungan pengembangan Anda sehingga Anda memiliki akses ke kode Anda setelah menyelesaikan modul ini. Jika Anda tidak menggunakan PC sebagai lingkungan pengembangan, Anda dapat mengekstrak file di sandbox atau lingkungan yang dihosting.
+
+* Di komputer lokal Anda, navigasikan ke folder unduhan Anda.
+* Klik kanan SampleApps.zip, lalu pilih Ekstrak semua.
+* Pilih Tampilkan file yang diekstrak setelah selesai, lalu pilih Ekstrak.
+* Catat lokasi folder yang diekstrak.
+
+3. Salin folder SampleApps yang diekstrak ke folder Desktop Windows Anda.
+
+Folder SampleApps berisi kumpulan aplikasi sampel, termasuk proyek kode APL2007M4PrimeService yang Anda gunakan dalam latihan ini.
+
+4. Buka folder APL2007M4PrimeService di Visual Studio Code.
+
+5. Perluas folder Numbers, lalu luangkan waktu sebentar untuk meninjau kode dalam file PrimeService.cs.
+
+Penting untuk memahami kode yang Anda uji. Kelas memiliki satu metode publik . Metode ini memeriksa apakah kandidat bilangan bulat yang diberikan adalah bilangan prima (bilangan bulat yang lebih besar dari 1 yang tidak memiliki pembagi positif selain 1 dan dirinya sendiri). Metode ini mengembalikan jika kandidat adalah bilangan prima dan jika tidak. Metode ini mengikuti langkah-langkah berikut untuk menentukan apakah suatu bilangan prima:PrimeServiceIsPrime(int candidate)truefalse
+
+* Jika kurang dari 2, itu bukan bilangan prima, jadi metode mengembalikan .candidatefalse
+* Jika 2 atau lebih, ia memeriksa pembagi dari 2 hingga akar kuadrat dari . Alasan untuk hanya memeriksa hingga akar kuadrat adalah bahwa faktor yang lebih besar dari angka tersebut akan menjadi kelipatan dari faktor yang lebih kecil yang telah diperiksa.candidatecandidate
+* Jika dapat dibagi rata (dengan sisa 0) dengan salah satu pembagi potensial ini, itu bukan bilangan prima, jadi metode mengembalikan .candidatefalse
+* Jika tidak ada pembagi seperti itu yang ditemukan, maka adalah bilangan prima, sehingga metode mengembalikan .candidatetrue
+
+Metode ini menyediakan beberapa opsi untuk pengujian unit.
+
+Anda sekarang siap untuk menyelesaikan latihan.
+
+## Membuat proyek pengujian xUnit untuk pengujian unit Anda
+
+Proyek pengujian unit biasanya dibuat dalam folder yang terpisah dari proyek yang Anda uji. Pemisahan ini membantu menjaga kode pengujian terpisah dari kode produksi. Dalam latihan ini, Anda membuat proyek pengujian xUnit untuk proyek APL2007M4PrimeService.
+
+Untuk membuat proyek pengujian xUnit baru, selesaikan langkah-langkah berikut:
+
+1. Buka tampilan Penjelajah Solusi di Visual Studio Code.
+
+Tampilan Penjelajah Solusi dapat diakses dari panel Bilah Samping Visual Studio Code. Penjelajah Solusi mirip dengan tampilan Explorer, tetapi dirancang khusus untuk bekerja dengan proyek Visual Studio Code daripada sistem file umum.
+
+2. Dalam tampilan Penjelajah Solusi, klik kanan APL2007M4PrimeService, lalu pilih Proyek Baru.
+
+Jika Anda tidak melihat opsi Proyek Baru, pastikan Anda bekerja dalam tampilan Penjelajah Solusi, bukan tampilan Penjelajah.
+
+3. Saat daftar jenis proyek muncul, pilih Proyek Uji xUnit.
+
+4. Untuk nama proyek, ketik PrimeService.UnitTests lalu tekan Enter.
+
+Nama proyek harus mencerminkan nama kelas yang Anda uji dan harus unik dalam solusi. Dalam hal ini class diberi nama , sehingga proyek pengujian diberi nama .PrimeServicePrimeService.UnitTests
+
+5. Pilih lokasi direktori default.
+
+Anda juga dapat membuat proyek pengujian xUnit menggunakan terminal Visual Studio Code. Buka terminal, navigasikan ke folder Numbers, lalu jalankan perintah berikut:
+
+'''
+dotnet new xunit -n PrimeService.UnitTests
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
