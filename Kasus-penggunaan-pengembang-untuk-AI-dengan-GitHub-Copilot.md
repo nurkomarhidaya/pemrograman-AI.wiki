@@ -318,8 +318,27 @@ Dengan memanfaatkan REST API dan survei untuk metrik penggunaan GitHub Copilot, 
 
 # Pemeriksaan pengetahuan
 
+![image](https://github.com/user-attachments/assets/f6a6183e-36cd-48d0-8d07-e6f5b529a979)
 
+## Ringkasan
 
+GitHub Copilot menawarkan banyak keuntungan bagi pengembang dengan merampingkan tugas pengembangan, menyelaraskan dengan preferensi pengembang, dan meningkatkan berbagai tahap Siklus Hidup Pengembangan Perangkat Lunak. GitHub Copilot mempercepat kurva pembelajaran dan mengotomatiskan aktivitas biasa yang menawarkan pengembang alat yang ampuh untuk meningkatkan produktivitas, kreativitas, dan pengalaman pengkodean mereka secara keseluruhan. Sepanjang modul ini, kami mengeksplorasi berbagai aspek kemampuan GitHub Copilot dan dampaknya terhadap proses pengembangan.
+
+Sekarang setelah Anda selesai dengan modul ini, bergerak maju, pengembang harus:
+
+* Terus jelajahi cara baru untuk mengintegrasikan GitHub Copilot ke dalam alur kerja mereka
+* Menilai secara teratur dampak pengkodean yang dibantu AI pada proses pengembangan mereka
+* Pertahankan keseimbangan antara menerapkan bantuan AI dan menumbuhkan kreativitas manusia dan keterampilan pemecahan masalah
+
+## Referensi
+* [Fitur GitHub Copilot](https://docs.github.com/en/copilot/about-github-copilot/github-copilot-features)
+* [GitHub Copilot untuk Pengembang](https://docs.github.com/en/copilot)
+* [Penggunaan fitur GitHub Copilot yang bertanggung jawab](https://docs.github.com/en/copilot/responsible-use-of-github-copilot-features)
+* [Contoh perintah untuk Obrolan Copilot](https://docs.github.com/en/copilot/using-github-copilot/example-use-cases/example-prompts-for-copilot-chat)
+* [Tulis lebih banyak kode dengan menulis lebih sedikit kode dengan GitHub Copilot](https://resources.github.com/videos/write-more-code-by-writing-less-code-with-github-copilot/)
+* [Tentang GitHub Copilot](https://docs.github.com/copilot/overview-of-github-copilot/about-github-copilot)
+* [Titik akhir REST API untuk metrik penggunaan GitHub Copilot](https://docs.github.com/en/rest/copilot/copilot-usage?apiVersion=2022-11-28)
+* [Survei Pengembang GitHub Copilot](https://downloads.ctfassets.net/wfutmusr1t3h/66acuCKYqXme0aukY8Rn3x/a8c682946b0176db5860544ad85fffe7/2024-04-23-GitHub-CCI-LP-Copilot-Impact-Survey-NT-V003.pdf)
 
 
 
