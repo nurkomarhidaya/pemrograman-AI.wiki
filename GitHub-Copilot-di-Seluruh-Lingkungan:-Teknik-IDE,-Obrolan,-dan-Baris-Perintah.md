@@ -251,6 +251,7 @@ Klik jempol untuk menilai saran sebagai bermanfaat.
 
 Klik jempol ke bawah untuk menilai yang tidak membantu.
 
+![image](https://github.com/user-attachments/assets/376a84c9-b70a-4352-8f33-a0a50eaa42c9)
 
 
 
