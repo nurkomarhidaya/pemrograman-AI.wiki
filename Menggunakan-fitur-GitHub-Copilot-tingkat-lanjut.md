@@ -77,3 +77,15 @@ Pertama, Anda perlu meluncurkan lingkungan Codespaces, yang telah dikonfigurasi 
 
 Semua akun GitHub dapat menggunakan Codespaces hingga 60 jam gratis setiap bulan dengan 2 instans inti. Untuk informasi selengkapnya, lihat [GitHub Codespaces bulanan termasuk penyimpanan dan jam inti](https://docs.github.com/billing/managing-billing-for-github-codespaces/about-billing-for-github-codespaces#monthly-included-storage-and-core-hours-for-personal-accounts).
 
+## Python Web API
+Setelah selesai, Codespaces dimuat dengan bagian terminal di bagian bawah. Codespaces menginstal semua ekstensi yang diperlukan di kontainer Anda. Setelah penginstalan paket selesai, Codespaces akan menjalankan perintah untuk memulai aplikasi web Anda berjalan di dalam Codespace Anda.uvicorn
+
+Ketika aplikasi web berhasil dimulai, pesan di tab Port terminal menunjukkan bahwa server berjalan pada port 8000 dalam Codespace Anda.
+
+## Daftar ke GitHub Copilot
+Jika Anda belum melakukannya, Anda harus mendaftar dengan menyiapkan [uji coba atau langganan gratis untuk akun Anda](https://github.com/github-copilot/signup).
+
+### Nota
+
+Pendidik, Siswa, dan pengelola sumber terbuka terpilih dapat mendaftar ke Copilot secara gratis, pelajari caranya di [Menyiapkan Siswa GitHub dan GitHub Copilot sebagai Pengembang Siswa yang Diautentikasi](https://aka.ms/Copilot4Students).
+
