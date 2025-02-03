@@ -213,6 +213,43 @@ Perintah garis miring di GitHub Copilot Chat memungkinkan Anda menentukan maksud
 
 ![image](https://github.com/user-attachments/assets/f1b073d0-5bea-4191-b712-c120bed8eda9)
 
+## Agen Copilot
+
+Agen GitHub Copilot adalah alat kustom yang dapat Anda bangun dan integrasikan dengan GitHub Copilot Chat untuk menyediakan fungsionalitas tambahan yang disesuaikan dengan kebutuhan spesifik Anda. Selain perintah garis miring, Anda dapat menggunakan agen tertentu dalam Obrolan Copilot di IDE untuk menangani tugas yang berbeda:
+
+* @workspace: Agen ini memungkinkan Anda untuk memperluas konteks pertanyaan apa pun yang Anda ajukan kepada Copilot ke seluruh proyek. Ini sangat berguna untuk mendapatkan kode yang dihasilkan yang akan segera sesuai dengan proyek Anda, menggunakan informasi dari seluruh proyek Anda. Ini juga dapat digunakan untuk mendapatkan jawaban tentang seluruh basis kode Anda.
+
+![image](https://github.com/user-attachments/assets/7ec4a531-69fc-49c9-b548-3583f32f72db)
+
+Anda juga dapat menggunakan tindakan cerdas "@workspace /baru" yang memungkinkan Anda menghasilkan proyek yang benar-benar baru dari awal berdasarkan kebutuhan Anda. Misalnya, "@workspace /new buat halaman file html baru dan javascript untuk perhitungan lanjutan"
+
+![image](https://github.com/user-attachments/assets/263e29b3-8b3c-4e4f-8a0e-3bbf180100b8)
+
+Klik "Buat Ruang Kerja" untuk melanjutkan pembuatan kode dan begitu saja Anda memiliki proyek baru dengan kode yang Anda minta.
+
+![image](https://github.com/user-attachments/assets/f09d3bbd-b0eb-4d31-8cb6-107a367dc861)
+
+* @terminal: Agen ini berguna untuk pertanyaan terkait baris perintah. Misalnya, Anda dapat memintanya untuk menemukan file terbesar di direktori atau menjelaskan perintah terakhir yang Anda jalankan.
+
+![image](https://github.com/user-attachments/assets/f864942d-f392-49df-abb6-ab1e00739b48)
+
+* @vscode: Gunakan agen ini untuk mengajukan pertanyaan yang terkait dengan Visual Studio Code, seperti cara men-debug atau mengubah pengaturan dalam IDE.
+
+![image](https://github.com/user-attachments/assets/71131925-798f-4801-b3e1-7ab5924658c6)
+
+Dengan memanfaatkan alat dan teknik ini secara efektif, Anda dapat secara signifikan meningkatkan kualitas respons yang Anda terima dari GitHub Copilot Chat, membuat pengalaman pengkodean Anda lebih efisien dan produktif.
+
+## Berbagi umpan balik di GitHub Copilot Chat
+
+Sebagian besar IDE dengan integrasi Obrolan Copilot memiliki mekanisme umpan balik bawaan. Misalnya, di VS Code, Anda dapat menemukan opsi umpan balik di awal saran GitHub Copilot Chat. Arahkan kursor ke atas saran, dan Anda akan melihat tombol jempol ke atas dan jempol ke bawah.
+
+![image](https://github.com/user-attachments/assets/92e58f02-a01c-4d53-8adf-bbc9e1d9dcf9)
+
+Klik jempol untuk menilai saran sebagai bermanfaat.
+
+![image](https://github.com/user-attachments/assets/511c4e64-cbe3-4b99-a68c-72648216d771)
+
+Klik jempol ke bawah untuk menilai yang tidak membantu.
 
 
 
