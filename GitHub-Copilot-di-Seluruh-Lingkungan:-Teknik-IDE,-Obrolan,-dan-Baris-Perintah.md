@@ -254,5 +254,19 @@ Klik jempol ke bawah untuk menilai yang tidak membantu.
 ![image](https://github.com/user-attachments/assets/376a84c9-b70a-4352-8f33-a0a50eaa42c9)
 
 
+## Ringkasan
+Selamat telah menyelesaikan modul ini! Anda telah memperoleh wawasan berharga tentang berbagai cara berinteraksi dengan GitHub Copilot, meningkatkan kemampuan Anda untuk memanfaatkan alat pengkodean berbantuan AI yang kuat ini secara efektif. Dengan selesainya modul ini, Anda sekarang memiliki pengetahuan untuk:
+
+* Pelajari cara memanfaatkan saran otomatis GitHub Copilot dan panel beberapa saran untuk penyelesaian kode yang efisien.
+* Pahami bagaimana GitHub Copilot beradaptasi dengan gaya pengkodean yang berbeda dan menggabungkan komentar pengkodean untuk saran yang lebih baik.
+* Gunakan GitHub Copilot Chat secara efektif untuk pembuatan kode yang kompleks, bantuan debugging, dan penjelasan kode.
+* Tingkatkan respons Obrolan Copilot menggunakan referensi cakupan, perintah garis miring, dan agen Copilot.
+* Berinteraksi dengan GitHub Copilot melalui antarmuka baris perintah, termasuk mendapatkan penjelasan dan saran perintah.
+* Konfigurasikan pengaturan CLI GitHub Copilot, termasuk pengaturan alias dan preferensi penanganan data.
+
+## Referensi
+* [Dokumentasi GitHub Copilot](https://docs.github.com/copilot)
+* [Dokumentasi GitHub Copilot Chat](https://docs.github.com/en/copilot/responsible-use-of-github-copilot-features/responsible-use-of-github-copilot-chat-in-your-ide)
+* [Dokumentasi CLI GitHub](https://docs.github.com/en/github-cli)
 
 
