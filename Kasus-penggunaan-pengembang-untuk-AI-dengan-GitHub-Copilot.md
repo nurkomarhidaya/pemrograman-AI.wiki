@@ -205,4 +205,115 @@ Dengan melibatkan GitHub Copilot di seluruh SDLC, tim pengembangan dapat mengala
 
 Di unit berikutnya, kita akan mengeksplorasi keterbatasan GitHub Copilot dan membahas cara mengukur dampaknya terhadap produktivitas pengembangan.
 
+# Memahami keterbatasan dan mengukur dampak
+
+Meskipun GitHub Copilot menawarkan manfaat yang signifikan, sangat penting untuk memahami keterbatasannya dan mengukur dampaknya secara akurat pada proses pengembangan. Unit ini mengeksplorasi kendala pengkodean yang dibantu AI dan memperkenalkan metode untuk mengukur pengaruh GitHub Copilot terhadap produktivitas.
+
+## Mengidentifikasi batasan GitHub Copilot
+
+Meskipun GitHub Copilot adalah alat yang ampuh, ia memiliki keterbatasan yang harus diperhatikan oleh pengembang:
+
+## Kualitas dan kebenaran kode
+* Potensi kesalahan: GitHub Copilot terkadang dapat menyarankan kode yang berisi bug atau tidak sepenuhnya memenuhi persyaratan.
+* Masalah keamanan: Kode yang dihasilkan mungkin tidak selalu mematuhi praktik keamanan terbaik, yang memerlukan peninjauan yang cermat.
+* Salah tafsir konteks: GitHub Copilot mungkin salah memahami konteks yang lebih luas, yang mengarah pada saran yang tidak pantas.
+
+## Kekhususan bahasa dan kerangka kerja
+* Kinerja yang bervariasi: Efektivitas GitHub Copilot dapat bervariasi di berbagai bahasa pemrograman dan kerangka kerja.
+* Teknologi khusus: Untuk teknologi yang kurang umum atau lebih baru, saran mungkin kurang akurat atau relevan.
+
+## Ketergantungan pada data pelatihan
+* Bias dalam saran: Saran GitHub Copilot mencerminkan pola dalam data pelatihannya, yang mungkin mencakup bias atau praktik yang ketinggalan zaman.
+* Masalah hak cipta: Ada perdebatan yang sedang berlangsung tentang implikasi hak cipta dari kode yang dihasilkan dari model terlatih.
+
+## Pemecahan masalah yang kompleks
+* Keterbatasan dalam desain tingkat tinggi: GitHub Copilot unggul dalam tugas tingkat kode tetapi mungkin tidak memahami keputusan arsitektur yang kompleks.
+* Kendala kreativitas: Meskipun membantu, GitHub Copilot tidak dapat menggantikan kreativitas manusia dalam memecahkan masalah baru.
+
+## Mengukur peningkatan produktivitas
+Memahami peningkatan produktivitas yang diberikan oleh GitHub Copilot sangat penting untuk memaksimalkan manfaatnya. REST API untuk metrik penggunaan GitHub Copilot dan Survei Pengembang GitHub Copilot menawarkan cara yang ampuh untuk mengukur dan menganalisis bagaimana GitHub Copilot memengaruhi alur kerja pengembangan Anda. Bagian ini memperkenalkan metode untuk mengevaluasi dampak GitHub Copilot menggunakan alat ini dan metrik terkait.
+
+## Menggunakan titik akhir REST API untuk metrik penggunaan GitHub Copilot
+GitHub menyediakan REST API untuk mengakses metrik penggunaan GitHub Copilot untuk anggota perusahaan, tim, dan anggota organisasi. Metrik ini menawarkan wawasan tentang penggunaan harian GitHub Copilot, termasuk penyelesaian, interaksi obrolan, dan keterlibatan pengguna di berbagai editor dan bahasa.
+
+## Dapatkan ringkasan penggunaan GitHub Copilot untuk anggota perusahaan
+
+Endpoint: GET /enterprises/{enterprise}/GitHub Copilot/usage
+
+Titik akhir ini menyediakan perincian harian metrik penggunaan agregat untuk penyelesaian GitHub Copilot dan Obrolan GitHub Copilot di semua pengguna di perusahaan. Ini mencakup rincian tentang saran, penerimaan, dan pengguna aktif, yang selanjutnya dipecah berdasarkan editor dan bahasa.
+
+![image](https://github.com/user-attachments/assets/0b0af7e6-434c-49b5-a459-d97fb841cce7)
+
+## Mendapatkan ringkasan penggunaan GitHub Copilot untuk tim perusahaan
+
+Endpoint: GET /enterprises/{enterprise}/team/{team_slug}/GitHub Copilot/usage
+
+Titik akhir ini memberikan perincian harian metrik penggunaan agregat untuk penyelesaian GitHub Copilot dan Obrolan GitHub Copilot dalam tim perusahaan tertentu.
+
+![image](https://github.com/user-attachments/assets/3fd69856-d52b-41f7-845f-f52ceaec14de)
+
+## Mendapatkan ringkasan penggunaan GitHub Copilot untuk anggota organisasi
+
+Endpoint: GET /orgs/{org}/GitHub Copilot/usage
+
+Titik akhir ini memberikan perincian harian metrik penggunaan agregat untuk penyelesaian GitHub Copilot dan Obrolan GitHub Copilot di seluruh organisasi.
+
+![image](https://github.com/user-attachments/assets/7b873582-f8d5-4315-867d-f8d154d18a0d)
+
+## Menerapkan kerangka kerja pengukuran
+
+Untuk menilai dampak GitHub Copilot secara sistematis, pertimbangkan kerangka kerja berikut, menggunakan API metrik penggunaan GitHub Copilot di setiap tahap:
+1. Evaluasi: Selama fase awal mengadopsi GitHub Copilot, fokuslah pada indikator utama seperti kepuasan pengembang dan tingkat penyelesaian tugas. Gunakan API untuk mengumpulkan metrik seperti Rata-rata Pengguna Aktif Harian, Total Tingkat Penerimaan, dan Baris Kode yang Diterima.
+2. Adopsi: Saat GitHub Copilot menjadi lebih terintegrasi ke dalam alur kerja tim Anda, terus pantau metrik produktivitas dan indikator pemberdayaan. API dapat memberikan wawasan tentang keterlibatan pengguna dan mengidentifikasi area di mana pelatihan lebih lanjut mungkin diperlukan.
+3. Optimasi: Setelah GitHub Copilot diadopsi sepenuhnya, gunakan REST API untuk metrik penggunaan GitHub Copilot untuk menyempurnakan dampaknya pada tujuan organisasi yang lebih luas, seperti mengurangi waktu ke pasar atau meningkatkan kualitas kode di seluruh tim.
+4. Efisiensi berkelanjutan: Evaluasi efektivitas GitHub Copilot secara terus-menerus seiring berkembangnya organisasi Anda. API memungkinkan pemantauan dan penyesuaian berkelanjutan untuk memastikan peningkatan produktivitas jangka panjang.
+
+## Menggunakan survei pengembang GitHub Copilot
+Survei Pengembang GitHub Copilot adalah alat berharga yang dirancang untuk mengumpulkan wawasan dari tim Anda, membantu Anda memahami bagaimana GitHub Copilot digunakan, manfaatnya, dan tantangan apa pun yang dihadapi pengembang. Survei ini dibagi menjadi dua format: bentuk pendek dan panjang, masing-masing melayani tujuan yang berbeda selama tahap evaluasi dan adopsi GitHub Copilot.
+
+1. Irama dan waktu survei
+
+Saat menyebarkan Survei Pengembang GitHub Copilot, penting untuk menetapkan irama reguler untuk menghindari kelelahan survei sambil tetap mengumpulkan data yang bermakna.
+* Survei bentuk pendek: Dapat dilakukan setiap dua minggu jika umpan balik sering diperlukan, terutama jika digabungkan dengan saluran umpan balik lainnya seperti diskusi online atau tatap muka.
+* Survei bentuk panjang: Direkomendasikan untuk dilakukan tidak lebih dari sekali setiap empat minggu, terutama pada akhir tahap evaluasi dan adopsi, untuk menangkap umpan balik yang komprehensif.
+
+
+2. Menyusun survei
+
+Pertanyaan survei harus disesuaikan agar sesuai dengan kebutuhan spesifik organisasi Anda, memastikan bahwa data yang dikumpulkan relevan dan dapat ditindaklanjuti. Berikut cara menyusun survei bentuk pendek dan panjang:
+* Survei bentuk pendek: Berfokus pada umpan balik langsung, menangkap kepuasan pengembang secara keseluruhan dengan GitHub Copilot, tantangan spesifik yang dihadapi, dan waktu yang dihemat atau terbuang.
+
+1. Contoh pertanyaan:
+1. "Bagaimana perasaan Anda jika Anda tidak dapat lagi menggunakan GitHub Copilot?"
+1. "Saat menggunakan GitHub Copilot, saya lebih menikmati pengkodean / menulis kode berkualitas lebih baik / menyelesaikan tugas lebih cepat."
+1. "Tantangan apa yang Anda temui dalam menggunakan GitHub Copilot sejak survei terakhir Anda?"
+
+* Survei bentuk panjang: Menawarkan analisis yang lebih dalam tentang dampak GitHub Copilot, menangkap wawasan terperinci tentang penggunaan dan manfaatnya, serta bagaimana hal itu memengaruhi dinamika tim.
+1. Contoh pertanyaan:
+1. "Saya menggunakan GitHub Copilot untuk membuat kode dalam bahasa yang sudah dikenal / menjelajahi bahasa baru / menulis kode berulang."
+1. "Saat menggunakan GitHub Copilot, tim saya memberikan tinjauan kode yang lebih baik / menggabungkan kode ke produksi lebih cepat."
+1. "Tantangan apa yang Anda temui dalam menggunakan GitHub Copilot sejak survei terakhir Anda?"
+
+
+3. Menganalisis hasil survei
+Setelah survei selesai, penting untuk menganalisis hasilnya secara sistematis:
+
+* Pertimbangan privasi: Pastikan bahwa tanggapan survei dianonimkan dan tidak dapat dilacak kembali ke masing-masing pengembang, memenuhi kewajiban privasi.
+* Pelacakan data: Kumpulkan tanggapan survei ke dalam alat atau spreadsheet Business Intelligence (BI) yang ada untuk kemudahan analisis. Seiring waktu, lacak hasilnya untuk mengidentifikasi tren dan membuat keputusan yang tepat tentang implementasi GitHub Copilot.
+
+4. Peningkatan berkelanjutan
+
+Gunakan wawasan yang dikumpulkan dari survei untuk membuat keputusan yang tepat tentang penyebaran GitHub Copilot di organisasi Anda. Fokus untuk mengatasi tantangan yang diidentifikasi, memanfaatkan manfaat yang dilaporkan oleh pengembang, dan menyesuaikan penggunaan alat untuk memaksimalkan produktivitas.
+
+Survei Pengembang GitHub Copilot adalah komponen penting dalam memahami dan meningkatkan penggunaan GitHub Copilot dalam tim Anda.
+
+Dengan memanfaatkan REST API dan survei untuk metrik penggunaan GitHub Copilot, Anda dapat melampaui bukti anekdot dan mendapatkan wawasan konkret tentang bagaimana GitHub Copilot memengaruhi proses pengkodean Anda. Pendekatan berbasis data ini memungkinkan pengambilan keputusan yang tepat dan peningkatan berkelanjutan pada peran GitHub Copilot dalam alur kerja pengembangan dan membantu mengidentifikasi area di mana penggunaannya dapat dioptimalkan untuk manfaat maksimal.
+
+
+
+
+
+
+
+
 
