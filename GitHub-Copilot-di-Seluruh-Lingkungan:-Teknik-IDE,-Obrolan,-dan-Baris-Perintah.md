@@ -1,0 +1,105 @@
+Jelajahi kemampuan multifaset GitHub Copilot di berbagai lingkungan pengembangan. Pelajari cara memanfaatkan pengkodean berbantuan AI di IDE Anda, terlibat dalam percakapan bahasa alami untuk tugas yang kompleks, dan tingkatkan produktivitas baris perintah Anda.
+
+## Tujuan pembelajaran
+Di akhir modul ini, Anda akan dapat:
+
+* Pahami cara memanfaatkan saran otomatis GitHub Copilot, panel beberapa saran, dan kemampuannya untuk beradaptasi dengan gaya pengkodean yang berbeda.
+* Pahami cara memberikan konteks ke GitHub Copilot melalui komentar sebaris, komentar blok, string dokumen, dan jenis komentar lainnya untuk meningkatkan akurasi pembuatan kode.
+* Pahami cara berinteraksi dengan GitHub Copilot melalui percakapan bahasa alami untuk menghasilkan kode yang kompleks, men-debug masalah, dan mendapatkan penjelasan kode secara real-time.
+* Memahami cara meningkatkan relevansi saran GitHub Copilot Chat dengan menggunakan referensi cakupan, perintah garis miring, dan agen
+* Pahami cara berinteraksi dengan GitHub Copilot di CLI untuk mendapatkan penjelasan perintah, saran, dan bahkan menjalankan perintah berdasarkan kebutuhan tertentu.
+
+## Prasyarat
+* Pengetahuan dasar pengkodean.
+* Akses GitHub Copilot: Untuk menggunakannya, Anda dapat menginstal ekstensi GitHub Copilot yang tersedia untuk Anda di Lingkungan Pengembangan Terpadu (IDE) berikut:
+* Visual Studio
+* Kode Visual Studio
+* Neovim
+* IDE JetBrains (IntelliJ, PyCharm, WebStorm, dll.)
+* Akun GitHub yang akan Anda sambungkan ke Copilot dari editor kode Anda.
+
+### Modul ini adalah bagian dari jalur pembelajaran ini
+[Dasar-dasar GitHub Copilot - Memahami pemrogram pasangan AI](https://learn.microsoft.com/training/paths/copilot/)
+
+## Perkenalan
+GitHub Copilot adalah asisten pengkodean bertenaga AI canggih yang dapat secara dramatis meningkatkan efisiensi pengembang. GitHub Copilot menghemat waktu bagi pengembang, memungkinkan mereka untuk berkonsentrasi pada pemecahan masalah dan inovasi tingkat yang lebih tinggi dengan menghapus tugas-tugas kasar dari piring mereka dan menyediakan penyelesaian kode yang relevan dan menghasilkan seluruh blok kode.
+
+GitHub Copilot menawarkan opsi interaksi fleksibel yang disesuaikan dengan alur kerja Anda. Baik melalui penyelesaian kode, obrolan, atau perintah, Copilot bertemu Anda di mana pun Anda berada, meningkatkan pengalaman pengembangan dan produktivitas Anda. Memahami mode interaksi ini adalah kunci untuk membuka potensi penuh GitHub Copilot dan mengoptimalkan alur kerja pengkodean Anda.
+
+Modul ini mencakup berbagai metode untuk berinteraksi dengan GitHub Copilot, memandu Anda tentang kapan, di mana, dan bagaimana menggunakan metode ini untuk mengomunikasikan tujuan Anda secara efektif ke Copilot dan memberikannya informasi yang diperlukan untuk menyelesaikan tugas Anda.
+
+Dalam modul ini Anda akan belajar tentang:
+
+* Cara memanfaatkan saran otomatis GitHub Copilot, panel beberapa saran, dan kemampuannya untuk beradaptasi dengan gaya pengkodean yang berbeda.
+* Cara memberikan konteks ke GitHub Copilot melalui komentar sebaris, komentar blok, docstring, dan jenis komentar lainnya untuk meningkatkan akurasi pembuatan kode.
+* Berinteraksi dengan GitHub Copilot melalui percakapan bahasa alami untuk menghasilkan kode yang kompleks, men-debug masalah, dan mendapatkan penjelasan kode secara real-time.
+* Cara meningkatkan relevansi saran GitHub Copilot Chat dengan menggunakan referensi cakupan, perintah garis miring, dan agen
+* Cara berinteraksi dengan GitHub Copilot di CLI untuk mendapatkan penjelasan perintah, saran, dan bahkan menjalankan perintah berdasarkan kebutuhan tertentu.
+* Cara menyiapkan konfigurasi GitHub Copilot CLI, alias, dan mengelola pengaturan privasi, termasuk memilih keluar dari pengumpulan data penggunaan.
+
+## Penyelesaian kode dengan GitHub Copilot
+Fitur penyelesaian kode GitHub Copilot hidup langsung di dalam IDE Anda, tempat Anda menulis dan meninjau kode Anda. GitHub Copilot terintegrasi secara mulus dengan editor seperti Visual Studio Code atau JetBrains, menawarkan fitur seperti sugesti otomatis, panel beberapa saran, dan dukungan untuk berbagai gaya pengkodean. Anda terutama berinteraksi dengan GitHub Copilot melalui alat IDE ini, dan memahami bagaimana dan di mana menggunakannya membantu Anda mengoptimalkan kemampuan pembuatan kodenya yang kuat.
+
+Dalam unit ini, kami membahas:
+* Bahasa yang didukung GitHub Copilot
+* Saran otomatis
+* Panel beberapa saran
+* Dukungan untuk gaya pengkodean yang berbeda dalam saran
+* Bagaimana GitHub Copilot menggabungkan komentar pengkodean untuk saran
+
+## Bahasa yang didukung GitHub Copilot
+GitHub Copilot memberikan dukungan yang kuat untuk berbagai bahasa pemrograman dan kerangka kerja, dengan kemampuan yang kuat dalam:
+
+* Ular sawah
+* JavaScript
+* Skrip Ketik
+* Ruby
+* Pergi
+* C#
+* C++
+
+Meskipun bahasa-bahasa ini menerima dukungan yang luar biasa, GitHub Copilot juga dapat membantu dengan banyak bahasa dan kerangka kerja lainnya.
+
+## Saran otomatis
+Copilot menawarkan saran kode saat Anda mengetik: terkadang menyelesaikan baris saat ini, terkadang menyarankan blok kode yang sama sekali baru. Anda dapat menerima semua, memisahkan, atau mengabaikan saran tersebut. Kemampuan untuk memberikan saran real-time dan sadar konteks ini menghemat waktu pengembangan yang berharga dengan mengurangi kebutuhan untuk mencari sintaks, memecahkan masalah logika, atau berulang kali menulis pola umum.
+
+![image](https://github.com/user-attachments/assets/b8645c5b-60d2-40f5-b9dd-247c9c4c5dfa)
+
+## Panel beberapa saran
+Saat Anda mengerjakan blok kode dan GitHub Copilot menawarkan saran, Anda akan melihat cuplikan kode berwarna abu-abu. Untuk menjelajahi opsi lainnya, arahkan kursor ke saran untuk mengungkapkan panel kontrol GitHub Copilot.
+
+![image](https://github.com/user-attachments/assets/5cfec121-d32d-4f75-9354-d01b2bd79ba1)
+
+Klik tombol panah maju atau mundur di panel kontrol untuk melihat saran berikutnya atau sebelumnya. Anda juga dapat menggunakan pintasan keyboard:
+* macOS: Option (⌥) atau Alt+] (berikutnya), Option (⌥) atau Alt+[ (sebelumnya)
+* Windows atau Linux: Alt+] (berikutnya), Alt+[ (sebelumnya)
+
+![image](https://github.com/user-attachments/assets/d3de3165-55b4-4349-a58c-9357c37b979c)
+
+Meskipun GitHub Copilot luar biasa dalam menyarankan kode untuk Anda, ia juga menunjukkan kemampuannya untuk beradaptasi melalui cara-cara berikut:
+
+* Implementasi Metode: Saat Anda mulai mengetik nama metode, Copilot dapat menyarankan seluruh implementasi, mengikuti gaya pengkodean yang Anda tetapkan.
+* Konvensi Penamaan: Ini mengambil konvensi penamaan pilihan Anda untuk variabel, fungsi, dan kelas.
+* Pemformatan: Copilot menyesuaikan dengan gaya lekukan, penempatan tanda kurung, dan preferensi pemformatan lainnya.
+* Gaya Komentar: Ini dapat meniru gaya komentar Anda, apakah Anda lebih suka komentar sebaris, komentar blokir, atau string dokumen.
+* Pola Desain: Saat proyek Anda secara konsisten menggunakan pola desain tertentu, Copilot menyarankan kode yang selaras dengan pola ini.
+
+## Menggunakan komentar pengkodean untuk saran
+Aspek kunci dari kemampuan ini adalah bagaimana ia menggabungkan komentar pengkodean untuk meningkatkan sarannya. Bagian ini mengeksplorasi berbagai cara GitHub Copilot memanfaatkan komentar untuk meningkatkan kemampuan penyelesaian dan pembuatan kodenya.
+
+## Memahami konteks komentar
+Saat diintegrasikan ke dalam basis kode yang ada, GitHub Copilot menggunakan berbagai aspek kode Anda untuk memberikan saran yang lebih relevan, termasuk komentar kode. Pengembang sering menggunakan komentar untuk mengklarifikasi maksud kode dan meningkatkan kolaborasi, dan Copilot, sebagai asisten pengkodean AI Anda, menggunakan komentar ini dengan cara yang hampir sama. Dengan memahami maksud di balik komentar, Copilot dapat memberikan saran kode yang lebih akurat dan sadar konteks melalui dua proses utama:
+
+* Pemrosesan Bahasa Alami: Copilot menggunakan teknik pemrosesan bahasa alami (NLP) canggih untuk menafsirkan makna dan maksud di balik komentar dalam kode.
+* Analisis Kontekstual: Ini menganalisis komentar dalam kaitannya dengan kode di sekitarnya, memahami relevansi dan tujuannya dalam konteks file atau proyek yang lebih luas.
+
+## Jenis komentar yang digunakan
+Copilot dapat bekerja dengan berbagai jenis komentar untuk menginformasikan sarannya:
+
+* Komentar sebaris: Penjelasan singkat di samping baris kode tertentu.
+* Komentar blokir: Penjelasan yang lebih panjang yang mungkin menjelaskan fungsi atau kelas.
+* Docstrings: String dokumentasi formal dalam bahasa seperti Python.
+* Komentar TODO: Catatan tentang implementasi atau peningkatan di masa mendatang.
+* Dokumentasi API: Komentar yang menjelaskan penggunaan dan parameter fungsi atau metode.
+
+## Pembuatan kode berbasis komentar
