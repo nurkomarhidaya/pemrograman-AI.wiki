@@ -135,4 +135,43 @@ Dalam contoh di atas, kami memberikan komentar yang menguraikan langkah-langkah 
 > # 3. Elemen terbesar yang tidak diurutkan akan "array" ke posisi yang benar
 
 
+## Obrolan GitHub Copilot
+GitHub Copilot Chat adalah fitur lanjutan dari ekosistem GitHub Copilot, yang dirancang untuk menyediakan asisten AI percakapan interaktif kepada pengembang langsung di dalam lingkungan pengembangan mereka. Ini memungkinkan pengembang untuk melakukan percakapan bahasa alami tentang kode mereka, mengajukan pertanyaan, dan menerima tanggapan dan saran cerdas secara real-time. Dalam unit ini, kita akan membahas:
+
+* Cara membuat kode menggunakan GitHub Copilot Chat.
+* Penelusuran kesalahan menggunakan GitHub Copilot Chat.
+* Cara mendapatkan penjelasan kode menggunakan GitHub Copilot Chat.
+* Menggunakan perintah garis miring untuk melakukan tindakan dengan GitHub Copilot.
+* Menggunakan agen GitHub Copilot kustom untuk meningkatkan petunjuk.
+
+Untuk mengakses Copilot di IDE Anda, klik ikon obrolan di bilah navigasi kiri.
+
+![image](https://github.com/user-attachments/assets/382bb23d-d7c4-40d4-802d-9498c4a7cffb)
+
+GitHub Copilot Chat sangat bermanfaat dalam skenario tertentu:
+
+* Pembuatan kode yang kompleks Saat Anda perlu menerapkan algoritme yang kompleks, struktur data, atau menghasilkan kode boilerplate untuk pola desain tertentu, Copilot Chat dapat membantu merampingkan prosesnya. Ini dapat membantu dalam membuat ekspresi reguler yang rumit, membuat kueri SQL terperinci, atau mengembangkan struktur data lanjutan seperti pengurutan Gelembung di Python.
+
+![image](https://github.com/user-attachments/assets/96060faa-7c6e-45ef-8d40-2ae3b90b9a61)
+
+* Bantuan debugging Jika Anda mengalami error dalam kode, Copilot Chat dapat berguna dalam menganalisis pesan error dan menyarankan perbaikan potensial. Ini dapat membantu mengidentifikasi kesalahan logis dan memberikan penjelasan langkah demi langkah tentang bagian kode yang bermasalah. Salah satu cara untuk mencapainya adalah dengan menggunakan obrolan sebaris Copilot dengan menyorot potongan kode yang berisi kesalahan, klik kanan dan pilih Copilot, lalu obrolan sebaris.
+
+![image](https://github.com/user-attachments/assets/bdb246c4-a734-4eb8-9987-01712096d2bf)
+
+Misalnya, Anda mungkin bertanya, "Saya mendapatkan metode ini. Bisakah Anda membantu saya men-debugnya?"NullReferenceException
+
+![image](https://github.com/user-attachments/assets/1a1aaed5-ba77-4ae9-b61d-91a64a90a6c2)
+
+* Penjelasan kode Copilot Chat juga dapat digunakan untuk lebih memahami cuplikan kode yang kompleks. Ini dapat memecah kode menjadi istilah yang lebih sederhana, menjelaskan tujuan dan fungsionalitas kode yang tidak dikenal, dan menawarkan wawasan tentang praktik terbaik dan potensi pengoptimalan. Misalnya, Anda dapat bertanya: - "Bisakah Anda menjelaskan bagaimana kode asinkron/menunggu ini bekerja di Python?"
+
+![image](https://github.com/user-attachments/assets/c26698ee-38f2-40fe-a8d1-f35d2ed5460b)
+
+## Cara meningkatkan respons GitHub Copilot Chat
+
+
+
+
+
+
+
 
