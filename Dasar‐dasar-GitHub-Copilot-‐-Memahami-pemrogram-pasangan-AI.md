@@ -155,6 +155,21 @@ Dengan menggunakan teknik ini, Anda dapat meningkatkan kualitas saran GitHub Cop
 
 Sekarang, mari kita uji pengetahuan yang Anda peroleh dari modul ini.
 
+![image](https://github.com/user-attachments/assets/9dc6ddbc-3b99-4f30-8353-e4769f9faf61)
 
+### Ringkasan
+Kontrol manajemen dan penyesuaian adalah bagian penting dari penggunaan alat pemrograman pasangan AI seperti GitHub Copilot. Dalam modul ini, kita mengeksplorasi topik-topik ini:
 
+* Paket GitHub Copilot dan fitur manajemen dan penyesuaian terkaitnya
+* Perlindungan kontraktual di GitHub Copilot dan menonaktifkan kode publik yang cocok
+* Mengelola pengecualian konten di GitHub Copilot
+* Meninjau masalah umum dengan GitHub Copilot dan solusinya
+
+Dengan pengetahuan ini, Anda dapat memilih yang sesuai dengan kebutuhan organisasi Anda.
+
+### Sumber daya
+* [Pusat Kepercayaan GitHub](https://github.com/trust-center)
+* [Membangun kepercayaan dalam menggunakan GitHub Copilot](https://resources.github.com/learn/pathways/copilot/essentials/establishing-trust-in-using-github-copilot/?mc_cid=9f7c20e8cd&mc_eid=UNIQID)
+* [Cara mengadopsi GitHub Copilot secara bertanggung jawab dengan Pusat Kepercayaan GitHub Copilot](https://github.blog/news-insights/policy-news-and-insights/how-to-responsibly-adopt-github-copilot-with-the-github-copilot-trust-center/)
+* [Mengecualikan konten dari GitHub Copilot](https://docs.github.com/en/copilot/managing-copilot/managing-github-copilot-in-your-organization/setting-policies-for-copilot-in-your-organization/excluding-content-from-github-copilot#checking-settings-changes-in-your-ide)
 
