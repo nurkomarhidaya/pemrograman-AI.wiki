@@ -103,3 +103,29 @@ Copilot dapat bekerja dengan berbagai jenis komentar untuk menginformasikan sara
 * Dokumentasi API: Komentar yang menjelaskan penggunaan dan parameter fungsi atau metode.
 
 ## Pembuatan kode berbasis komentar
+Copilot menggunakan komentar dalam beberapa cara untuk menghasilkan dan menyarankan kode:
+
+* Implementasi fungsi: Saat fungsi dijelaskan dalam komentar, Copilot dapat menyarankan seluruh implementasi berdasarkan deskripsi tersebut.
+
+![image](https://github.com/user-attachments/assets/23a26e34-4815-4094-ad4c-46c568193f97)
+
+* Penyelesaian kode: Copilot menggunakan komentar untuk memberikan penyelesaian kode yang lebih akurat, memahami maksud pengembang.
+
+![image](https://github.com/user-attachments/assets/24b1ed2f-7189-4d59-adb1-ea6492ad723a)
+
+Dalam contoh ini, kita memiliki komentar yang menjelaskan fungsi untuk membalikkan string. Berdasarkan komentar ini, Copilot kemungkinan akan menyarankan implementasi menggunakan notasi irisan Python dengan langkah -1, yang secara efisien membalikkan string.
+
+* Penamaan variabel: Komentar dapat memengaruhi saran Copilot untuk nama variabel, membuatnya lebih deskriptif dan sesuai konteks.
+
+![image](https://github.com/user-attachments/assets/d402c23e-12ce-435e-ad6f-969c49f95e27)
+
+Di sini, kami memiliki komentar yang menjelaskan daftar buku favorit pengguna. Copilot kemungkinan akan menyarankan nama variabel deskriptif yang sesuai dengan konteksnya. Dalam hal ini, ia menyarankan "favorite_books" sebagai nama variabel, yang dengan jelas menggambarkan isi daftar.
+
+* Pemilihan algoritma: Saat komentar menjelaskan algoritme atau pendekatan tertentu, Copilot dapat menyarankan kode yang selaras dengan metode tersebut.
+
+![image](https://github.com/user-attachments/assets/491e30c1-9672-4deb-abd9-f9be83e06cfa)
+
+Dalam contoh di atas, kami memberikan komentar yang menguraikan langkah-langkah algoritma pengurutan gelembung. Berdasarkan komentar ini, Copilot kemungkinan akan menyarankan implementasi yang mengikuti langkah-langkah yang dijelaskan.
+
+
+
