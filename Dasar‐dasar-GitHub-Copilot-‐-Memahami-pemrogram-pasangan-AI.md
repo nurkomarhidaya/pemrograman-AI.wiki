@@ -93,4 +93,28 @@ Untuk menerapkan strategi pengecualian konten, administrator repositori dan pemi
 3. Di bilah sisi kiri, pilih Copilot > Pengecualian konten.
 4. Masukkan detail file atau repositori untuk dikecualikan dari saran Copilot.
 
+### Dampak pengecualian konten pada saran kode
+
+Anda dapat menggunakan pengecualian konten untuk mengonfigurasi GitHub Copilot untuk mengabaikan file tertentu. Saat Anda mengecualikan konten dari GitHub Copilot:
+
+* Penyelesaian kode tidak lagi tersedia di file yang terpengaruh.
+* Konten dalam file yang terpengaruh tidak akan menginformasikan saran penyelesaian kode di file lain.
+* Konten dalam file yang terpengaruh tidak akan menginformasikan respons GitHub Copilot Chat.
+
+Pengecualian konten dapat secara signifikan memengaruhi kualitas dan relevansi saran kode yang dihasilkan GitHub Copilot. Saat Anda mengecualikan file atau direktori tertentu, GitHub Copilot tidak akan menggunakan konten dalam file tersebut untuk menginformasikan sarannya. Tindakan ini dapat menghasilkan saran kode yang lebih aman dan patuh, tetapi juga dapat mengurangi konteks keseluruhan yang tersedia untuk GitHub Copilot. Pengurangan ini berpotensi memengaruhi keakuratan dan kegunaan saran.
+
+Misalnya, mengecualikan file konfigurasi penting dapat mencegah Copilot menyarankan cuplikan kode yang relevan yang bergantung pada konfigurasi yang ditentukan dalam file tersebut. Sangat penting untuk menganalisis dengan cermat file mana yang harus dikecualikan untuk menyeimbangkan keamanan dan fungsionalitas.
+
+Anda dapat menentukan pengecualian konten hanya di pengaturan untuk organisasi atau repositori. Pengaturan pengecualian konten yang ditentukan dalam organisasi atau repositori dalam perusahaan berlaku untuk semua anggota yang dilisensikan sebagai bagian dari langganan GitHub Copilot Business atau GitHub Copilot Enterprise.
+
+### Batasan pengecualian konten
+Meskipun pengecualian konten adalah alat yang berharga untuk mengelola privasi dan keamanan, pengecualian tersebut mungkin tidak sepenuhnya efektif dalam beberapa skenario. Misalnya:
+
+* Batasan IDE: Di beberapa lingkungan pengembangan terintegrasi (IDE), pengecualian konten mungkin tidak berlaku saat Anda menggunakan fitur tertentu, seperti Copilot Chat. Misalnya, di Visual Studio Code dan Visual Studio, pengecualian konten tidak diterapkan saat Anda menggunakan peserta obrolan dalam pertanyaan Anda.@github
+* Informasi semantik: Copilot mungkin masih menggunakan informasi semantik dari file yang dikecualikan jika IDE memberikan informasi dalam file yang tidak dikecualikan. Ini termasuk informasi jenis dan definisi kursor ke atas simbol atau panggilan fungsi yang digunakan dalam kode.
+* Cakupan kebijakan: Setelan pengecualian konten hanya berlaku untuk anggota organisasi tempat Anda mengonfigurasi pengecualian konten. Siapa pun yang dapat mengakses file yang ditentukan masih dapat melihat saran penyelesaian kode dan respons Obrolan Copilot yang merujuk pada file yang ditentukan.
+
+Memahami batasan ini sangat penting untuk mengelola pengecualian konten secara efektif dan memastikan bahwa informasi sensitif dilindungi secara memadai.
+
+## Memecahkan masalah umum dengan GitHub Copilot
 
