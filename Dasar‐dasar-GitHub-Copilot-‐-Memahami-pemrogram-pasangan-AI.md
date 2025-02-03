@@ -140,6 +140,21 @@ Pengecualian konten dirancang untuk mencegah GitHub Copilot menggunakan file ata
 
  1. Periksa ikon GitHub Copilot di bilah status. Jika pengecualian konten GitHub Copilot berlaku untuk file, ikon GitHub Copilot memiliki garis diagonal melaluinya. Arahkan kursor ke ikon untuk melihat apakah organisasi atau repositori induk menonaktifkan GitHub Copilot untuk file tersebut.
 
-
 * Batasan khusus IDE: Di beberapa IDE, pengecualian konten mungkin tidak berlaku saat Anda menggunakan fitur tertentu, seperti GitHub Copilot Chat. Waspadai batasan ini dan sesuaikan alur kerja Anda.
+
+Dengan memahami dan mengatasi masalah ini, Anda dapat memastikan bahwa pengecualian konten diterapkan secara efektif dan membantu melindungi informasi sensitif.
+
+### Saran kode tidak memuaskan
+Jika saran yang dihasilkan GitHub Copilot tidak memuaskan, Anda dapat menggunakan teknik ini untuk meminta Copilot memberikan hasil yang lebih baik:
+
+* Berikan konteks yang jelas: Pastikan kode Anda memberikan konteks yang jelas bagi GitHub Copilot untuk menghasilkan saran yang relevan. Tugas ini mencakup menulis komentar deskriptif dan menggunakan nama variabel yang bermakna.
+* Gunakan perintah Copilot: Di beberapa IDE, Anda dapat menggunakan perintah tertentu untuk meminta Copilot membuat saran. Misalnya, di Visual Studio Code, Anda dapat menggunakan pintasan Ctrl+Enter untuk memicu GitHub Copilot.
+* Sesuaikan panjang perintah: Terkadang, memberikan perintah yang lebih panjang atau lebih rinci dapat membantu Copilot menghasilkan saran yang lebih baik. Bereksperimenlah dengan panjang prompt yang berbeda untuk melihat mana yang paling berhasil.
+
+Dengan menggunakan teknik ini, Anda dapat meningkatkan kualitas saran GitHub Copilot dan meningkatkan pengalaman pengkodean Anda.
+
+Sekarang, mari kita uji pengetahuan yang Anda peroleh dari modul ini.
+
+
+
 
