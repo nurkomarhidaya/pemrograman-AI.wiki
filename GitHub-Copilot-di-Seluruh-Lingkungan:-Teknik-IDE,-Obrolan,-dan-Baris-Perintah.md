@@ -168,6 +168,10 @@ Misalnya, Anda mungkin bertanya, "Saya mendapatkan metode ini. Bisakah Anda memb
 
 ## Cara meningkatkan respons GitHub Copilot Chat
 
+Anda dapat secara signifikan meningkatkan kualitas dan relevansi respons GitHub Copilot Chat dengan fitur utama tertentu. Mari selami mereka.
+
+## Referensi cakupan
+
 
 
 
