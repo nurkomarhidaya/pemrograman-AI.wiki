@@ -283,19 +283,26 @@ Saat menyebarkan Survei Pengembang GitHub Copilot, penting untuk menetapkan iram
 Pertanyaan survei harus disesuaikan agar sesuai dengan kebutuhan spesifik organisasi Anda, memastikan bahwa data yang dikumpulkan relevan dan dapat ditindaklanjuti. Berikut cara menyusun survei bentuk pendek dan panjang:
 * Survei bentuk pendek: Berfokus pada umpan balik langsung, menangkap kepuasan pengembang secara keseluruhan dengan GitHub Copilot, tantangan spesifik yang dihadapi, dan waktu yang dihemat atau terbuang.
 
-1. Contoh pertanyaan:
-1. "Bagaimana perasaan Anda jika Anda tidak dapat lagi menggunakan GitHub Copilot?"
-1. "Saat menggunakan GitHub Copilot, saya lebih menikmati pengkodean / menulis kode berkualitas lebih baik / menyelesaikan tugas lebih cepat."
-1. "Tantangan apa yang Anda temui dalam menggunakan GitHub Copilot sejak survei terakhir Anda?"
+ a. Contoh pertanyaan:
+
+ b. "Bagaimana perasaan Anda jika Anda tidak dapat lagi menggunakan GitHub Copilot?"
+
+ c. "Saat menggunakan GitHub Copilot, saya lebih menikmati pengkodean / menulis kode berkualitas lebih baik / menyelesaikan tugas lebih cepat."
+
+ d. "Tantangan apa yang Anda temui dalam menggunakan GitHub Copilot sejak survei terakhir Anda?"
 
 * Survei bentuk panjang: Menawarkan analisis yang lebih dalam tentang dampak GitHub Copilot, menangkap wawasan terperinci tentang penggunaan dan manfaatnya, serta bagaimana hal itu memengaruhi dinamika tim.
-1. Contoh pertanyaan:
-1. "Saya menggunakan GitHub Copilot untuk membuat kode dalam bahasa yang sudah dikenal / menjelajahi bahasa baru / menulis kode berulang."
-1. "Saat menggunakan GitHub Copilot, tim saya memberikan tinjauan kode yang lebih baik / menggabungkan kode ke produksi lebih cepat."
-1. "Tantangan apa yang Anda temui dalam menggunakan GitHub Copilot sejak survei terakhir Anda?"
 
+ a. Contoh pertanyaan:
+
+ b. "Saya menggunakan GitHub Copilot untuk membuat kode dalam bahasa yang sudah dikenal / menjelajahi bahasa baru / menulis kode berulang."
+
+ d. "Saat menggunakan GitHub Copilot, tim saya memberikan tinjauan kode yang lebih baik / menggabungkan kode ke produksi lebih cepat."
+
+ d. "Tantangan apa yang Anda temui dalam menggunakan GitHub Copilot sejak survei terakhir Anda?"
 
 3. Menganalisis hasil survei
+
 Setelah survei selesai, penting untuk menganalisis hasilnya secara sistematis:
 
 * Pertimbangan privasi: Pastikan bahwa tanggapan survei dianonimkan dan tidak dapat dilacak kembali ke masing-masing pengembang, memenuhi kewajiban privasi.
