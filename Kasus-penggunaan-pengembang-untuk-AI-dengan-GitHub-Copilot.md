@@ -27,3 +27,5 @@ Pada akhir modul ini, Anda akan dapat:
 
 Dalam unit berikut, kita akan mengeksplorasi bagaimana GitHub Copilot membentuk kembali lanskap pengembangan, memberdayakan pengembang untuk membuat kode lebih cepat, tetap dalam alur lebih lama, dan mengatasi tantangan yang lebih kompleks dengan percaya diri.
 
+# Tingkatkan produktivitas pengembang dengan AI
+
