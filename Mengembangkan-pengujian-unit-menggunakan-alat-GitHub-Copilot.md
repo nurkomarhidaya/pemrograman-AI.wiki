@@ -1,0 +1,152 @@
+Modul ini mengeksplorasi penggunaan GitHub Copilot dan GitHub Copilot Chat untuk membuat pengujian unit. Latihan memberikan pengalaman praktis membuat proyek pengujian unit dan menjalankan pengujian unit di Visual Studio Code.
+
+## Tujuan pembelajaran
+
+Di akhir modul ini, Anda dapat:
+
+* Buat pengujian unit menggunakan ekstensi GitHub Copilot dan GitHub Copilot Chat untuk Visual Studio Code.
+* Buat pengujian unit yang menargetkan kasus tepi dan kondisi tertentu menggunakan ekstensi GitHub Copilot dan GitHub Copilot Chat untuk Visual Studio Code.
+* Gunakan Visual Studio Code, .NET SDK, dan ekstensi C# Dev Kit untuk membuat proyek pengujian dan memverifikasi bahwa pengujian unit Anda berhasil dibangun dan berjalan.
+
+## Prasyarat
+* Langganan aktif untuk GitHub Copilot diperlukan untuk akun GitHub pribadi Anda atau akun GitHub yang dikelola oleh organisasi atau perusahaan.
+* Pengalaman menggunakan ekstensi GitHub Copilot dan GitHub Copilot Chat untuk Visual Studio Code untuk menghasilkan saran pelengkapan otomatis dan menjelaskan kode yang ada.
+* Satu atau lebih tahun pengalaman pengembangan perangkat lunak direkomendasikan.
+* Pengalaman mengembangkan aplikasi C# menggunakan Visual Studio Code dan ekstensi C# Dev Kit direkomendasikan.
+* Kesadaran akan kondisi uji coba gratis GitHub Copilot. Jika Anda memilih penawaran uji coba gratis untuk GitHub Copilot, bentuk pembayaran diminta saat mendaftar. Biaya tidak diterapkan hingga uji coba berakhir, kecuali jika Anda membatalkan sebelum berakhirnya periode 30 hari.
+
+## Modul ini adalah bagian dari jalur pembelajaran ini
+* [Mempercepat pengembangan aplikasi dengan menggunakan GitHub Copilot](https://learn.microsoft.com/training/paths/accelerate-app-development-using-github-copilot/)
+* [Dasar-dasar GitHub Copilot - Memahami pemrogram pasangan AI](https://learn.microsoft.com/training/paths/copilot/)
+
+## Perkenalan
+
+Pengujian unit adalah aspek penting dari pengembangan perangkat lunak yang memastikan fungsionalitas masing-masing komponen dalam sistem.
+
+Modul ini memperkenalkan cara menghasilkan pengujian unit dengan GitHub Copilot dan GitHub Copilot Chat di Visual Studio Code. Modul ini berfokus pada penggunaan tampilan Obrolan, obrolan sebaris, dan penyelesaian kode untuk membuat pengujian unit untuk kerangka kerja pengujian xUnit. Visual Studio Code dan ekstensi C# Dev Kit digunakan untuk membuat proyek pengujian unit dan mengelola pengujian unit.
+
+Bayangkan Anda adalah pengembang perangkat lunak yang mengerjakan basis kode besar. Tim Anda bertugas memastikan keandalan kode. Anda menentukan bahwa pengujian unit diperlukan untuk sebagian besar basis kode. Namun, membuat pengujian unit secara manual dapat memakan waktu dan rawan kesalahan. Anda memerlukan alat yang membantu Anda mengembangkan pengujian unit dengan cepat dan akurat. Alat ini juga harus membantu mengidentifikasi kasus tepi dan kondisi batas. Anda mendengar bahwa GitHub Copilot dapat mempercepat pengembangan pengujian unit dan membantu mengidentifikasi kasus tepi. Anda menantikan untuk mengembangkan pengujian unit dengan lebih cepat dan akurat menggunakan GitHub Copilot.
+
+Topik yang dibahas dalam modul ini meliputi:
+
+* Membuat pengujian unit di Visual Studio Code menggunakan GitHub Copilot dan GitHub Copilot Chat.
+* Membuat pengujian unit khusus untuk kasus tepi dan kondisi batas menggunakan GitHub Copilot Chat.
+* Membuat proyek pengujian unit dan mengelola pengujian unit di Visual Studio Code.
+* Menyelesaikan tantangan "buat pengujian unit" dan meninjau kemungkinan solusi.
+
+Pada akhir modul ini, Anda dapat menggunakan alat GitHub Copilot dan Visual Studio Code untuk membuat, mengelola, dan menjalankan pengujian unit secara efisien. Menggunakan GitHub Copilot meningkatkan keandalan basis kode Anda dan menghemat waktu pengembangan yang berharga.
+
+## Penting
+
+Untuk menyelesaikan pelatihan GitHub Copilot ini, Anda harus memiliki langganan aktif untuk GitHub Copilot di akun GitHub pribadi Anda, atau Anda harus ditetapkan ke langganan yang dikelola oleh organisasi atau perusahaan. Untuk menyelesaikan aktivitas modul, Anda harus mengonfigurasi akun Anda untuk mengizinkan saran GitHub Copilot yang cocok dengan kode publik. Jika Anda adalah anggota organisasi di GitHub Enterprise Cloud yang telah diberi kursi GitHub Copilot melalui organisasi Anda, pengaturan untuk saran yang cocok dengan kode publik akan diwarisi dari organisasi atau perusahaan Anda. Jika akun Anda memblokir saran yang cocok dengan kode publik, aktivitas modul tidak akan berfungsi seperti yang diharapkan.
+
+# Periksa alat dan lingkungan pengujian unit
+
+GitHub Copilot Chat dapat digunakan untuk menyarankan pengujian unit berdasarkan kode yang Anda tentukan. Misalnya, jika Anda menentukan tanda tangan dan isi metode, GitHub Copilot Chat dapat menyarankan kasus pengujian yang mencakup parameter input dan nilai output yang diharapkan. Setelah proyek pengujian Anda berisi beberapa kasus pengujian, Anda dapat menggunakan GitHub Copilot untuk menghasilkan saran penyelesaian kode untuk kasus pengujian tambahan. Menggunakan penyelesaian baris kode untuk menghasilkan pengujian unit mengurangi proses berulang dan membantu memastikan bahwa kode Anda diuji secara menyeluruh.
+
+GitHub Copilot Chat menggunakan konteks dan semantik kode Anda untuk menyarankan pernyataan yang memastikan fungsi berfungsi dengan benar. Ini juga membantu Anda menulis kasus pengujian untuk kasus tepi dan kondisi batas yang mungkin sulit diidentifikasi secara manual. Misalnya, GitHub Copilot Chat dapat menyarankan kasus pengujian untuk penanganan kesalahan, nilai null, atau jenis input yang tidak terduga.
+
+## Penting
+
+Kasus pengujian yang dihasilkan mungkin tidak mencakup semua skenario yang mungkin. Pengujian manual dan tinjauan kode diperlukan untuk memastikan kualitas kode Anda.
+
+## Alat GitHub Copilot di Visual Studio Code
+
+Visual Studio Code menyediakan akses mudah ke fitur GitHub Copilot dan GitHub Copilot Chat berikut:
+
+* Penyelesaian baris kode: Gunakan penyelesaian baris kode untuk menulis kode dengan lebih efisien.
+* Obrolan sebaris: Mulai percakapan obrolan sebaris langsung dari editor untuk mendapatkan bantuan saat Anda membuat kode.
+* Tampilan obrolan: Buka asisten AI di samping yang dapat membantu Anda kapan saja.
+* Obrolan Cepat: Ajukan pertanyaan singkat dan kembali ke apa yang Anda lakukan.
+* Tindakan cerdas: Jalankan tindakan pintar untuk menyelesaikan tugas tertentu bahkan tanpa harus menulis perintah.
+
+Ekstensi GitHub Copilot mempercepat pengembangan kode dan membuat Anda tetap berada di dalam lingkungan Visual Studio Code.
+
+## Dukungan Visual Studio Code untuk pengujian unit
+
+Untuk membuat dan menjalankan pengujian unit C# di Visual Studio Code, Anda memerlukan sumber daya berikut:
+* .NET 8.0 SDK atau yang lebih baru.
+* Ekstensi C# Dev Kit untuk Visual Studio Code.
+* Paket kerangka kerja pengujian ditambahkan ke proyek Anda.
+
+## Dukungan C# Dev Kit untuk pengujian unit
+
+Ekstensi C# Dev Kit untuk Visual Studio Code menyediakan serangkaian fitur yang kaya untuk membantu Anda membuat dan mengelola pengujian unit untuk proyek C# Anda. Ini mencakup fitur-fitur berikut:
+
+* Test Explorer - Tampilan hierarki untuk memperlihatkan semua kasus pengujian di ruang kerja Anda.
+* Eksekusi/Debug kasus pengujian - Fitur untuk menjalankan dan men-debug kasus pengujian.
+* Lihat hasil pengujian - Fitur untuk melihat hasil pengujian.
+* Perintah pengujian - Perintah untuk menjalankan semua pengujian, menjalankan pengujian yang gagal, dan banyak lagi.
+* Pengaturan pengujian - Pengaturan khusus untuk pengujian.
+* Paket kerangka kerja pengujian
+
+## C# Dev Kit mendukung kerangka kerja pengujian berikut:
+* xUnit
+* NUnit
+* MSTest
+
+C# Dev Kit memungkinkan Anda membuat proyek pengujian, menambahkan paket kerangka kerja pengujian, dan mengelola pengujian unit.
+
+## Mengaktifkan kerangka kerja pengujian
+
+Palet Perintah di Visual Studio Code menyediakan cara termudah untuk mengaktifkan kerangka kerja pengujian untuk proyek Anda. Anda dapat membuka Palet Perintah dengan cara berikut:
+
+* Tekan tombol Ctrl + Shift + P (Windows/Linux) atau Cmd + Shift + P (macOS).
+* Buka menu Tampilan, lalu pilih Palet Perintah.
+* Buka tampilan Penjelajah Solusi, klik kanan folder solusi, lalu pilih Proyek Baru. Opsi ini membuka Palet Perintah dengan perintah .NET:Proyek Baru... yang sudah dipilih.
+
+Bagian berikut menjelaskan cara mengaktifkan kerangka kerja pengujian untuk proyek C# Anda menggunakan Palet Perintah.
+
+## xUnit
+
+Buka Palet Perintah dan pilih .NET:Proyek Baru... lalu pilih Proyek Uji xUnit dan berikan nama dan lokasi untuk proyek baru. Perintah ini membuat proyek dan direktori baru yang menggunakan xUnit sebagai pustaka pengujian dan mengonfigurasi pelari pengujian dengan menambahkan elemen berikut ke file proyek.<PackageReference />
+
+* Microsoft.NET.Test.Sdk
+* xUnit
+* xunit.runner.visualstudio
+* coverlet.collector
+
+Dari Terminal, Anda dapat menjalankan perintah berikut:
+
+```plaintext
+dotnet add [location of your test csproj file] reference [location of the csproj file for project to be tested]
+```
+
+![image](https://github.com/user-attachments/assets/76d5fe4c-d150-46dd-95e9-775edbd2547a)
+
+## NUnit
+
+Buka Palet Perintah dan pilih .NET:Proyek Baru... lalu pilih Proyek Uji NUnit3 dan berikan nama dan lokasi untuk proyek baru. Perintah ini membuat proyek dan direktori baru yang menggunakan NUnit sebagai pustaka pengujian dan mengonfigurasi test runner dengan menambahkan elemen berikut ke file proyek.<PackageReference />
+
+* Microsoft.NET.Test.Sdk
+* NUnit
+* NUnit3TestAdapter
+
+Dari Terminal, jalankan perintah berikut:
+
+```plaintext
+dotnet add [location of your test csproj file] reference [location of the csproj file for project to be tested]
+```
+
+![image](https://github.com/user-attachments/assets/444e5ac5-d49c-4491-ac40-8cdd7a974ecf)
+
+## MSTest
+
+Buka Palet Perintah dan pilih .NET:Proyek Baru... lalu pilih Proyek Pengujian MSTest dan berikan nama dan lokasi untuk proyek baru. Perintah ini membuat proyek dan direktori baru yang menggunakan MSTest sebagai pustaka pengujian dan mengonfigurasi pelari pengujian dengan menambahkan elemen berikut ke file proyek.<PackageReference />
+
+* Microsoft.NET.Test.Sdk
+* MSTest.TestAdapter
+* MSTest.TestFramework
+* coverlet.collector
+
+Dari Terminal, jalankan perintah berikut:
+
+```plaintext
+dotnet add [location of your test csproj file] reference [location of the csproj file for project to be tested]
+```
+
+![image](https://github.com/user-attachments/assets/356c1a8d-1e23-4466-98ae-65ca055778dd)
+
+
+
+
