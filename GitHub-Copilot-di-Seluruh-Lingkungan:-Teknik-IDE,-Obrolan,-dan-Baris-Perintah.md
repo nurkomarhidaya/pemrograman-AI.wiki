@@ -127,5 +127,12 @@ Di sini, kami memiliki komentar yang menjelaskan daftar buku favorit pengguna. C
 
 Dalam contoh di atas, kami memberikan komentar yang menguraikan langkah-langkah algoritma pengurutan gelembung. Berdasarkan komentar ini, Copilot kemungkinan akan menyarankan implementasi yang mengikuti langkah-langkah yang dijelaskan.
 
+> # Terapkan algoritma arry sort
+> # 1. Ulangi daftar sebanyak n-1 kali
+> # 2. untuk setiap iterasi:
+> #  a. Bandingkan elemen yang berdekatan
+> #  b. Tukar jika urutannya salah
+> # 3. Elemen terbesar yang tidak diurutkan akan "array" ke posisi yang benar
+
 
 
