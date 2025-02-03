@@ -147,6 +147,49 @@ dotnet add [location of your test csproj file] reference [location of the csproj
 
 ![image](https://github.com/user-attachments/assets/356c1a8d-1e23-4466-98ae-65ca055778dd)
 
+# Mengembangkan pengujian unit di Visual Studio Code menggunakan GitHub Copilot Chat
 
+Kombinasi Visual Studio Code dan GitHub Copilot Chat menyediakan lingkungan yang kuat untuk membuat dan menjalankan pengujian unit untuk proyek C# Anda.
+
+Proses pengujian unit dapat dipecah menjadi tiga tahap:
+
+* Gunakan Visual Studio Code untuk membuat proyek pengujian untuk pengujian unit Anda.
+* Gunakan GitHub Copilot Chat untuk mengembangkan kasus pengujian unit untuk proyek C# Anda.
+* Gunakan Visual Studio Code dan C# Dev Kit untuk menjalankan dan mengelola pengujian unit Anda.
+
+## Membuat proyek pengujian
+
+Anda perlu membuat proyek pengujian yang akan digunakan untuk menyimpan pengujian unit Anda. Anda dapat menggunakan Visual Studio Code untuk menyelesaikan tugas-tugas berikut:
+
+1. Gunakan Palet Perintah untuk membuat proyek pengujian yang menggunakan kerangka kerja pengujian tertentu.
+1. Gunakan Terminal terintegrasi untuk menambahkan referensi ke project yang sedang Anda uji.
+
+Proses ini membuat proyek baru dan mengonfigurasi test runner untuk kerangka kerja yang dipilih.
+
+## Membuat kasus pengujian unit menggunakan GitHub Copilot Chat
+
+GitHub Copilot Chat dapat digunakan untuk membantu Anda menulis kasus pengujian unit untuk kerangka kerja pengujian Anda. Copilot Chat mengenali kerangka kerja pengujian dan gaya pengkodean Anda dan menghasilkan cuplikan kode yang cocok. Anda dapat menggunakan Copilot Chat untuk menyelesaikan tugas berikut:
+
+* Tulis kasus pengujian unit untuk kerangka kerja pengujian Anda berdasarkan kode yang terbuka di editor atau cuplikan kode yang Anda sorot di editor. Copilot mengidentifikasi kerangka kerja pengujian dan gaya pengkodean Anda dan menghasilkan cuplikan kode yang cocok.
+* Identifikasi dan tulis kasus pengujian untuk kasus tepi dan kondisi batas yang mungkin sulit diidentifikasi secara manual. Misalnya, Copilot dapat menyarankan kasus pengujian untuk penanganan kesalahan, nilai null, atau jenis input yang tidak terduga.
+* Sarankan pernyataan yang memastikan fungsi berfungsi dengan benar, berdasarkan konteks dan semantik kode. Misalnya, buat pernyataan untuk memastikan bahwa parameter input fungsi valid.
+
+Pertimbangkan skenario berikut saat meminta Copilot Chat untuk membuat kasus pengujian unit:
+
+* Jika satu metode terlihat secara lengkap di editor, Anda dapat meminta Copilot Chat untuk membuat pengujian unit untuk metode tersebut dengan mengetik .Write a unit test for the method in the #editor
+* Jika ada beberapa metode yang terlihat atau metode yang dimaksud melampaui yang terlihat di editor, pilih kode yang ingin Anda buat pengujian unitnya, lalu tanyakan kepada Copilot: .#selection write a unit test for this code
+
+## Menjalankan dan mengelola pengujian unit di Visual Studio Code
+Visual Studio Code dan C# Dev Kit menyediakan serangkaian fitur yang kaya untuk membantu Anda menjalankan dan mengelola pengujian unit untuk proyek C# Anda. Anda dapat menjalankan/men-debug kasus pengujian, melihat hasil pengujian, dan mengelola kasus pengujian menggunakan Test Explorer.
+
+Kasus pengujian Jalankan/Debug: C# Dev Kit menghasilkan pintasan (tombol putar hijau) di sisi kiri definisi kelas dan metode. Untuk menjalankan kasus pengujian target, pilih tombol putar hijau. Anda juga dapat mengklik kanan padanya untuk melihat opsi lainnya.
+
+* Test Explorer: Test Explorer adalah tampilan hierarki untuk memperlihatkan semua kasus pengujian di ruang kerja Anda. Anda dapat memilih tombol gelas kimia di bilah Aktivitas sisi kiri Visual Studio Code untuk membukanya. Anda juga dapat menjalankan/men-debug kasus pengujian Anda dan melihat hasil pengujiannya dari sana.
+* Lihat hasil pengujian: Setelah menjalankan/men-debug kasus pengujian, status item pengujian terkait diperbarui di dekorasi editor dan Penjelajah Pengujian. Anda dapat memilih tautan dalam pelacakan tumpukan untuk menavigasi ke lokasi sumber.
+* Perintah pengujian Visual Studio Code: Ada perintah pengujian (misalnya, Jalankan Semua Pengujian) yang dapat ditemukan dengan mencari Test: di Palet Perintah.
+* Pengaturan pengujian Visual Studio Code: Ada pengaturan Visual Studio Code khusus untuk pengujian yang dapat ditemukan dengan mencari Pengujian di editor Pengaturan.
+
+## Ringkasan
+Di bagian ini, Anda mempelajari cara menggunakan GitHub Copilot Chat untuk menghasilkan kasus pengujian unit untuk proyek C# Anda. Anda mempelajari cara membuat proyek pengujian untuk proyek C# Anda, menghasilkan kasus pengujian unit menggunakan Obrolan Copilot, serta menjalankan dan mengelola pengujian unit Anda di Visual Studio Code. Dengan menggabungkan kekuatan Visual Studio Code dan GitHub Copilot Chat, Anda dapat membuat dan menjalankan pengujian unit dengan lebih efisien dan efektif, membantu Anda memastikan kualitas dan keandalan basis kode Anda.
 
 
