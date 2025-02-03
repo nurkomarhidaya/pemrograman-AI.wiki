@@ -334,9 +334,16 @@ Referensi paket ini diperlukan untuk menggunakan xUnit sebagai pustaka pengujian
 </ItemGroup>
 
 ```
-
 Elemen-elemen ini diperlukan untuk mereferensikan proyek Numbers dan menggunakan kerangka kerja pengujian xUnit.
 
+13. Untuk membangun solusi, tekan Ctrl+Shift+B, lalu pilih dotnet: build.
+
+Anda juga dapat membangun solusi menggunakan perintah .NET CLI (dotnet build) atau dengan mengklik kanan simpul solusi dalam tampilan Penjelajah Solusi dan memilih Build.
+
+### Nota
+Jika Anda melihat kesalahan build, tinjau langkah-langkah dalam latihan ini untuk memastikan bahwa Anda telah mengikuti setiap langkah dengan benar. Anda harus memiliki build yang sukses sebelum melanjutkan.
+
+Anda sekarang siap membuat pengujian unit menggunakan GitHub Copilot Chat.
 
 
 
