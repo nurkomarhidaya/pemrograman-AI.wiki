@@ -134,6 +134,25 @@ Dalam contoh di atas, kami memberikan komentar yang menguraikan langkah-langkah 
 > #  b. Tukar jika urutannya salah
 > # 3. Elemen terbesar yang tidak diurutkan akan "array" ke posisi yang benar
 
+`def bubble_sort(arr):`
+    `n = len(arr)`
+    `# 1. Ulangi daftar sebanyak n-1 kali`
+    `for i in range(n-1):`
+        `# 2. untuk setiap iterasi:`
+        `for j in range(0, n-i-1):`
+            `# 2a. Bandingkan elemen yang berdekatan`
+            `if arr[j] > arr[j+1]:`
+                `# 2b. Tukar jika urutannya salah`
+                `arr[j], arr[j+1] = arr[j+1], arr[j]`
+    `# 3. Elemen terbesar yang tidak diurutkan akan "array" ke posisi yang benar`
+    `return arr`
+
+`# Contoh penggunaan`
+`if __name__ == "__main__":`
+    `example_array = [64, 34, 25, 12, 22, 11, 90]`
+    `sorted_array = bubble_sort(example_array)`
+    `print("Sorted array is:", sorted_array)`
+
 
 ## Obrolan GitHub Copilot
 GitHub Copilot Chat adalah fitur lanjutan dari ekosistem GitHub Copilot, yang dirancang untuk menyediakan asisten AI percakapan interaktif kepada pengembang langsung di dalam lingkungan pengembangan mereka. Ini memungkinkan pengembang untuk melakukan percakapan bahasa alami tentang kode mereka, mengajukan pertanyaan, dan menerima tanggapan dan saran cerdas secara real-time. Dalam unit ini, kita akan membahas:
@@ -171,6 +190,9 @@ Misalnya, Anda mungkin bertanya, "Saya mendapatkan metode ini. Bisakah Anda memb
 Anda dapat secara signifikan meningkatkan kualitas dan relevansi respons GitHub Copilot Chat dengan fitur utama tertentu. Mari selami mereka.
 
 ## Referensi cakupan
+Untuk meningkatkan akurasi dan relevansi respons yang disediakan oleh GitHub Copilot Chat, penting untuk membatasi pertanyaan Anda dengan benar menggunakan referensi. Inilah cara Anda dapat melakukannya:
+
+* Referensi file: Anda dapat menentukan file tertentu dalam pertanyaan Anda dengan menambahkan a sebelum nama file.#file:
 
 
 
