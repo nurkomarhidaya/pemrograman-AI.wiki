@@ -284,7 +284,6 @@ Visual Studio Code akan membuka file PrimeServiceTests.cs untuk Anda.
 
 File Anda harus mirip dengan cuplikan kode berikut:
 
-
 ```plaintext
 namespace PrimeService.UnitTests;
 
@@ -295,6 +294,48 @@ public class PrimeServiceTests
 
 ```
 
+11. Untuk membantu menghindari masalah namespace saat Anda mem-build proyek, perbarui file PrimeServiceTests.cs sebagai berikut:
+
+```plaintext
+namespace System.Numbers.UnitTests;
+
+public class PrimeServiceTests
+{
+
+}
+```
+
+Ruang nama di C# digunakan untuk mengatur kelas dan jenis terkait. Ini adalah cara untuk menghindari tabrakan nama dan membuatnya lebih mudah untuk memahami organisasi kode. Akhiran dalam namespace proyek pengujian adalah konvensi umum untuk menunjukkan bahwa kode di namespace ini menguji kode di namespace System.Numbers. Ini memperjelas ketika melihat struktur proyek kode mana yang merupakan kode produksi dan kode mana yang merupakan kode uji..UnitTests
+
+12. Luangkan waktu sebentar untuk memeriksa file PrimeService.UnitTests.csproj.
+
+File PrimeService.UnitTests.csproj harus menyertakan file yang berisi elemen berikut:<ItemGroup><PackageReference />
+
+
+```plaintext
+<PackageReference Include="coverlet.collector" Version="6.0.0" />
+<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+<PackageReference Include="xunit" Version="2.5.3" />
+<PackageReference Include="xunit.runner.visualstudio" Version="2.5.3" />
+
+```
+
+Referensi paket ini diperlukan untuk menggunakan xUnit sebagai pustaka pengujian dan untuk mengonfigurasi runner pengujian. Anda juga akan melihat elemen berikut dalam file PrimeService.UnitTests.csproj:<ItemGroup>
+
+
+
+```plaintext
+<ItemGroup>
+    <Using Include="Xunit" />
+</ItemGroup>
+
+<ItemGroup>
+    <ProjectReference Include="..\Numbers\Numbers.csproj" />
+</ItemGroup>
+
+```
+
+Elemen-elemen ini diperlukan untuk mereferensikan proyek Numbers dan menggunakan kerangka kerja pengujian xUnit.
 
 
 
