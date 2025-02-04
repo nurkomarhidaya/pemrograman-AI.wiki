@@ -352,23 +352,23 @@ GitHub Copilot dan GitHub Copilot Chat dapat membantu Anda menghasilkan pengujia
 Gunakan langkah-langkah berikut untuk menyelesaikan bagian latihan ini:
 
 1. Dalam tampilan Penjelajah Solusi, di bawah Angka, buka file PrimeService.cs.
-1. Pilih metode IsPrime.
-1. Buka tampilan Obrolan.
-1. Pilih tombol Lampirkan Konteks.
+2. Pilih metode IsPrime.
+3. Buka tampilan Obrolan.
+4. Pilih tombol Lampirkan Konteks.
 
 Tombol Lampirkan Konteks (ikon penjepit kertas) digunakan untuk memberi tahu GitHub Copilot tentang konteks yang relevan dalam basis kode Anda. Konteks tambahan membantu GitHub Copilot Chat untuk memberikan saran yang lebih akurat. Dalam hal ini, Anda ingin GitHub Copilot menggunakan file PrimeServiceTests.cs Anda saat mengusulkan pengujian unit.
 
 ![image](https://github.com/user-attachments/assets/d157d6e1-7054-49c7-8649-f6d9a30286c5)
 
-1. Dalam daftar dropdown Cari lampiran, di bagian yang baru dibuka, pilih PrimeServiceTests.cs.
+5. Dalam daftar dropdown Cari lampiran, di bagian yang baru dibuka, pilih PrimeServiceTests.cs.
 
 Menu menurun Cari lampiran menyediakan beberapa opsi default yang dapat Anda pilih. Ini juga mencakup daftar file yang baru dibuka. File PrimeServiceTests.cs harus tercantum di bagian yang baru dibuka.
 
 Opsi Cari lampiran meliputi
 
-1. Pilih tombol Lampirkan Konteks lagi.
+6. Pilih tombol Lampirkan Konteks lagi.
 
-1. Dalam kotak teks Cari lampiran, ketik PrimeService.Unit, lalu pilih PrimeService.UnitTests.csproj.
+7. Dalam kotak teks Cari lampiran, ketik PrimeService.Unit, lalu pilih PrimeService.UnitTests.csproj.
 
 ![image](https://github.com/user-attachments/assets/543e74d3-e9e9-46b6-b1dc-c208adfd6c53)
 
@@ -377,36 +377,36 @@ Nota
 Anda juga dapat menyeret file dari tampilan Explorer dan meletakkannya ke tampilan Obrolan. Dalam banyak kasus, ini adalah cara yang lebih cepat untuk melampirkan konteks.
 ```
 
-1. Perhatikan bahwa tampilan Obrolan diperbarui dengan konteks tambahan.
+8. Perhatikan bahwa tampilan Obrolan diperbarui dengan konteks tambahan.
 
 ![image](https://github.com/user-attachments/assets/70204549-06f8-43b9-a8b9-bd05dc238167)
 
-1. Dalam tampilan Obrolan, pilih /tests tambahkan pengujian unit untuk kode saya.
+9. Dalam tampilan Obrolan, pilih /tests tambahkan pengujian unit untuk kode saya.
 
 Opsi /tests tambahkan pengujian unit untuk kode saya digunakan untuk menghasilkan pengujian unit untuk kode yang telah Anda pilih di editor. Dalam hal ini, Anda memilih metode IsPrime di file PrimeService.cs.
 
-1. Luangkan waktu sejenak untuk meninjau saran GitHub Copilot.
+10. Luangkan waktu sejenak untuk meninjau saran GitHub Copilot.
 
 Saran GitHub Copilot mencakup dua bagian, "Rencana" dan sampel kode yang berisi pengujian unit.
 Rencana tersebut menyarankan untuk membuat file PrimeServiceTest.cs baru untuk pengujian unit. Ini juga menyarankan untuk membuat file di folder proyek Numbers.
 
 ![image](https://github.com/user-attachments/assets/3f8b1e67-02e1-414f-bb0b-fb019f4ddaab)
 
-1. Dalam tampilan Obrolan, pilih Terapkan Pengeditan.
+11. Dalam tampilan Obrolan, pilih Terapkan Pengeditan.
 
 ![image](https://github.com/user-attachments/assets/817e07d4-6f69-439d-856f-ce0259c48273)
 
-1. Perhatikan bahwa tombol Terapkan Edit menempatkan kode pengujian unit pada tab baru di editor.
+12. Perhatikan bahwa tombol Terapkan Edit menempatkan kode pengujian unit pada tab baru di editor.
 
 Anda dapat menggunakan kode ini untuk memperbarui file PrimeServiceTests.cs di proyek PrimeService.UnitTests Anda.
 
-1. Pada menu File, pilih Simpan Sebagai, lalu navigasikan ke folder PrimeService.UnitTests.
+13. Pada menu File, pilih Simpan Sebagai, lalu navigasikan ke folder PrimeService.UnitTests.
 
-1. Pilih PrimeServiceTests.cs, lalu pilih Simpan.
+14. Pilih PrimeServiceTests.cs, lalu pilih Simpan.
 
-1. Saat diminta untuk menimpa file yang ada, pilih Ya.
+15. Saat diminta untuk menimpa file yang ada, pilih Ya.
 
-1. Luangkan waktu sebentar untuk meninjau file PrimeServiceTests.cs yang diperbarui.
+16. Luangkan waktu sebentar untuk meninjau file PrimeServiceTests.cs yang diperbarui.
 
 Kode yang disarankan oleh GitHub Copilot Chat harus menyertakan pengujian untuk bilangan prima dan non-prima tertentu. Kode yang disarankan dapat mencakup pengujian parameter (menggunakan dan atribut) untuk menguji beberapa kumpulan data secara lebih ringkas.[Theory][InlineData]
 
@@ -490,7 +490,7 @@ public PrimeServiceTests()
 
 ```
 
-1. Bangun kembali solusinya.
+17. Bangun kembali solusinya.
 
 Anda akan melihat "panah pengujian" berwarna hijau di sebelah setiap pengujian unit jika build berhasil.
 
