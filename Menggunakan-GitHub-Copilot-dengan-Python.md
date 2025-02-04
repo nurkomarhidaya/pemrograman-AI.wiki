@@ -119,9 +119,29 @@ Pendidik, Pelajar, dan pengelola sumber terbuka terpilih dapat menerima Copilot 
 * Cukup cari di pasar ekstensi IDE Anda dan instal.GitHub Copilot
 
 
+# Penyiapan lingkungan
+Pertama, Anda perlu meluncurkan lingkungan Codespaces, yang telah dikonfigurasi sebelumnya dengan ekstensi GitHub Copilot.
 
+1. Buka [Codespace dengan lingkungan yang telah dikonfigurasi sebelumnya](https://codespaces.new/MicrosoftDocs/mslearn-copilot-codespaces-python) di browser Anda.
+2. Pada halaman Buat codespace, tinjau pengaturan konfigurasi codespace, lalu pilih Buat codespace baru.
+3. Tunggu hingga ruang kode dimulai. Proses startup ini bisa memakan waktu beberapa menit.
+4. Latihan yang tersisa dalam proyek ini berlangsung dalam konteks wadah pengembangan ini.
 
+```plaintext
+Penting
+Semua akun GitHub dapat menggunakan Codespaces hingga 60 jam gratis setiap bulan dengan 2 instans inti. Untuk informasi selengkapnya, lihat [GitHub Codespaces bulanan termasuk penyimpanan dan jam inti](https://docs.github.com/billing/managing-billing-for-github-codespaces/about-billing-for-github-codespaces#monthly-included-storage-and-core-hours-for-personal-accounts).
+```
 
+# Python Web API
+Setelah selesai, Codespaces dimuat dengan bagian terminal di bagian bawah. Codespaces menginstal semua ekstensi yang diperlukan di kontainer Anda. Setelah penginstalan paket selesai, Codespaces menjalankan perintah untuk memulai aplikasi web Anda berjalan di dalam Codespace Anda.uvicorn
+
+Ketika aplikasi web berhasil dimulai, pesan di terminal menunjukkan bahwa server berjalan pada port 8000 dalam Codespace Anda.
+
+# Menguji API
+
+Di tab Browser Sederhana Codespace Anda, pada halaman API Python dalam Kontainer, pilih tombol Coba. Halaman FastAPI terbuka di tab Browser Sederhana yang memungkinkan Anda berinteraksi dengan API dengan mengirim permintaan menggunakan halaman yang didokumentasikan sendiri.
+
+Untuk menguji API, pilih tombol POST lalu tombol Coba. Gulir ke bawah tab dan pilih Jalankan. Jika Anda menggulir tab ke bawah lebih jauh, Anda dapat melihat respons terhadap permintaan sampel Anda.
 
 
 
