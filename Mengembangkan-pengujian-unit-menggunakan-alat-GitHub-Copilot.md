@@ -638,8 +638,8 @@ Jika Anda menunggu satu atau dua detik, GitHub Copilot menyarankan penyelesaian 
 
 Tidak apa-apa jika cakupan tes tidak lengkap. Bagian latihan berikutnya menunjukkan kepada Anda cara menggunakan GitHub Copilot Chat untuk meminta GitHub Copilot menyarankan kasus tepi tambahan yang harus diuji.
 
-```plaintext C#
-
+```plaintext 
+# C#
 namespace System.Numbers.UnitTests
 {
     public class PrimeServiceTests
