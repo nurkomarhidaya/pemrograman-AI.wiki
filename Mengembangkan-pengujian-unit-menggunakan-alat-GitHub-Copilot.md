@@ -816,11 +816,129 @@ namespace System.Numbers.Tests
 }
 ```
 
-Tes-tes ini mencakup berbagai kasus tepi dan memastikan bahwa metode 
+Tes-tes ini mencakup berbagai kasus tepi dan memastikan bahwa metode IsPrime berfungsi dengan benar untuk berbagai input.
 
-IsPrime
+5. Luangkan waktu sejenak untuk meninjau saran yang diberikan oleh GitHub Copilot.
 
- berfungsi dengan benar untuk berbagai input.
+```
+Yes, there are a few edge cases that should also be tested:
+
+1. Large Prime Numbers: Ensure the function can handle large prime numbers.
+
+2. Large Non-Prime Numbers: Ensure the function can handle large non-prime numbers.
+
+3. Even Numbers Greater Than 2: Ensure the function returns false for even numbers greater than 2.
+
+4. Small Prime Numbers: Ensure the function correctly identifies small prime numbers like 2 and 3.
+
+Here are the additional test cases:
+```
+
+```
+[Fact]
+public void IsPrime_ReturnsTrue_ForTwo()
+{
+    // Arrange
+    int candidate = 2;
+
+    // Act
+    bool result = _primeService.IsPrime(candidate);
+
+    // Assert
+    Assert.True(result);
+}
+
+[Fact]
+public void IsPrime_ReturnsTrue_ForThree()
+{
+    // Arrange
+    int candidate = 3;
+
+    // Act
+    bool result = _primeService.IsPrime(candidate);
+
+    // Assert
+    Assert.True(result);
+}
+
+[Fact]
+public void IsPrime_ReturnsFalse_ForEvenNumbersGreaterThanTwo()
+{
+    // Arrange
+    int candidate = 4;
+
+    // Act
+    bool result = _primeService.IsPrime(candidate);
+
+    // Assert
+    Assert.False(result);
+}
+
+[Fact]
+public void IsPrime_ReturnsTrue_ForLargePrimeNumber()
+{
+    // Arrange
+    int candidate = 7919;
+
+    // Act
+    bool result = _primeService.IsPrime(candidate);
+
+    // Assert
+    Assert.True(result);
+}
+
+[Fact]
+public void IsPrime_ReturnsFalse_ForLargeNonPrimeNumber()
+{
+    // Arrange
+    int candidate = 8000;
+
+    // Act
+    bool result = _primeService.IsPrime(candidate);
+
+    // Assert
+    Assert.False(result);
+}
+```
+
+6. Buat baris kosong setelah metode pengujian terakhir di kelas.PrimeServiceTests
+7. Dalam tampilan Obrolan, arahkan mouse ke cuplikan kode, lalu pilih Sisipkan di Kursor.
+8. Simpan file PrimeServiceTests.cs, lalu bangun ulang solusinya.
+9. Luangkan waktu sebentar untuk meninjau kumpulan pengujian unit yang dihasilkan GitHub Copilot untuk metode tersebut.IsPrime
+
+Seperti biasa, penting untuk meninjau pekerjaan yang diselesaikan oleh GitHub Copilot untuk memastikan bahwa pengujian valid dan mencakup kasus tepi yang ingin Anda uji. Setelah puas dengan pengujian, Anda dapat menjalankannya untuk memverifikasi bahwa pengujiannya lulus.
+
+10. Arahkan penunjuk mouse ke salah satu "panah uji" hijau.
+
+ Perhatikan pesan tooltip yang memberi tahu Anda bahwa Anda dapat mengklik untuk menjalankan pengujian, atau klik kanan untuk melihat opsi lainnya.
+
+
+11. Klik kanan salah satu "panah uji" berwarna hijau.
+
+![image](https://github.com/user-attachments/assets/cf05a03e-a40c-4eca-8c57-7229b206bd0c)
+
+12. Pilih Ungkapkan di Test Explorer.
+
+Perhatikan bahwa tampilan Test Explorer terbuka. Tampilan Test Explorer dapat digunakan untuk menjalankan dan men-debug pengujian, dan untuk melihat hasil eksekusi pengujian. Untuk membuka tampilan Test Explorer secara manual, pilih Testing dari Bilah Aktivitas di sisi kiri jendela Visual Studio Code. Ikon untuk tampilan Pengujian adalah ikon yang terlihat seperti labu lab.
+
+13. Di bagian atas tampilan Test Explorer, pilih Jalankan Tes.
+
+![image](https://github.com/user-attachments/assets/bafb93c9-c186-4a10-959e-463256f84334)
+
+Setelah beberapa detik, Test Explorer menampilkan hasil uji coba. Anda akan melihat bahwa semua tes lulus. Tanda centang hijau di Test Explorer dan di sebelah kiri pengujian unit di Editor menunjukkan bahwa pengujian lulus.
+
+
+### Ringkasan
+
+Dalam latihan ini, Anda menggunakan GitHub Copilot dan GitHub Copilot Chat untuk membuat pengujian unit untuk kondisi tertentu di kelas. Anda menggunakan penyelesaian baris kode untuk menghasilkan pernyataan guna memastikan bahwa parameter input fungsi valid, dan Anda menggunakan tampilan Obrolan untuk meminta GitHub Copilot menyarankan kasus tepi tambahan yang harus diuji. Anda meninjau saran yang diberikan oleh GitHub Copilot dan menjalankan pengujian untuk memverifikasi bahwa saran tersebut lulus. Anda juga mempelajari cara menggunakan Test Explorer di Visual Studio Code untuk menjalankan dan melihat hasil eksekusi pengujian.PrimeService
+
+
+
+ 
+
+ 
+
+ 
 
 
 
