@@ -939,6 +939,9 @@ Dalam latihan ini, Anda menggunakan GitHub Copilot dan GitHub Copilot Chat untuk
 
 
  
+![image](https://github.com/user-attachments/assets/a058d95e-c304-45a4-abeb-4881eb5cd59b)
+![image](https://github.com/user-attachments/assets/5e874bb3-a203-4468-b5fc-0e6a77d30693)
+
 
  
 
