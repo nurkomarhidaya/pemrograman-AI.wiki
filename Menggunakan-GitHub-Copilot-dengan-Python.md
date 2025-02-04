@@ -59,4 +59,71 @@ Perintah dapat terlihat seperti contoh berikut:
 # Create a web API using FastAPI with a route to products.
 ```
 
+Copilot kemudian menggunakan perintah untuk menghasilkan respons yang dapat Anda pilih untuk diterima atau ditolak. Respons terhadap perintah mungkin terlihat seperti kode berikut:
+
+```plaintext
+from fastapi import FastAPI
+app = FastAPI()
+
+@app.get("/products")
+def read_products():
+    return []
+
+```
+
+# Cara mengenali perintah
+Copilot dapat mengetahui bahwa sesuatu adalah prompt atau instruksi jika Anda:
+
+* Ketikkan sebagai komentar dalam file kode dengan file yang diakhiri seperti .py atau .js.
+* Ketik teks dalam file markdown dan tunggu beberapa detik hingga Copilot mengembalikan tanggapan.
+
+# Menerima saran
+
+Apa yang Anda dapatkan dari Copilot adalah saran, atau teks yang menampilkan dirinya sebagai kode abu-abu, jika Anda menggunakan warna hitam sebagai warna teks. Untuk menerima saran tersebut, Anda perlu menekan tombol.Tab
+
+Copilot mungkin menyarankan lebih dari satu hal. Dalam hal ini, Anda dapat beralih di antara saran dengan menggunakan , dan memilih yang paling tepat.Ctrl + Enter
+
+
+# Latihan - Menyiapkan GitHub Copilot untuk bekerja dengan Visual Studio Code
+
+Dalam latihan ini, kami membuat repositori baru menggunakan templat GitHub untuk aplikasi web frontend portofolio pribadi Python.
+
+# Mengakses GitHub Copilot
+
+Untuk menggunakan GitHub Copilot, Anda harus menyelesaikan langkah-langkah berikut:
+
+1. Akun GitHub:
+* Jika perlu, buat akun GitHub.
+* Copilot adalah layanan GitHub, jadi Anda memerlukan akun GitHub untuk menggunakannya.
+
+2. Periksa Akses Copilot:
+* Periksa [paket harga Copilot](https://github.com/features/copilot/plans) untuk situasi Anda.
+* Untuk pembelajaran, opsi Copilot Free dengan batas penggunaan sudah cukup. Ini termasuk:
+1. Akses ke penyelesaian kode sebaris
+2. Pengeditan multi-file
+3. Obrolan Copilot
+4. Memilih model multitple
+5. Dukungan di semua editor dan di github.com
+
+```plaintext
+Pendidik, Pelajar, dan pengelola sumber terbuka terpilih dapat menerima Copilot Pro secara gratis, pelajari caranya di: https://aka.ms/Copilot4Students
+```
+
+3. Verifikasi Akses Copilot Diaktifkan:
+* Di GitHub, buka profil Anda, lalu buka Pengaturan.
+* Di navigasi kiri, pilih Copilot.
+* Pastikan Copilot aktif dan Obrolan Copilot di IDE diaktifkan.
+
+4. Instal ekstensi:
+* Ekstensi tersedia untuk IDE utama seperti Visual Studio, Visual Studio Code, JetBrains IDE, VIM, dan XCode.
+* Cukup cari di pasar ekstensi IDE Anda dan instal.GitHub Copilot
+
+
+
+
+
+
+
+
+
 
