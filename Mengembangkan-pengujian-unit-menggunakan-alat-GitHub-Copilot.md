@@ -707,9 +707,15 @@ namespace System.Numbers.UnitTests
 
 ```
 
+## Membuat pengujian unit untuk kondisi tertentu menggunakan GitHub Copilot dan GitHub Copilot Chat
 
+1. Pilih konten kelas.PrimeServiceTests
 
+2. Buka tampilan Obrolan.
 
+3. Untuk menambahkan file PrimeService.cs ke konteks tampilan Obrolan, seret dan lepas file PrimeService.cs dari tampilan Explorer ke tampilan Obrolan.
+
+4. Masukkan perintah berikut dalam tampilan Obrolan:
 
 
 
