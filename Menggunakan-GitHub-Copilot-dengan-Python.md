@@ -51,10 +51,12 @@ GitHub Copilot adalah asisten AI yang Anda gunakan dari dalam IDE yang mampu men
 
 Perintah dapat terlihat seperti contoh berikut:
 
-'''
+```plaintext
+
+```
+
+```plaintext
 # Create a web API using FastAPI with a route to products.
-'''
-
-
+```
 
 
