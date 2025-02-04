@@ -38,7 +38,22 @@ Setelah berhasil menyelesaikan modul ini, Anda dapat menggunakan prompt untuk me
 # Prasyarat
 
 Keterampilan
+* Pemahaman dasar tentang Python dan editor teks.
+* Pemahaman dasar tentang Git dan GitHub Fundamentals. Khususnya, menjalankan perintah dasar seperti dan .gitgit addgit push
 
+# Apa itu GitHub Copilot?
+
+Seringkali, ketika Anda menulis kode, Anda perlu berkonsultasi dengan dokumentasi resmi atau halaman web lain untuk mengingat sintaks atau cara memecahkan masalah. Anda juga dapat menghabiskan waktu berjam-jam untuk mencoba menyelesaikan masalah saat kode tidak berfungsi. Selain itu, Anda juga menghabiskan waktu untuk menulis tes dan dokumentasi. Semua tugas ini memakan waktu. Agar lebih efisien, Anda dapat menggunakan cuplikan kode atau mengandalkan alat di lingkungan pengembangan terintegrasi (IDE) Anda. Tapi apakah ada cara yang lebih baik?
+
+# Bagaimana cara kerjanya?
+
+GitHub Copilot adalah asisten AI yang Anda gunakan dari dalam IDE yang mampu menghasilkan kode dan banyak lagi. GitHub Copilot menggunakan petunjuk. Prompt adalah teks bahasa alami yang Anda ketik. Copilot menggunakan teks untuk memberikan saran berdasarkan apa yang Anda ketik.
+
+Perintah dapat terlihat seperti contoh berikut:
+
+'''
+# Create a web API using FastAPI with a route to products.
+'''
 
 
 
