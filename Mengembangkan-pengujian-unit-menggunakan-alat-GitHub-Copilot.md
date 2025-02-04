@@ -345,10 +345,170 @@ Jika Anda melihat kesalahan build, tinjau langkah-langkah dalam latihan ini untu
 
 Anda sekarang siap membuat pengujian unit menggunakan GitHub Copilot Chat.
 
+## Membuat pengujian unit menggunakan tampilan Obrolan
 
+GitHub Copilot dan GitHub Copilot Chat dapat membantu Anda menghasilkan pengujian unit untuk kode Anda dengan memberikan saran berdasarkan konteks basis kode Anda. Anda dapat menggunakan GitHub Copilot Chat untuk membuat pengujian unit untuk metode atau kelas tertentu dalam kode Anda.
 
+Gunakan langkah-langkah berikut untuk menyelesaikan bagian latihan ini:
 
+1. Dalam tampilan Penjelajah Solusi, di bawah Angka, buka file PrimeService.cs.
+1. Pilih metode IsPrime.
+1. Buka tampilan Obrolan.
+1. Pilih tombol Lampirkan Konteks.
 
+Tombol Lampirkan Konteks (ikon penjepit kertas) digunakan untuk memberi tahu GitHub Copilot tentang konteks yang relevan dalam basis kode Anda. Konteks tambahan membantu GitHub Copilot Chat untuk memberikan saran yang lebih akurat. Dalam hal ini, Anda ingin GitHub Copilot menggunakan file PrimeServiceTests.cs Anda saat mengusulkan pengujian unit.
+
+![image](https://github.com/user-attachments/assets/d157d6e1-7054-49c7-8649-f6d9a30286c5)
+
+1. Dalam daftar dropdown Cari lampiran, di bagian yang baru dibuka, pilih PrimeServiceTests.cs.
+
+Menu menurun Cari lampiran menyediakan beberapa opsi default yang dapat Anda pilih. Ini juga mencakup daftar file yang baru dibuka. File PrimeServiceTests.cs harus tercantum di bagian yang baru dibuka.
+
+Opsi Cari lampiran meliputi
+
+1. Pilih tombol Lampirkan Konteks lagi.
+
+1. Dalam kotak teks Cari lampiran, ketik PrimeService.Unit, lalu pilih PrimeService.UnitTests.csproj.
+
+![image](https://github.com/user-attachments/assets/543e74d3-e9e9-46b6-b1dc-c208adfd6c53)
+
+```plaintext
+Nota
+Anda juga dapat menyeret file dari tampilan Explorer dan meletakkannya ke tampilan Obrolan. Dalam banyak kasus, ini adalah cara yang lebih cepat untuk melampirkan konteks.
+```
+
+1. Perhatikan bahwa tampilan Obrolan diperbarui dengan konteks tambahan.
+
+![image](https://github.com/user-attachments/assets/70204549-06f8-43b9-a8b9-bd05dc238167)
+
+1. Dalam tampilan Obrolan, pilih /tests tambahkan pengujian unit untuk kode saya.
+
+Opsi /tests tambahkan pengujian unit untuk kode saya digunakan untuk menghasilkan pengujian unit untuk kode yang telah Anda pilih di editor. Dalam hal ini, Anda memilih metode IsPrime di file PrimeService.cs.
+
+1. Luangkan waktu sejenak untuk meninjau saran GitHub Copilot.
+
+Saran GitHub Copilot mencakup dua bagian, "Rencana" dan sampel kode yang berisi pengujian unit.
+Rencana tersebut menyarankan untuk membuat file PrimeServiceTest.cs baru untuk pengujian unit. Ini juga menyarankan untuk membuat file di folder proyek Numbers.
+
+![image](https://github.com/user-attachments/assets/3f8b1e67-02e1-414f-bb0b-fb019f4ddaab)
+
+1. Dalam tampilan Obrolan, pilih Terapkan Pengeditan.
+
+![image](https://github.com/user-attachments/assets/817e07d4-6f69-439d-856f-ce0259c48273)
+
+1. Perhatikan bahwa tombol Terapkan Edit menempatkan kode pengujian unit pada tab baru di editor.
+
+Anda dapat menggunakan kode ini untuk memperbarui file PrimeServiceTests.cs di proyek PrimeService.UnitTests Anda.
+
+1. Pada menu File, pilih Simpan Sebagai, lalu navigasikan ke folder PrimeService.UnitTests.
+
+1. Pilih PrimeServiceTests.cs, lalu pilih Simpan.
+
+1. Saat diminta untuk menimpa file yang ada, pilih Ya.
+
+1. Luangkan waktu sebentar untuk meninjau file PrimeServiceTests.cs yang diperbarui.
+
+Kode yang disarankan oleh GitHub Copilot Chat harus menyertakan pengujian untuk bilangan prima dan non-prima tertentu. Kode yang disarankan dapat mencakup pengujian parameter (menggunakan dan atribut) untuk menguji beberapa kumpulan data secara lebih ringkas.[Theory][InlineData]
+
+Cuplikan kode yang disediakan harus mirip dengan cuplikan kode berikut:
+
+```plaintext
+
+using Xunit;
+
+namespace System.Numbers.UnitTests
+{
+    public class PrimeServiceTests
+    {
+        private readonly PrimeService _primeService;
+
+        public PrimeServiceTests()
+        {
+            _primeService = new PrimeService();
+        }
+
+        [Fact]
+        public void IsPrime_InputIs1_ReturnsFalse()
+        {
+            var result = _primeService.IsPrime(1);
+
+            Assert.False(result, "1 should not be prime");
+        }
+
+        [Fact]
+        public void IsPrime_InputIs2_ReturnsTrue()
+        {
+            var result = _primeService.IsPrime(2);
+
+            Assert.True(result, "2 should be prime");
+        }
+
+        [Fact]
+        public void IsPrime_InputIs3_ReturnsTrue()
+        {
+            var result = _primeService.IsPrime(3);
+
+            Assert.True(result, "3 should be prime");
+        }
+
+        [Fact]
+        public void IsPrime_InputIs4_ReturnsFalse()
+        {
+            var result = _primeService.IsPrime(4);
+
+            Assert.False(result, "4 should not be prime");
+        }
+
+        [Theory]
+        [InlineData(5, true)]
+        [InlineData(6, false)]
+        [InlineData(7, true)]
+        [InlineData(8, false)]
+        [InlineData(9, false)]
+        [InlineData(10, false)]
+        public void IsPrime_Values_ReturnExpectedResult(int value, bool expected)
+        {
+            var result = _primeService.IsPrime(value);
+
+            Assert.Equal(expected, result);
+        }
+    }
+}
+
+```
+
+Perhatikan bahwa pengujian unit memerlukan instance kelas PrimeService.
+
+```plaintext
+
+private readonly PrimeService _primeService;
+
+public PrimeServiceTests()
+{
+    _primeService = new PrimeService();
+}
+
+```
+
+1. Bangun kembali solusinya.
+
+Anda akan melihat "panah pengujian" berwarna hijau di sebelah setiap pengujian unit jika build berhasil.
+
+![image](https://github.com/user-attachments/assets/f87617f4-72c2-43bc-a9e6-45999d1e25bf)
+
+Anda membuat lebih banyak pengujian unit di bagian berikutnya, jadi tidak perlu menjalankan pengujian saat ini.
+
+Namun, ada beberapa cara untuk menjalankan pengujian Anda. Misalnya:
+* Anda dapat menjalankan pengujian dari terminal Visual Studio Code dengan menggunakan perintah.dotnet test
+* Anda dapat menjalankan pengujian dari tampilan Visual Studio Code Test Explorer.
+* Anda dapat menjalankan pengujian dari Palet Perintah Visual Studio Code dengan menggunakan perintah Uji: Jalankan Semua Pengujian.
+* Anda dapat menjalankan pengujian dari editor Visual Studio Code dengan memilih opsi Jalankan Pengujian di File Saat Ini dari menu konteks.
+
+Tes yang Anda buat selama bagian latihan ini akan berjalan dengan sukses. "Panah uji" hijau di sebelah pengujian unit menjadi lingkaran hijau dengan tanda centang.
+
+## Membuat pengujian unit menggunakan obrolan sebaris
+
+Gunakan langkah-langkah berikut untuk menyelesaikan bagian latihan ini:
 
 
 
