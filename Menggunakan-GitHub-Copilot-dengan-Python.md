@@ -143,7 +143,79 @@ Di tab Browser Sederhana Codespace Anda, pada halaman API Python dalam Kontainer
 
 Untuk menguji API, pilih tombol POST lalu tombol Coba. Gulir ke bawah tab dan pilih Jalankan. Jika Anda menggulir tab ke bawah lebih jauh, Anda dapat melihat respons terhadap permintaan sampel Anda.
 
+# Unit berikutnya: Menggunakan GitHub Copilot dengan Python
+
+Pada unit sebelumnya, kami menunjukkan cara menyiapkan Copilot dan menyebutkan bagaimana hal itu dapat membuat Anda lebih cepat sebagai pengembang yang mulai menulis kode.
+
+Dalam unit ini, kita membahas bagaimana Copilot dapat membantu Anda dengan proyek yang ada dan dengan tugas yang lebih rumit.
+
+## Mengembangkan dengan GitHub Copilot
+
+Seringkali ketika kita membangun proyek, kita perlu terus memastikan kode kita segar dan diperbarui. Selain itu, kami mungkin perlu memperbaiki bug yang muncul atau menambahkan fitur baru untuk meningkatkan fungsionalitas dan kegunaan. Mari jelajahi beberapa cara untuk membuat pembaruan dengan GitHub Copilot dan GitHub Copilot Chat, antarmuka obrolan interaktif yang memungkinkan Anda bertanya dan menerima jawaban atas pertanyaan terkait kode.
+
+### Rekayasa yang cepat
+
+GitHub Copilot dapat menyarankan kode saat Anda memasukkannya, tetapi Anda juga dapat membuat saran yang berguna dengan membuat petunjuk. Prompt, yang merupakan masukan kami, adalah kumpulan instruksi atau pedoman yang membantu menghasilkan kode. Prompt berguna untuk menghasilkan respons spesifik dari Copilot. Perintah mungkin berupa komentar atau masukan saat menggunakan GitHub Copilot Chat yang mengarahkan Copilot untuk menghasilkan kode atas nama Anda atau menulis kode yang dilengkapi secara otomatis oleh Copilot.
+
+Kualitas output dari Copilot tergantung pada seberapa baik Anda membuat prompt Anda. Merancang prompt yang efektif sangat penting untuk memastikan Anda mencapai hasil yang diinginkan.
+
+Misalnya, pertimbangkan perintah berikut:
+
+```plaintext
+# Create an API endpoint
+```
+
+Perintahnya ambigu dan tidak jelas, sehingga hasil dari GitHub Copilot mungkin bukan yang Anda butuhkan. Misalnya, itu bisa menyarankan kode yang menggunakan kerangka kerja yang tidak Anda ketahui, atau titik akhir yang memerlukan data yang tidak Anda kenali.
 
 
+Sekarang pertimbangkan prompt ini:
+
+```plaintext
+# Create an API endpoint using the FastAPI framework that accepts a JSON payload in a POST request
+```
+
+Prompt spesifik, jelas, dan memungkinkan GitHub Copilot memahami tujuan dan ruang lingkup tugas. Anda dapat memberikan konteks dan contoh ke Copilot menggunakan komentar atau kode, tetapi Anda juga dapat menggunakan opsi obrolan GitHub Copilot Chat untuk menyempurnakan prompt Anda. Memiliki prompt yang baik memastikan bahwa model menghasilkan output berkualitas tinggi.
+
+### Praktik terbaik menggunakan GitHub Copilot
+
+Copilot meningkatkan produktivitas Anda tetapi memerlukan beberapa praktik yang baik untuk memastikan kualitas. Beberapa praktik terbaik saat menggunakan Copilot adalah:
+
+Jaga agar petunjuk Anda tetap sederhana lalu tambahkan komponen yang lebih rumit saat Anda melanjutkan. Misalnya:
+
+```plaintext
+create an HTML form with a text field and button
+```
+
+Selanjutnya, uraikan lebih lanjut tentang prompt untuk mendapatkan saran yang lebih spesifik:
+
+```plaintext
+Add an event listen to the button to send a POST request to /generate endpoint and display response in a div with id "result"
+```
+
+Putar di antara saran. Anda dapat melakukannya menggunakan (atau di Mac). Anda mendapatkan berbagai saran dari Copilot, dan Anda dapat memilih hasil terbaik. Secara opsional, saat menggunakan GitHub Copilot Chat, Anda dapat menggunakan input obrolan untuk menambahkan prompt dan berinteraksi dengan output.Ctrl+EnterCmd+Enter
+
+Jika Anda tidak mendapatkan hasil yang diinginkan, Anda dapat menulis ulang perintah atau mulai menulis kode untuk Copilot untuk melengkapi otomatis.
+
+```plaintext
+Nota
+
+GitHub Copilot menggunakan file terbuka di editor teks Anda sebagai konteks tambahan. Ini berguna karena memberikan informasi yang berguna selain prompt atau kode yang mungkin Anda tulis. Jika Anda memerlukan GitHub Copilot untuk memberikan saran berdasarkan file lain, Anda dapat membukanya atau menggunakannya dengan perintah Anda saat menggunakan GitHub Copilot Chat.@workspace
+```
+
+```plaintext
+
+```
+
+```plaintext
+
+```
+
+```plaintext
+
+```
+
+```plaintext
+
+```
 
 
