@@ -594,6 +594,133 @@ Perlu diingat bahwa pengujian unit yang disarankan oleh GitHub Copilot selama la
 ### Ringkasan
 Dalam latihan ini, Anda membuat pengujian unit untuk proyek kode dengan menggunakan GitHub Copilot Chat di Visual Studio Code. Anda membuat proyek pengujian xUnit, menambahkan referensi ke proyek yang ingin Anda uji, dan membuat pengujian unit untuk metode di kelas. Anda menggunakan GitHub Copilot Chat untuk menghasilkan pengujian unit dalam tampilan Obrolan dan obrolan sebaris.IsPrimePrimeService
 
+# Latihan - Membuat pengujian unit untuk kondisi tertentu dengan menggunakan GitHub Copilot
+
+Ekstensi GitHub Copilot dapat membantu Anda membuat pengujian unit untuk kondisi tertentu dalam kode Anda. Misalnya, Anda dapat menggunakan GitHub Copilot Chat untuk menguji perilaku metode saat menerima input tertentu.
+
+Dalam latihan ini, Anda menggunakan ekstensi GitHub Copilot untuk membuat pengujian unit untuk kondisi tertentu.
+
+## Membuat pengujian unit menggunakan saran penyelesaian baris kode GitHub Copilot
+
+Anda dapat membuat pengujian unit menggunakan saran pelengkapan otomatis GitHub Copilot. Menggunakan saran pelengkapan otomatis dapat membantu Anda membuat pengujian unit untuk kode dengan cepat.
+
+Di bagian latihan ini, Anda menggunakan GitHub Copilot untuk membuat pengujian unit untuk metode kelas.IsPrimePrimeService
+
+Gunakan langkah-langkah berikut untuk menyelesaikan bagian latihan ini:
+
+1. Temukan folder SampleApps yang berisi aplikasi sampel untuk pelatihan ini.
+
+2. Buka folder proyek APL2007M4PrimeService-UnitTests di Visual Studio Code.
+
+3. Buka file PrimeServiceTests.cs di editor.
+
+4. Hapus semua kode di dalam kelas.PrimeServiceTests
+
+Isi file PrimeServiceTests.cs harus menyerupai cuplikan kode berikut:
+
+```plaintext
+namespace System.Numbers.UnitTests;
+
+public class PrimeServiceTests
+{
+}
+```
+
+5. Simpan file PrimeServiceTests.cs, lalu bangun ulang solusinya.
+
+6. Agar GitHub Copilot menghasilkan penyelesaian sebaris, buat baris kosong di dalam kelas.PrimeServiceTests
+
+Jika Anda menunggu satu atau dua detik, GitHub Copilot menyarankan penyelesaian untuk kelas tersebut.PrimeServiceTests
+
+7. Pilih Terima, dan luangkan waktu sebentar untuk meninjau pengujian unit yang dihasilkan oleh GitHub Copilot.
+
+8. Luangkan waktu sebentar untuk meninjau kumpulan pengujian unit yang dihasilkan GitHub Copilot untuk metode tersebut.IsPrime
+
+Tidak apa-apa jika cakupan tes tidak lengkap. Bagian latihan berikutnya menunjukkan kepada Anda cara menggunakan GitHub Copilot Chat untuk meminta GitHub Copilot menyarankan kasus tepi tambahan yang harus diuji.
+
+```plaintext C#
+
+namespace System.Numbers.UnitTests
+{
+    public class PrimeServiceTests
+    {
+        private readonly PrimeService _primeService;
+
+        public PrimeServiceTests()
+        {
+            _primeService = new PrimeService();
+        }
+
+        [Fact]
+        public void IsPrime_ReturnsFalse_ForNegativeNumbers()
+        {
+            // Arrange
+            int candidate = -5;
+
+            // Act
+            bool result = _primeService.IsPrime(candidate);
+
+            // Assert
+            Assert.False(result);
+        }
+
+        [Fact]
+        public void IsPrime_ReturnsFalse_ForZero()
+        {
+            // Arrange
+            int candidate = 0;
+
+            // Act
+            bool result = _primeService.IsPrime(candidate);
+
+            // Assert
+            Assert.False(result);
+        }
+
+        [Fact]
+        public void IsPrime_ReturnsFalse_ForOne()
+        {
+            // Arrange
+            int candidate = 1;
+
+            // Act
+            bool result = _primeService.IsPrime(candidate);
+
+            // Assert
+            Assert.False(result);
+        }
+
+        [Fact]
+        public void IsPrime_ReturnsTrue_ForPrimeNumbers()
+        {
+            // Arrange
+            int candidate = 7;
+
+            // Act
+            bool result = _primeService.IsPrime(candidate);
+
+            // Assert
+            Assert.True(result);
+        }
+    }
+}
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
