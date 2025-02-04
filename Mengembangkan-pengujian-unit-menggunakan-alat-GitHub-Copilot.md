@@ -943,7 +943,20 @@ Dalam latihan ini, Anda menggunakan GitHub Copilot dan GitHub Copilot Chat untuk
 ![image](https://github.com/user-attachments/assets/5e874bb3-a203-4468-b5fc-0e6a77d30693)
 
 
- 
+## Ringkasan
+
+Dalam modul ini, Anda belajar tentang penggunaan GitHub Copilot Chat dan Visual Studio Code untuk membuat dan mengelola pengujian unit. Konten tersebut membahas bagaimana GitHub Copilot Chat membantu menghasilkan cuplikan kode untuk kasus pengujian, menyarankan kemungkinan input, output, pernyataan, dan mengidentifikasi kasus tepi dan kondisi batas. Anda juga mempelajari bagaimana Visual Studio Code, dengan ekstensi C# Dev Kit, menyediakan serangkaian fitur yang kaya untuk mengelola pengujian unit, termasuk Test Explorer, menjalankan dan men-debug kasus pengujian, melihat hasil pengujian, perintah pengujian, dan pengaturan pengujian. Proses ini melibatkan pembuatan proyek pengujian, menghasilkan kasus pengujian unit menggunakan Obrolan Copilot, serta menjalankan serta mengelola pengujian di Visual Studio Code.
+
+Kesimpulan utama dari modul ini adalah pembuatan dan manajemen pengujian unit yang efisien dan efektif, memastikan kualitas dan keandalan basis kode. Anda mempelajari cara membuat pengujian unit untuk proyek C# menggunakan GitHub Copilot Chat di Visual Studio Code. Latihan ini memandu Anda menyiapkan lingkungan Anda dengan Visual Studio Code, ekstensi C# Dev Kit, dan ekstensi GitHub Copilot. Anda juga mempelajari cara mendownload dan mengekstrak aplikasi sampel, termasuk project kode APL2007M4PrimeService, yang berisi class PrimeService yang memeriksa apakah bilangan bulat yang diberikan adalah bilangan prima. Anda kemudian membuat proyek pengujian xUnit, menambahkan referensi ke kelas PrimeService, dan membuat pengujian unit untuk metode IsPrime menggunakan GitHub Copilot Chat.
+
+Bacaan tambahan:
+
+1. [Dokumentasi GitHub Copilot](https://docs.github.com/copilot)
+1. [GitHub Copilot di Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview)
+1. [GitHub Copilot: Pemrogram pasangan AI Anda](https://copilot.github.com/)
+1. [Menguji dengan C# Dev Kit](https://code.visualstudio.com/docs/csharp/testing)
+
+
 
  
 
