@@ -933,6 +933,10 @@ Setelah beberapa detik, Test Explorer menampilkan hasil uji coba. Anda akan meli
 Dalam latihan ini, Anda menggunakan GitHub Copilot dan GitHub Copilot Chat untuk membuat pengujian unit untuk kondisi tertentu di kelas. Anda menggunakan penyelesaian baris kode untuk menghasilkan pernyataan guna memastikan bahwa parameter input fungsi valid, dan Anda menggunakan tampilan Obrolan untuk meminta GitHub Copilot menyarankan kasus tepi tambahan yang harus diuji. Anda meninjau saran yang diberikan oleh GitHub Copilot dan menjalankan pengujian untuk memverifikasi bahwa saran tersebut lulus. Anda juga mempelajari cara menggunakan Test Explorer di Visual Studio Code untuk menjalankan dan melihat hasil eksekusi pengujian.PrimeService
 
 
+# Latihan - Selesaikan tantangan "buat pengujian unit"
+
+# Tinjau solusi "buat pengujian unit"
+
 
  
 
