@@ -508,7 +508,92 @@ Tes yang Anda buat selama bagian latihan ini akan berjalan dengan sukses. "Panah
 
 ## Membuat pengujian unit menggunakan obrolan sebaris
 
-Gunakan langkah-langkah berikut untuk menyelesaikan bagian latihan ini:
+1. Gunakan langkah-langkah berikut untuk menyelesaikan bagian latihan ini:
+
+PrimeService.cs terletak di folder Numbers.
+
+2. Pilih metode IsPrime.
+
+3. Buka sesi obrolan sebaris, lalu masukkan perintah berikut:
+
+```plaintext
+Create unit tests for the IsPrime method using the xUnit framework.
+```
+
+4. Luangkan waktu sejenak untuk meninjau saran yang diberikan oleh obrolan sebaris.
+
+```plaintext
+using Xunit;
+
+namespace System.Numbers.UnitTests
+{
+    public class PrimeServiceTests
+    {
+        private readonly PrimeService _primeService;
+
+        public PrimeServiceTests()
+        {
+            _primeService = new PrimeService();
+        }
+
+        [Fact]
+        public void IsPrime_InputIs1_ReturnsFalse()
+        {
+            var result = _primeService.IsPrime(1);
+
+            Assert.False(result, "1 should not be prime");
+        }
+
+        [Fact]
+        public void IsPrime_InputIs2_ReturnsTrue()
+        {
+            var result = _primeService.IsPrime(2);
+
+            Assert.True(result, "2 should be prime");
+        }
+
+        [Fact]
+        public void IsPrime_InputIs3_ReturnsTrue()
+        {
+            var result = _primeService.IsPrime(3);
+
+            Assert.True(result, "3 should be prime");
+        }
+
+        [Fact]
+        public void IsPrime_InputIs4_ReturnsFalse()
+        {
+            var result = _primeService.IsPrime(4);
+
+            Assert.False(result, "4 should not be prime");
+        }
+
+        [Theory]
+        [InlineData(5, true)]
+        [InlineData(6, false)]
+        [InlineData(7, true)]
+        [InlineData(8, false)]
+        [InlineData(9, false)]
+        [InlineData(10, false)]
+        public void IsPrime_Values_ReturnExpectedResult(int value, bool expected)
+        {
+            var result = _primeService.IsPrime(value);
+
+            Assert.Equal(expected, result);
+        }
+    }
+}
+```
+
+5. Perhatikan bahwa tampilan Obrolan dan obrolan sebaris menghasilkan cakupan pengujian yang serupa.
+
+6. Untuk membuang saran obrolan sebaris, pilih Buang, lalu tutup tab file yang dibuat oleh obrolan sebaris.
+
+Perlu diingat bahwa pengujian unit yang disarankan oleh GitHub Copilot selama latihan ini mungkin tidak lengkap. Unit berikutnya memeriksa kasus tepi tambahan yang mungkin Anda pertimbangkan untuk diuji.
+
+### Ringkasan
+Dalam latihan ini, Anda membuat pengujian unit untuk proyek kode dengan menggunakan GitHub Copilot Chat di Visual Studio Code. Anda membuat proyek pengujian xUnit, menambahkan referensi ke proyek yang ingin Anda uji, dan membuat pengujian unit untuk metode di kelas. Anda menggunakan GitHub Copilot Chat untuk menghasilkan pengujian unit dalam tampilan Obrolan dan obrolan sebaris.IsPrimePrimeService
+
 
 
 
