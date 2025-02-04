@@ -718,7 +718,106 @@ namespace System.Numbers.UnitTests
 4. Masukkan perintah berikut dalam tampilan Obrolan:
 
 
+```plaintext 
+@workspace #selection are there any edge cases that should also be tested
+```
 
+Berikut adalah beberapa kasus tepi yang harus diuji untuk metode 
+
+IsPrime
+
+ dalam 
+
+System.Numbers.PrimeService
+
+:
+
+1. **Angka negatif**: Pastikan bahwa angka negatif tidak dianggap sebagai bilangan prima.
+2. **Nol dan satu**: Pastikan bahwa 0 dan 1 tidak dianggap sebagai bilangan prima.
+3. **Bilangan prima kecil**: Uji bilangan prima kecil seperti 2, 3, 5, dll.
+4. **Bilangan non-prima kecil**: Uji bilangan non-prima kecil seperti 4, 6, 8, dll.
+5. **Bilangan prima besar**: Uji bilangan prima besar untuk memastikan metode ini dapat menangani skala besar.
+6. **Bilangan non-prima besar**: Uji bilangan non-prima besar untuk memastikan metode ini dapat menangani skala besar.
+
+Berikut adalah contoh bagaimana Anda dapat menulis unit test untuk kasus-kasus tepi ini:
+
+```csharp
+
+
+using System;
+using Xunit;
+
+namespace System.Numbers.Tests
+{
+    public class PrimeServiceTests
+    {
+        private readonly PrimeService _primeService;
+
+        public PrimeServiceTests()
+        {
+            _primeService = new PrimeService();
+        }
+
+        [Theory]
+        [InlineData(-1)]
+        [InlineData(0)]
+        [InlineData(1)]
+        public void IsPrime_NegativeOrZeroOrOne_ReturnsFalse(int value)
+        {
+            var result = _primeService.IsPrime(value);
+            Assert.False(result, $"{value} seharusnya bukan bilangan prima");
+        }
+
+        [Theory]
+        [InlineData(2)]
+        [InlineData(3)]
+        [InlineData(5)]
+        [InlineData(7)]
+        public void IsPrime_SmallPrimes_ReturnsTrue(int value)
+        {
+            var result = _primeService.IsPrime(value);
+            Assert.True(result, $"{value} seharusnya bilangan prima");
+        }
+
+        [Theory]
+        [InlineData(4)]
+        [InlineData(6)]
+        [InlineData(8)]
+        [InlineData(9)]
+        public void IsPrime_SmallNonPrimes_ReturnsFalse(int value)
+        {
+            var result = _primeService.IsPrime(value);
+            Assert.False(result, $"{value} seharusnya bukan bilangan prima");
+        }
+
+        [Theory]
+        [InlineData(17)]
+        [InlineData(19)]
+        [InlineData(23)]
+        public void IsPrime_LargePrimes_ReturnsTrue(int value)
+        {
+            var result = _primeService.IsPrime(value);
+            Assert.True(result, $"{value} seharusnya bilangan prima");
+        }
+
+        [Theory]
+        [InlineData(15)]
+        [InlineData(21)]
+        [InlineData(25)]
+        public void IsPrime_LargeNonPrimes_ReturnsFalse(int value)
+        {
+            var result = _primeService.IsPrime(value);
+            Assert.False(result, $"{value} seharusnya bukan bilangan prima");
+        }
+    }
+}
+```
+
+Tes-tes ini mencakup berbagai kasus tepi dan memastikan bahwa metode 
+
+IsPrime
+
+ berfungsi dengan benar untuk berbagai input.
 
 
 
