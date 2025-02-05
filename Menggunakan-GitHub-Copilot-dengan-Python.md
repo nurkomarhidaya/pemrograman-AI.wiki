@@ -254,10 +254,10 @@ Saat Anda menyelesaikan latihan di GitHub, kembali ke sini untuk:
 * Ringkasan dari apa yang telah Anda pelajari
 * Lencana untuk menyelesaikan modul ini
 
-
-
 ```plaintext
 
 ```
 
+![image](https://github.com/user-attachments/assets/c758506b-cff4-4672-bd4c-8ddc01c0d4db)
+![image](https://github.com/user-attachments/assets/91eee857-6309-4850-a412-c9b207f096c3)
 
