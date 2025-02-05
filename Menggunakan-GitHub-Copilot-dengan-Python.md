@@ -202,17 +202,59 @@ Nota
 GitHub Copilot menggunakan file terbuka di editor teks Anda sebagai konteks tambahan. Ini berguna karena memberikan informasi yang berguna selain prompt atau kode yang mungkin Anda tulis. Jika Anda memerlukan GitHub Copilot untuk memberikan saran berdasarkan file lain, Anda dapat membukanya atau menggunakannya dengan perintah Anda saat menggunakan GitHub Copilot Chat.@workspace
 ```
 
+# Latihan - Perbarui API web Python dengan GitHub Copilot
+
+Mari jelajahi bagaimana Anda dapat memodifikasi repositori Python menggunakan saran kode dari GitHub Copilot untuk membuat formulir HTML interaktif dan titik akhir Application Programming Interface (API). Dengan bekerja dengan repositori ini, Anda dengan cepat mendapatkan langsung aplikasi web Python yang melayani API HTTP yang menghasilkan token pseudo-acak, yang biasa digunakan dalam rutinitas identifikasi.
+
+## Apa itu API?
+
+API bertindak sebagai perantara yang memungkinkan aplikasi yang berbeda untuk berkomunikasi satu sama lain. Misalnya, situs cuaca dapat berbagi data historis atau menyediakan fungsionalitas prakiraan melalui API-nya. Dengan menggunakan API, Anda dapat menyematkan data ke situs web Anda atau membuat aplikasi yang berbagi data cuaca dengan fitur lain.
+
+
+## Memperluas API Web
+
+API sudah memiliki satu titik akhir untuk menghasilkan token. Mari kita perbarui API dengan menambahkan titik akhir baru yang menerima teks dan mengembalikan daftar token.
+
+### Langkah 1: Tambahkan model Pydantic
+
+Buka file, dan tambahkan komentar sehingga GitHub Copilot dapat menghasilkan model untuk Anda. Model yang dihasilkan akan terlihat seperti contoh ini:main.pyPydantic
+
 ```plaintext
+class Text(BaseModel):
+
+text: str
 
 ```
 
-```plaintext
+### Langkah 2: Buat titik akhir baru
 
+Selanjutnya, buat titik akhir baru dengan GitHub Copilot dengan menambahkan komentar:
+
+```plaintext
+# Create a FastAPI endpoint that accepts a POST request with a JSON body containing a single field called "text" and returns a checksum of the text
 ```
 
-```plaintext
+Langkah 3: Tambahkan impor yang diperlukan
 
+Kode yang dihasilkan dapat menyebabkan aplikasi mogok jika modul dan tidak diimpor. Gunakan GitHub Copilot Chat untuk meminta Copilot membantu Anda menambahkan impor yang hilang.base64os
+
+Atau, tambahkan baris berikut ke bagian atas file:
+
+```plaintext
+import base64
+import os
 ```
+Terakhir, verifikasi titik akhir baru berfungsi. Cobalah dengan membuka titik akhir dan mengonfirmasi bahwa titik akhir muncul./docs
+
+Selamat, melalui latihan, Anda tidak hanya menggunakan Copilot untuk menghasilkan kode, tetapi Anda juga melakukannya dengan cara yang interaktif dan menyenangkan! Anda dapat menggunakan GitHub Copilot untuk membuat kode, menulis dokumentasi, menguji aplikasi Anda, dan banyak lagi.
+
+Saat Anda menyelesaikan latihan di GitHub, kembali ke sini untuk:
+
+* Pemeriksaan pengetahuan cepat
+* Ringkasan dari apa yang telah Anda pelajari
+* Lencana untuk menyelesaikan modul ini
+
+
 
 ```plaintext
 
