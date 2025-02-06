@@ -165,4 +165,27 @@ Selanjutnya, kami akan menguji pengetahuan Anda tentang konten yang baru saja ka
 
 ![image](https://github.com/user-attachments/assets/b04e5324-7fec-4286-908c-2e7c843feb9c)
 
+### Ringkasan
+
+Anda telah mencapai akhir dari perjalanan yang mencerahkan ini di mana kami mengungkapkan semua yang perlu Anda ketahui untuk mulai mengoptimalkan alur kerja pengembangan Anda menggunakan GitHub Copilot Enterprise.
+
+GitHub Copilot Enterprise membawa kemampuan GitHub Copilot Business ke tingkat berikutnya, mengintegrasikan lebih dalam ke dalam alur kerja pengembangan perangkat lunak Anda langsung di GitHub.com. Dengan fitur canggih seperti Obrolan Copilot, Docset, dan ringkasan permintaan pull Copilot yang hidup dengan lancar di GitHub.com, organisasi Anda mengalami kolaborasi dan produktivitas yang ditingkatkan. Dengan tertanam dalam basis kode organisasi Anda, Copilot menerapkan pengetahuan internal untuk memberikan bantuan pengkodean yang kontekstual, menjawab pertanyaan, menjelaskan maksud kode, dan menyarankan praktik terbaik. Integrasi ini memberdayakan pengembang untuk bekerja lebih cepat, membangun keahlian satu sama lain, dan mematuhi standar organisasi, yang pada akhirnya mempercepat inovasi dan memungkinkan fokus pada kebutuhan strategis.
+
+Sekarang setelah Anda menyelesaikan modul ini, Anda harus dapat:
+
+Pahami apa itu GitHub Copilot Enterprise.
+Pahami perbedaan antara GitHub Copilot Enterprise versus Business versus Pro & Free.
+Memahami kasus penggunaan spesifik untuk GitHub Copilot Enterprise.
+Aktifkan GitHub Copilot Enterprise.
+
+### Referensi
+* [Tentang GitHub Copilot Enterprise](https://docs.github.com/en/copilot/github-copilot-enterprise/overview/about-github-copilot-enterprise)
+* [Mengelola basis pengetahuan Copilot](https://docs.github.com/en/enterprise-cloud@latest/copilot/managing-copilot/managing-github-copilot-in-your-organization/enhancing-copilot-for-your-organization/managing-copilot-knowledge-bases)
+* [Mengaktifkan dan menyiapkan GitHub Copilot Business](https://docs.github.com/en/copilot/managing-copilot-business/enabling-and-setting-up-github-copilot-business)
+* [Tentang GitHub Copilot Business](https://docs.github.com/copilot/overview-of-github-copilot/about-github-copilot-for-business)
+* [Tentang GitHub Copilot Enterprise](https://docs.github.com/en/copilot/github-copilot-enterprise/overview/about-github-copilot-enterprise)
+* [Halaman Fitur GitHub Copilot](https://github.com/features/copilot)
+* [Pengumuman GitHub Copilot Enterprise di GitHub Universe](https://github.blog/2023-11-08-universe-2023-copilot-transforms-github-into-the-ai-powered-developer-platform/)
+
+
 
