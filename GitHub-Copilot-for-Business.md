@@ -105,6 +105,21 @@ Mulai dari langkah 3 dari langkah-langkah pengaktifan sebelumnya.
 
 Selanjutnya, kami menguji pengetahuan Anda tentang konten yang baru saja kami pelajari!
 
+![image](https://github.com/user-attachments/assets/5be7b5ce-b5a7-4bf7-b377-62f5617c35a9)
 
+### Ringkasan
 
+GitHub Copilot Business membangun kekuatan AI generatif ke dalam ekstensi editor yang menyarankan kode secara real time. Dengan menggunakan konteks untuk menyediakan dan mensintesis kode agar cocok, ini memungkinkan pengembang untuk mengonversi komentar menjadi kode, mengisi kode berulang secara otomatis, dan menampilkan alternatif. Hal ini memungkinkan organisasi Anda untuk mempercepat inovasi dan kemampuan untuk fokus pada kebutuhan yang lebih strategis.
 
+Sekarang setelah Anda menyelesaikan modul ini, Anda harus dapat:
+
+* Pahami perbedaan antara GitHub Copilot Business versus GitHub Copilot Pro.
+* Pahami kasus penggunaan spesifik untuk GitHub Copilot Business.
+* Aktifkan GitHub Copilot Business.
+
+### Referensi
+
+1. [Menyiapkan GitHub Copilot untuk organisasi Anda](https://docs.github.com/copilot/setting-up-github-copilot/setting-up-github-copilot-for-your-organization)
+2. [Apa itu GitHub Copilot?](https://docs.github.com/copilot/about-github-copilot/what-is-github-copilot)
+3. [Coyote Logistics menghemat waktu pengembang yang tak terhitung jumlahnya dengan penawaran mutakhir GitHub](https://github.com/customer-stories/coyote-logistics)
+4. [Duolingo memberdayakan para insinyurnya untuk menjadi pengganda kekuatan untuk keahlian dengan GitHub Copilot](https://github.com/customer-stories/duolingo)
