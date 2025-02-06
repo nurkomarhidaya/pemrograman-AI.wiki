@@ -163,6 +163,6 @@ Tinjau teks yang dihasilkan dan pastikan secara akurat mencerminkan perubahan da
 
 Selanjutnya, kami akan menguji pengetahuan Anda tentang konten yang baru saja kami pelajari.
 
-
+![image](https://github.com/user-attachments/assets/b04e5324-7fec-4286-908c-2e7c843feb9c)
 
 
