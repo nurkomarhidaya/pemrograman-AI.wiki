@@ -114,6 +114,61 @@ Pertama, Anda perlu meluncurkan lingkungan Codespaces, yang telah dikonfigurasi 
 3. Tunggu hingga ruang kode dimulai. Proses startup ini bisa memakan waktu beberapa menit.
 4. Latihan yang tersisa dalam proyek ini berlangsung dalam konteks wadah pengembangan ini.
 
+## Penting
+
+Semua akun GitHub dapat menggunakan Codespaces hingga 60 jam gratis setiap bulan dengan 2 instans inti. Untuk informasi selengkapnya, lihat [GitHub Codespaces bulanan termasuk penyimpanan dan jam inti](https://docs.github.com/billing/managing-billing-for-github-codespaces/about-billing-for-github-codespaces#monthly-included-storage-and-core-hours-for-personal-accounts).
+
+# Portofolio JavaScript
+Setelah selesai, Codespaces dimuat dengan bagian terminal di bagian bawah. Codespaces menginstal semua ekstensi dan dependensi yang diperlukan di kontainer Anda. Setelah selesai, templat ini dikonfigurasi untuk digunakan untuk memulai aplikasi web dalam Codespace Anda.npm start
+
+Ketika aplikasi web berhasil dimulai, pesan di terminal menunjukkan bahwa server berjalan pada port 1234 dalam Codespace Anda.
+
+![image](https://github.com/user-attachments/assets/8dc75130-1563-4885-98d2-f36cc2c01a54)
+
+# Menggunakan GitHub Copilot dengan JavaScript
+Di unit sebelumnya, kami menunjukkan cara menyiapkan Copilot dan menyebutkan bagaimana hal itu dapat membuat Anda lebih cepat sebagai pengembang yang mulai menulis kode.
+
+Pada unit ini, mari kita bahas bagaimana Copilot dapat membantu Anda dengan proyek yang ada dan membantu Anda dengan tugas yang lebih rumit.
+
+## Mengembangkan dengan GitHub Copilot
+
+Seringkali ketika kita membangun proyek, kita perlu terus memastikan kode kita segar dan diperbarui. Selain itu, kami mungkin perlu memperbaiki bug yang muncul atau menambahkan fitur baru untuk meningkatkan fungsionalitas dan kegunaannya. Mari jelajahi beberapa cara untuk membuat pembaruan dengan GitHub Copilot dan GitHub Copilot Chat, antarmuka obrolan interaktif untuk bertanya dan menerima jawaban atas pertanyaan terkait kode.
+
+## Rekayasa yang cepat
+
+Meskipun GitHub Copilot dapat menyarankan kode saat Anda mengetik, Anda juga dapat membuat perintah untuk membuat saran yang berguna. Prompt, yang merupakan masukan kami, adalah kumpulan instruksi atau pedoman yang membantu menghasilkan kode. Prompt berguna untuk menghasilkan respons spesifik dari Copilot. Perintah mungkin berupa komentar atau masukan saat menggunakan GitHub Copilot Chat yang mengarahkan Copilot untuk menghasilkan kode atas nama Anda atau menulis kode yang dilengkapi secara otomatis oleh Copilot.
+
+Kualitas output dari Copilot tergantung pada seberapa baik Anda membuat prompt Anda. Membuat prompt yang efektif sangat penting untuk mencapai hasil yang diinginkan. Misalnya, jika Anda memiliki perintah berikut:
+
+```JavaScript
+// Create an API endpoint
+```
+
+Karena perintahnya ambigu dan tidak jelas, hasil dari GitHub Copilot mungkin bukan yang Anda butuhkan. Misalnya, dapat menggunakan kerangka kerja yang tidak Anda ketahui, atau titik akhir yang memerlukan data yang tidak Anda kenali. Namun, jika Anda memiliki perintah berikut:
+
+
+```JavaScript
+// Create an API endpoint using the React framework that accepts a JSON payload in a POST request
+```
+
+Prompt terakhir ini spesifik, jelas, dan memungkinkan GitHub Copilot memahami tujuan dan ruang lingkup tugas. Meskipun Anda juga dapat memberikan konteks dan contoh ke Copilot menggunakan komentar atau kode, Anda juga dapat menggunakan opsi obrolan dari GitHub Copilot Chat. Memiliki prompt yang baik memastikan bahwa model menghasilkan output berkualitas tinggi.
+
+# Praktik terbaik menggunakan GitHub Copilot
+
+Copilot meningkatkan produktivitas Anda tetapi memerlukan beberapa praktik yang baik untuk memastikan kualitas. Beberapa praktik terbaik saat menggunakan Copilot adalah:
+
+* Jaga agar perintah Anda tetap sederhana lalu tambahkan komponen yang lebih rumit saat Anda melanjutkan, misalnya:
+
+
+```JavaScript
+create an HTML form with a text field and button
+```
+Selanjutnya, uraikan lebih lanjut tentang prompt untuk mendapatkan saran yang lebih spesifik:
+
+
+```JavaScript
+Add an event listen to the button to send a POST request to /generate endpoint and display response in a div with id "result"
+```
 
 ```JavaScript
 ```
