@@ -178,15 +178,87 @@ Jika Anda macet atau tidak mendapatkan hasil yang diinginkan, Anda dapat menulis
 * Nota
 GitHub Copilot menggunakan file terbuka di editor teks Anda sebagai konteks tambahan. Ini berguna karena memberikan informasi yang berguna selain prompt atau kode yang mungkin Anda tulis. Jika Anda memerlukan GitHub Copilot untuk memberikan saran berdasarkan file lain, Anda dapat membukanya atau menggunakannya dengan perintah Anda saat menggunakan GitHub Copilot Chat.@workspace
 
+Mengalami masalah? Kami dapat membantu!
+
+* Untuk masalah yang terkait dengan modul ini, jelajahi pertanyaan yang ada menggunakan tag [pelatihan #azure](https://learn.microsoft.com/en-us/answers/tags/447/azure-training) atau [Ajukan pertanyaan](https://learn.microsoft.com/en-us/answers/questions/ask/?id=aHR0cHM6Ly9taWNyb3NvZnQtZGV2cmVsLnBvb2xwYXJ0eS5iaXovRGV2UmVsTWFjaGluZUdlbmVyYXRlZENvbXBvdW5kVGF4b25vbXkvODQ0YWI2NTEtNzBmMi00YjUzLTkxZWYtZTkzMjZhZWZjMDZl&styleGuideLabel=Azure%20Training) di Microsoft Q&A.
+* Untuk masalah yang terkait dengan Sertifikasi dan Ujian, posting di [Forum Dukungan Sertifikasi](https://aka.ms/pilot-certifications-forums) atau kunjungi [Bantuan Kredensial](https://aka.ms/pilot-cert-help) kami.
+
+# Latihan - Memperbarui portofolio JavaScript dengan GitHub Copilot
+
+Mari jelajahi bagaimana Anda dapat menggunakan saran kode dari GitHub Copilot. Dalam latihan ini, Anda menambahkan animasi dengan saran langsung dan menggunakan prompt untuk menyesuaikan perilaku gulir dari repositori templat JavaScript yang sudah ada. Dengan GitHub Copilot, Anda dapat dengan cepat bekerja dengan situasi JavaScript kehidupan nyata.
+
+## Portofolio JavaScript
+
+Apakah Anda seorang pelajar, lulusan baru, atau profesional berpengalaman, portofolio Anda adalah ruang pribadi Anda untuk memamerkan keterampilan dan pengalaman Anda.
+
+Memiliki portofolio memberikan kredibilitas dan ketenaran pada pengalaman yang Anda sebutkan dalam resume Anda saat melamar pekerjaan. Apakah Anda seorang Ilmuwan Data, Desainer UX, atau pengembang Front-end. Kehadiran online yang kuat dapat membantu Anda mendapatkan pekerjaan dan ditemukan!
+
+### Nota
+Untuk latihan ini, gunakan [Codespace dengan lingkungan yang telah dikonfigurasi sebelumnya](https://codespaces.new/MicrosoftDocs/mslearn-copilot-codespaces-javascript?quickstart=1) di browser Anda.
+
+## Sesuaikan portofolio JavaScript Anda
+
+Dalam portofolio template ini, kami memiliki aplikasi web berbasis React yang siap bagi Anda untuk menyesuaikan dan menerapkan dengan mudah hanya menggunakan browser web Anda.
+
+Sebelum memulai, Anda dapat menyesuaikan portofolio dengan tautan Anda sendiri. Buka dan perbarui dengan informasi Anda. Variabel adalah objek JavaScript yang menyimpan pasangan nilai kunci yang digunakan untuk menyesuaikan situs, seharusnya terlihat seperti ini:src/App.jsxsitePropssiteProps
 
 
 ```JavaScript
+const siteProps = {
+  name: "Alexandrie Grenier",
+  title: "Web Designer & Content Creator",
+  email: "alex@example.com",
+  gitHub: "microsoft",
+  instagram: "microsoft",
+  linkedIn: "satyanadella",
+  medium: "",
+  twitter: "microsoft",
+  youTube: "Code",
+};
 ```
 
-```JavaScript
+## Animasikan ikon media sosial Anda dengan prompt
+Sebuah animasi dapat membuat bagian media sosial lebih menarik. Mintalah bantuan Copilot untuk menganimasikan ikon. Anda dapat menggunakan GitHub Copilot Chat untuk bertanya kepada Copilot atau menulis komentar prompt berikut dalam file:src/styles.css
+
+
+
+```Css
+/* add an amazing animation to the social icons */
 ```
 
-```JavaScript
+Saran dari Copilot akan terlihat mirip dengan berikut ini:
+
+```Css
+img.socialIcon:hover {
+  animation: bounce 0.5s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes bounce {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
 ```
+Terima saran dengan menekan tombol tab. Jika Anda tidak menerima saran yang sama persis, maka Anda dapat bereksperimen dengan saran yang diberikan atau terus mengetik kode CSS hingga cocok.
+
+Situs Anda seharusnya sudah berjalan di Codespace Anda, dan perubahan akan dimuat ulang ke halaman secara otomatis. Untuk melihatnya, arahkan kursor ke salah satu ikon media sosial Anda di footer untuk melihat keajaibannya!
+
+Selamat, melalui latihan, kamu tidak hanya menggunakan Copilot untuk menghasilkan kode tetapi juga melakukannya dengan cara yang interaktif dan menyenangkan! Anda dapat menggunakan GitHub Copilot untuk tidak hanya menghasilkan kode, tetapi juga menulis dokumentasi, menguji aplikasi Anda, dan banyak lagi.
+
+Setelah Anda menyelesaikan latihan di GitHub, kembali ke sini untuk:
+
+* Pemeriksaan pengetahuan cepat
+* Ringkasan dari apa yang telah Anda pelajari
+* Lencana untuk menyelesaikan modul ini
+
+
+
 
 
