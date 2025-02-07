@@ -163,12 +163,22 @@ Copilot meningkatkan produktivitas Anda tetapi memerlukan beberapa praktik yang 
 ```JavaScript
 create an HTML form with a text field and button
 ```
+
 Selanjutnya, uraikan lebih lanjut tentang prompt untuk mendapatkan saran yang lebih spesifik:
 
 
 ```JavaScript
 Add an event listen to the button to send a POST request to /generate endpoint and display response in a div with id "result"
 ```
+
+* Beralih di antara saran, Anda dapat melakukannya menggunakan + (atau + di Mac). Anda mendapatkan berbagai saran dari Copilot, dan Anda dapat memilih hasil terbaik. Secara opsional, saat menggunakan GitHub Copilot Chat, Anda dapat menggunakan input obrolan untuk menambahkan prompt dan berinteraksi dengan output.CtrlEnterCmdEnter
+
+Jika Anda macet atau tidak mendapatkan hasil yang diinginkan, Anda dapat menulis ulang perintah atau mulai menulis kode agar Copilot dapat dilengkapi secara otomatis.
+
+* Nota
+GitHub Copilot menggunakan file terbuka di editor teks Anda sebagai konteks tambahan. Ini berguna karena memberikan informasi yang berguna selain prompt atau kode yang mungkin Anda tulis. Jika Anda memerlukan GitHub Copilot untuk memberikan saran berdasarkan file lain, Anda dapat membukanya atau menggunakannya dengan perintah Anda saat menggunakan GitHub Copilot Chat.@workspace
+
+
 
 ```JavaScript
 ```
