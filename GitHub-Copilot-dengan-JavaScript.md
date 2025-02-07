@@ -33,5 +33,75 @@ GitHub Copilot adalah asisten AI yang Anda gunakan dari dalam IDE yang mampu men
 // Create a web API using express and JavaScript with routes for products and customers
 ```
 
+Copilot kemudian melanjutkan untuk menghasilkan respons yang dapat Anda pilih untuk diterima atau ditolak. Respons terhadap prompt dapat terlihat mirip dengan kode berikut:
+
+```JavaScript
+const express = require("express");
+
+app = express();
+app.path("/products", () => "products");
+app.listen(3000, () => "app runs");
+```
+
+# Cara mengenali perintah
+Copilot dapat mengenali perintah atau instruksi jika Anda:
+
+* Ketikkan sebagai komentar dalam file kode (misalnya, , )..py.js
+* Ketik teks dalam file markdown dan tunggu beberapa detik hingga Copilot merespons.
+
+
+# Menerima saran
+Apa yang Anda dapatkan dari Copilot adalah saran, yang muncul sebagai teks abu-abu jika Anda menggunakan warna hitam sebagai warna teks Anda. Untuk menerima saran, tekan tombol.Tab
+
+Copilot mungkin menyarankan beberapa opsi. Untuk menelusuri saran, gunakan + dan pilih yang paling tepat.CtrlEnter
+
+# Cara menyiapkan GitHub Copilot
+
+Untuk menggunakan GitHub Copilot, Anda harus menyelesaikan langkah-langkah berikut:
+
+1. Akun GitHub:
+* Buat akun GitHub. Karena Copilot adalah layanan GitHub, Anda memerlukan akun GitHub untuk menggunakannya.
+
+2. Daftar ke Copilot:
+* Daftar ke Copilot melalui [halaman webnya](https://copilot.github.com/).
+
+3. Aktifkan Copilot:
+* Di GitHub, buka profil Anda, lalu buka Pengaturan.
+* Di bawah Copilot, aktifkan akses atau daftar GitHub Copilot Gratis atau coba uji coba untuk salah satu paket berjenjang.
+
+4. Instal ekstensi:
+* Instal ekstensi GitHub Copilot ke IDE Anda.
+* Ekstensi tersedia untuk IDE utama seperti Visual Studio dan Visual Studio Code.
+
+
+# Latihan - Menyiapkan GitHub Copilot untuk bekerja dengan Visual Studio Code
+Dalam latihan ini, kami membuat repositori baru menggunakan templat GitHub untuk aplikasi web frontend portofolio pribadi JavaScript.
+
+# Mengakses GitHub Copilot
+
+Untuk menggunakan GitHub Copilot, Anda harus menyelesaikan langkah-langkah berikut:
+
+1. Akun GitHub:
+* Jika perlu, buat akun GitHub.
+* Copilot adalah layanan GitHub, jadi Anda memerlukan akun GitHub untuk menggunakannya.
+
+2. Periksa Akses Copilot:
+* Periksa [paket harga Copilot](https://github.com/features/copilot/plans) untuk situasi Anda.
+* Untuk pembelajaran, opsi Copilot Free dengan batas penggunaan sudah cukup. Ini termasuk :
+1. Akses ke penyelesaian kode sebaris
+1. Pengeditan multi-file
+1. Obrolan Copilot
+ * Memilih model multitple
+ * Dukungan di semua editor dan di github.com
+
+
+```JavaScript
+```
+
+```JavaScript
+```
+
+```JavaScript
+```
 
 
