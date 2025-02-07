@@ -91,8 +91,28 @@ Untuk menggunakan GitHub Copilot, Anda harus menyelesaikan langkah-langkah berik
 1. Akses ke penyelesaian kode sebaris
 1. Pengeditan multi-file
 1. Obrolan Copilot
- * Memilih model multitple
- * Dukungan di semua editor dan di github.com
+1. Memilih model multitple
+1. Dukungan di semua editor dan di github.com
+
+* Pendidik, Pelajar, dan pengelola sumber terbuka terpilih dapat menerima Copilot Pro secara gratis, pelajari caranya di: https://aka.ms/Copilot4Students
+
+3. Verifikasi Akses Copilot Diaktifkan:
+* Di GitHub, buka profil Anda, lalu buka Pengaturan.
+* Di navigasi kiri, pilih Copilot.
+* Pastikan Copilot aktif dan Obrolan Copilot di IDE diaktifkan.
+
+4. Instal ekstensi:
+* Ekstensi tersedia untuk IDE utama seperti Visual Studio, Visual Studio Code, JetBrains IDE, VIM, dan XCode.
+* Cukup cari di pasar ekstensi IDE Anda dan instal.GitHub Copilot
+
+# Pengaturan lingkungan
+Pertama, Anda perlu meluncurkan lingkungan Codespaces, yang telah dikonfigurasi sebelumnya dengan ekstensi GitHub Copilot.
+
+1. Pilih tombol berikut untuk Membuka Codespace dengan lingkungan yang telah dikonfigurasi sebelumnya.
+ Open in GitHub Codespaces [mslearn-copilot-codespaces-javascript](https://github.com/codespaces/new/MicrosoftDocs/mslearn-copilot-codespaces-javascript)
+2. Pada halaman Buat codespace, tinjau pengaturan konfigurasi codespace, lalu pilih Buat codespace baru
+3. Tunggu hingga ruang kode dimulai. Proses startup ini bisa memakan waktu beberapa menit.
+4. Latihan yang tersisa dalam proyek ini berlangsung dalam konteks wadah pengembangan ini.
 
 
 ```JavaScript
