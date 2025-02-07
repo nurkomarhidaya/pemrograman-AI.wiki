@@ -258,7 +258,31 @@ Setelah Anda menyelesaikan latihan di GitHub, kembali ke sini untuk:
 * Ringkasan dari apa yang telah Anda pelajari
 * Lencana untuk menyelesaikan modul ini
 
+![image](https://github.com/user-attachments/assets/f9bec518-1e60-4ecd-bd80-1bfa09a61314)
+![image](https://github.com/user-attachments/assets/2d3ecdb6-b286-4fa4-a1ab-2e6b82f35c24)
 
 
+## Ringkasan
 
+Dari membuat repositori dari templat GitHub hingga menambahkan animasi dengan saran langsung, GitHub Codespaces memungkinkan Anda menyesuaikan pengalaman pengkodean dan GitHub Copilot memandu Anda di setiap langkah, meningkatkan siklus hidup pengembangan perangkat lunak secara signifikan.
 
+Sekarang setelah Anda menyelesaikan modul ini, Anda harus dapat:
+
+* Pahami bagaimana GitHub Copilot dapat membantu Anda membuat kode dengan menawarkan saran bergaya pelengkapan otomatis.
+* Terapkan rekayasa cepat ke berbagai proyek dengan menggunakan praktik yang baik.
+* Gunakan GitHub Copilot Chat untuk mengajukan dan menerima pertanyaan terkait pengkodean.
+
+## Menghapus sumber daya Codespaces Anda
+
+Untuk menghindari menghabiskan semua waktu GitHub Codespaces bulanan Anda, penting untuk menghapus semua sumber daya Anda setelah Anda mengunggah perubahan ke repositori Anda. Ikuti langkah-langkah ini untuk menghapus sumber daya Anda sebagai berikut:
+
+1. Buka tautan ini https://github.com/codespaces
+1. Temukan instans Codespace Anda dari daftar dan pilih menu tiga titik untuk menampilkan opsi Anda.
+1. Pilih "hapus" untuk menghapus instans Codespace Anda.
+
+## Referensi
+* [Apa itu GitHub Copilot?](https://learn.microsoft.com/en-us/shows/introduction-to-github-copilot/what-is-github-copilot-1-of-6?WT.mc_id=academic-105743-bethanycheum)
+* [Pengantar GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/?WT.mc_id=academic-105774-abrilu)
+* [Kode dengan GitHub Codespaces](https://learn.microsoft.com/en-us/training/modules/code-with-github-codespaces/?WT.mc_id=academic-105774-abrilu)
+* [Mulai dengan React](https://learn.microsoft.com/en-us/training/modules/react-get-started/?WT.mc_id=academic-105774-abrilu)
+* [Kode Visual Studio (YouTube)](https://www.youtube.com/@code/playlists)
